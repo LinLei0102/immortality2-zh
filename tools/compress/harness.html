@@ -1,0 +1,48 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>docsmall 压缩流水线</title>
+<body><div id="log">准备中…</div>
+<script type="module">
+const LEVEL = 'normal';
+const CONCURRENCY = 3;
+const log = (s) => { document.getElementById('log').textContent = s; };
+
+const list = await (await fetch('/list')).json();
+let i = 0, ok = 0, fail = 0, bytesIn = 0, bytesOut = 0;
+const failures = [];
+
+async function worker() {
+  while (true) {
+    const idx = i++;
+    if (idx >= list.length) return;
+    const rel = list[idx];
+    try {
+      const r = await fetch('/img/' + encodeURIComponent(rel));
+      const buf = await r.arrayBuffer();
+      bytesIn += buf.byteLength;
+      const name = rel.split('/').pop();
+      const ext = name.split('.').pop().toLowerCase();
+      const type = ext === 'png' ? 'image/png' : (ext === 'webp' ? 'image/webp' : 'image/jpeg');
+      const file = new File([buf], name, { type });
+      const out = await new Promise((resolve, reject) => {
+        const w = new Worker('/worker.js', { type: 'module' });
+        w.onmessage = (e) => { w.terminate(); resolve(e.data); };
+        w.onerror = (e) => { w.terminate(); reject(new Error(e.message || 'worker error')); };
+        w.postMessage({ id: idx, file, level: LEVEL });
+      });
+      if (!out || !out.ok || !out.blob) throw new Error('bad result');
+      const outBuf = await out.blob.arrayBuffer();
+      bytesOut += outBuf.byteLength;
+      await fetch('/save?rel=' + encodeURIComponent(rel), { method: 'POST', body: outBuf });
+      ok++;
+    } catch (err) {
+      fail++; failures.push(rel + ' :: ' + err.message);
+    }
+    if ((ok + fail) % 10 === 0) log(ok + '/' + list.length + ' 完成，失败 ' + fail);
+  }
+}
+
+await Promise.all(Array.from({ length: CONCURRENCY }, worker));
+window.__result = { total: list.length, ok, fail, bytesIn, bytesOut, failures: failures.slice(0, 20) };
+log('完成 ' + ok + '/' + list.length);
+</script>

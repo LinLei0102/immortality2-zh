@@ -176,6 +176,27 @@ rm -rf immortalityidle.github.io/{docs,node_modules,.git,build,.angular} \
 
 > 删掉 `.git` 后 `apply.sh` 会自动改用 `patch -p1` 兜底；需要重新同步上游时用 `git clone --depth 1` 覆盖即可。
 
+## 图片压缩（可选）
+
+游戏素材共 603 张 PNG（260.9 MB）。用 **docsmall 的同款编码器**（其 web worker，档位 `normal`：JPEG/WebP 质量 0.75、PNG 调色板 128 色）在本地批量压缩：
+
+```bash
+cd tools/compress && npm i          # 仅需 puppeteer-core
+node run.mjs --out compressed/images   # 全量压缩（约 20 秒）
+node select.mjs                        # 按画质阈值筛选，输出 compressed/final
+```
+
+`select.mjs` 的质量门槛：**PSNR ≥ 30 dB 且体积必须变小**，否则保留原图。
+
+| 指标 | 结果 |
+|---|---|
+| 压缩率 | 260.9 MB → **71.8 MB（-72.5%）** |
+| 替换 | 446 张（平均 PSNR **39.7 dB**） |
+| 保留原图 | 157 张（PNG 调色板化后变差或体积反而变大） |
+| 线上验证 | `activities/alchemy0.png`：925,955 → **197,922** 字节 |
+
+> 小图标（48×48 的物品图标）调色板化后损失明显（PSNR 25–28 dB），已被阈值拦下，保持原图。
+
 ## 已知边界
 
 - **图标绝不翻译**：Material 图标用英文连字（`shield`、`store`）渲染，翻译会退化成文字。

@@ -1,0 +1,12 @@
+activities/contemplateWater0.png
+activities/pullTheSun0.png
+items/beans.png
+items/herb_foxglove.png
+items/metalGem.png
+memories/followers0.png
+monsters/Crognaslark.png
+monsters/kraken.png
+monsters/sphinx.png
+rawmonsters/Crognaslark.png
+rawmonsters/kobold.png
+rawmonsters/snake.png
