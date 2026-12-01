@@ -11,6 +11,52 @@ index f6672686..cf6b1ce3 100644
    savedAssignments: SavedAssignments[];
    triggers: AssignmentTrigger[];
    attributeKeys: string[];
+diff --git a/src/app/game-state/game-state.service.ts b/src/app/game-state/game-state.service.ts
+index 049dca6e..4718dc6c 100644
+--- a/src/app/game-state/game-state.service.ts
++++ b/src/app/game-state/game-state.service.ts
+@@ -1809,21 +1809,26 @@ export class GameStateService {
+     }, 10);
+   }
+ 
+-  getDeploymentFlavor() {
+-    let href = window.location.href;
+-    if (href === 'http://localhost:4200/' || href.includes('devtunnels.ms')) {
+-      // development, use the standard save
+-      return '';
+-    } else if (href === 'https://immortalityidle.github.io/' || href === 'https://immortalityidle.github.io/old/') {
+-      // main game branch or old branch, use the standard save
+-      return '';
+-    } else if (href.includes('https://immortalityidle.github.io/')) {
+-      href = href.substring(0, href.length - 1); // trim the trailing slash
+-      return href.substring(href.lastIndexOf('/') + 1); //return the deployed branch so that the saves can be different for each branch
+-    }
+-    throw new Error('Hey, someone stole this game!'); // mess with whoever is hosting the game somewhere else and doesn't know enough javascript to fix this.
+-  }
+-
++  getDeploymentFlavor() {
++    // 本地开发与官方站点使用标准存档；其余托管位置按 host + path 生成独立存档分区。
++    // 原实现会直接 throw，导致自建托管无法存档；汉化版改为宽容处理。
++    let href = window.location.href;
++    if (href === 'http://localhost:4200/' || href.includes('devtunnels.ms')) {
++      return '';
++    }
++    try {
++      const url = new URL(href);
++      const host = url.hostname;
++      const path = url.pathname.replace(/\//g, '-').replace(/^-|-$/g, '');
++      if (host === 'immortalityidle.github.io' && (url.pathname === '/' || url.pathname === '/old/')) {
++        return '';
++      }
++      const base = (host === 'localhost' || host === '127.0.0.1') ? '' : host.split('.')[0];
++      return ['zh', base, path].filter(Boolean).join('-');
++    } catch (e) {
++      return 'zh';
++    }
++  }
+   public joinTheGodsClick() {
+     if (
+       !confirm(
 diff --git a/src/app/layout-options-modal/layout-options-modal.component.ts b/src/app/layout-options-modal/layout-options-modal.component.ts
 index 20d90b0e..e8700d9b 100644
 --- a/src/app/layout-options-modal/layout-options-modal.component.ts
@@ -80,7 +126,7 @@ index 3061d07a..eeed53d5 100644
    statusMaxes: string[];
  
 diff --git a/src/index.html b/src/index.html
-index e48dcf4e..85819b15 100644
+index e48dcf4e..59189000 100644
 --- a/src/index.html
 +++ b/src/index.html
 @@ -1,5 +1,5 @@
@@ -97,8 +143,8 @@ index e48dcf4e..85819b15 100644
 -  <link rel="icon" type="image/x-icon" href="./assets/images/favicon.png">
 +  <link rel="icon" type="image/x-icon" href="./assets/images/favicon.png">
 +  <!-- Immortality Idle 2 简体中文覆盖层 -->
-+  <script src="assets/zh/zh-dict.js?v=1796115312980"></script>
-+  <script src="assets/zh/zh-overlay.js?v=1796115312980"></script>
++  <script src="assets/zh/zh-dict.js?v=1796115679599"></script>
++  <script src="assets/zh/zh-overlay.js?v=1796115679599"></script>
  </head>
  <body class="mat-typography">
    <app-root class="appRoot">

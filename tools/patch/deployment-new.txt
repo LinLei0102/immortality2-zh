@@ -1,0 +1,20 @@
+  getDeploymentFlavor() {
+    // 本地开发与官方站点使用标准存档；其余托管位置按 host + path 生成独立存档分区。
+    // 原实现会直接 throw，导致自建托管无法存档；汉化版改为宽容处理。
+    let href = window.location.href;
+    if (href === 'http://localhost:4200/' || href.includes('devtunnels.ms')) {
+      return '';
+    }
+    try {
+      const url = new URL(href);
+      const host = url.hostname;
+      const path = url.pathname.replace(/\//g, '-').replace(/^-|-$/g, '');
+      if (host === 'immortalityidle.github.io' && (url.pathname === '/' || url.pathname === '/old/')) {
+        return '';
+      }
+      const base = (host === 'localhost' || host === '127.0.0.1') ? '' : host.split('.')[0];
+      return ['zh', base, path].filter(Boolean).join('-');
+    } catch (e) {
+      return 'zh';
+    }
+  }

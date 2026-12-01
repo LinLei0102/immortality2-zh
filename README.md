@@ -23,6 +23,56 @@
 | ![](docs/cover-options.png) | ![](docs/cover-tooltip.png) | ![](docs/cover-tutorial.png) |
 
 ---
+## 在线托管（GitHub Pages）
+
+汉化版可以整站托管，玩家直接在线游玩，无需安装。
+
+### 1. 生产构建
+
+```bash
+cd immortalityidle.github.io
+npx ng build --configuration production --base-href ./
+# 产物：immortalityidle.github.io/build/browser（约 375 MB）
+```
+
+> `--base-href ./` 是必须的：GitHub Pages 站点位于 `/<仓库名>/` 子路径下，绝对路径会 404。
+
+### 2. 新建空仓库并推送产物
+
+在 GitHub 建一个空仓库（不要初始化 README），然后：
+
+```powershell
+.\scripts\publish-pages.ps1 -RepoUrl git@github.com:<你的账号>/immortality2-zh.git
+```
+
+```bash
+# 或 bash
+./scripts/publish-pages.sh git@github.com:<你的账号>/immortality2-zh.git
+```
+
+脚本会把 `build/browser` 复制到临时目录、补上 `.nojekyll`、提交并**强推**到目标仓库的 `gh-pages` 分支。
+
+### 3. 开启 Pages
+
+仓库 **Settings → Pages** → Source 选 `Deploy from a branch` → 分支 `gh-pages` / 目录 `/` → 保存。
+几分钟后访问：
+
+```
+https://<你的账号>.github.io/<仓库名>/
+```
+
+### 托管须知
+
+| 项目 | 说明 |
+|---|---|
+| 体积 | 约 375 MB（图片 263 MB + 音乐 110 MB + 代码 ~1 MB）。首次推送较慢；GitHub 单文件上限 100 MB、仓库建议 < 1 GB |
+| 想更小 | 删除 `assets/music`（省 110 MB，游戏静音运行）或压缩 `assets/images` |
+| 存档隔离 | 游戏按 **host + 路径** 生成存档键（如 `...zh-<账号>-<仓库>`），与本地调试存档互不影响 |
+| 防盗校验 | 原始游戏在非官方域名会 throw（"someone stole this game!"）导致无法存档；汉化版已改写为宽容处理 |
+| 自定义域名 | Pages 支持绑定域名，绑定后存档键随域名变化，属于新档 |
+
+---
+
 ## 目录结构
 
 ```

@@ -6,6 +6,7 @@ node_modules/
 tools/browser/node_modules/
 .angular/
 dist-cache/
+.deploy-tmp/
 
 # 截图与临时产物
 tools/shots/*.png
