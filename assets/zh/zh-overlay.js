@@ -247,9 +247,18 @@
     window.alert = function (msg) { return a(zhNative(msg)); };
   }
 
+  function translateTitle() {
+    try {
+      var t = document.title;
+      if (!t || !/[A-Za-z]{2,}/.test(t)) return;
+      var tt = translateString(t);
+      if (tt && tt !== t) document.title = tt;
+    } catch (e) {}
+  }
+
   function setEnabled(v) {
     enabled = !!v;
-    if (enabled) walk(document.body); else restore(document.body);
+    if (enabled) { walk(document.body); translateTitle(); } else restore(document.body);
     try { localStorage.setItem('zh_overlay_enabled', enabled ? '1' : '0'); } catch (e) {}
   }
 
@@ -258,7 +267,7 @@
     try { pref = localStorage.getItem('zh_overlay_enabled'); } catch (e) {}
     mo.observe(document.body, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['value', 'placeholder', 'title', 'aria-label', 'alt'] });
     enabled = pref === '0' ? false : true;
-    if (enabled) walk(document.body);
+    if (enabled) { walk(document.body); translateTitle(); }
     // 周期性兜底：任何遗漏/后插入的节点 2 秒内一定被处理
     function translateTextInputs() {
       try {
