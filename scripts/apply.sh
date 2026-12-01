@@ -18,11 +18,22 @@ cp "$DIST/zh-dict.js" "$DIST/zh-overlay.js" "$REPO/src/assets/zh/"
 echo "  已复制 zh-dict.js / zh-overlay.js"
 
 PATCH="$ROOT/patch/zh-localization.patch"
-if [ -f "$PATCH" ] && git -C "$REPO" rev-parse --is-inside-work-tree >/dev/null 2>&1; then
-  if git -C "$REPO" apply --3way "$PATCH" 2>/dev/null; then
-    echo "  已应用源码补丁"
+if [ -f "$PATCH" ]; then
+  if git -C "$REPO" rev-parse --is-inside-work-tree >/dev/null 2>&1; then
+    if git -C "$REPO" apply --3way "$PATCH" 2>/dev/null; then
+      echo "  已应用源码补丁"
+    else
+      echo "  补丁未应用（可能已应用过），请手动核对选项面板与 index.html"
+    fi
+  elif command -v patch >/dev/null 2>&1; then
+    # 没有 .git（例如精简过的本地副本）时用 patch 兜底
+    if ( cd "$REPO" && patch -p1 --forward --silent < "$PATCH" ); then
+      echo "  已用 patch 应用源码补丁"
+    else
+      echo "  补丁未应用（可能已应用过）"
+    fi
   else
-    echo "  补丁未应用（可能已应用过），请手动核对选项面板与 index.html"
+    echo "  目标不是 git 仓库且系统无 patch 命令，跳过补丁"
   fi
 fi
 

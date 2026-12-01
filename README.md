@@ -154,6 +154,28 @@ zhReport()                  // 返回仍含英文的文本节点（含 tag / cla
 
 ---
 
+## 本地目录瘦身（可选）
+
+完整环境约 **3.2 GB**，其中真正需要长期保留的只有约 **380 MB**。可安全删除的内容与恢复方式：
+
+| 目录 | 占用 | 说明 | 恢复方式 |
+|---|---|---|---|
+| `immortalityidle.github.io/docs/` | 1.1 GB | 游戏自带的成品站点副本（含 v1/old/experimental），构建用不到 | 重新 clone 即可 |
+| `immortalityidle.github.io/node_modules/` | 526 MB | 构建依赖 | `npm install`（配合 `npm install-scripts approve esbuild @parcel/watcher lmdb msgpackr-extract nx` + `npm rebuild`） |
+| `immortalityidle.github.io/.git/` | 462 MB | 游戏仓库历史 | `git clone --depth 1` 重新获取 |
+| `immortalityidle.github.io/build/` | 375 MB | 生产构建产物 | `npx ng build --configuration production --base-href ./` |
+| `.deploy-tmp/` | ~370 MB | 发布用临时工作副本 | 下次发布自动重建（`blob:none` 只取树对象，很快） |
+| `tools/browser/node_modules/` | 33 MB | 浏览器自检脚本依赖 | `cd tools/browser && npm install` |
+| `immortalityidle.github.io/.angular/` | 11 MB | 构建缓存 | 自动生成 |
+
+```bash
+# 一键瘦身（保留源码与词典）
+rm -rf immortalityidle.github.io/{docs,node_modules,.git,build,.angular} \
+       .deploy-tmp tools/browser/node_modules
+```
+
+> 删掉 `.git` 后 `apply.sh` 会自动改用 `patch -p1` 兜底；需要重新同步上游时用 `git clone --depth 1` 覆盖即可。
+
 ## 已知边界
 
 - **图标绝不翻译**：Material 图标用英文连字（`shield`、`store`）渲染，翻译会退化成文字。
