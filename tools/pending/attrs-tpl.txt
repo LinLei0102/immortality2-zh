@@ -1,0 +1,17 @@
+{} is a level {} {}.<br>{}<br> {} has followed you for {} years and will serve for another {} more years.<br>Daily cost: {}
+{}<br>{}
+{} form. Click to change to a new form.
+{}.<br>{}<br>Shift-click items to use them.<br>Shift-click or Ctrl-click this button to use more of them.
+{}<br> Costs {} Taels per day<br> {}
+{}<br>A better home will require {} taels, {} land, and cost you {} tael(s) per day in upkeep.
+Auto-{}.<br>{}<br>You can change this in the options menu later if you change your mind.<br>Ctrl-click items to auto-use.
+Defense.<br>Reduces damage when a monster hits you.<br>Based on your toughness and armor.{}
+Now Playing: {}
+Sell all the {}(s) in the whole inventory.
+Sell all the {}(s) in this inventory slot for {} taels.<br>Shift-right-click items to sell the stack.
+Sell one {} for {} taels.<br>Right-click items to sell.
+This value will only apply to new {}s.<br>You'll have to dismiss current {}s yourself.
+Upgrade for {} Taels and {} land
+Wisely {}.<br>Automatically eat appropriate amounts of this food.<br>You can change settings for this in the options menu.
+Yang: {}<br> Yin: {}<br> Your balance is {}.<br> A proper balance of Yin and Yang will strengthen you in combat and allow you develop your aptitudes more effectively.
+Your aptitude of {} multiplies your {} gains by {}.

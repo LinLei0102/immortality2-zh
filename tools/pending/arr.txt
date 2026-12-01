@@ -1,0 +1,396 @@
+Hades has asked you to negotiate a peace with his new mother-in-law.
+Increases all your basic attributes by a small amount and provides a little money.
+Increases charisma, intelligence, and spirituality.
+Increases strength and speed.
+Make sure you have enough magical power before attempting this.
+Odd Jobs
+Sells whatever you have in your shopfront.
+A portal that will transform you back into a god, if you have proven you are worthy to return.
+A very advanced cultivation technique. Make sure you have achieved a deep understanding of elemental balance before attempting this. Gives you a small chance of increasing your Qi capabilities.
+Add some musical flair to your begging.
+Alchemy
+An advanced divine cultivation technique. Improve your divinity in every way.
+An advanced magical technique.
+An divine being's cultivation technique. Balance your attributes and your lore, and improve yourself in every way.
+An immortal's cultivation technique. Balance your attributes and your lore, and improve yourself in every way.
+and your gemologist followers to extract raw spirit energy from spirit gems.
+Aphrodite insists that you join her for a series of spa treatments before your duel. You will need to provide the supplies.
+Apparently not all of Hera's children came from her union with Zeus. This one seems more like a pure embodiment of her jealousy and rage.
+Apprentice Alchemy
+Apprentice Blacksmithing
+Apprentice Formation Creation
+Apprentice Leatherworking
+Apprentice Woodworking
+As if the saw-weilding demons weren't bad enough, this place is a haven for fiendish bureaucrats. Huge piles of paper containing the contracts, covenants, bylaws, stipulations, regulations, and heretofor unspecified legal nonsense for this hell. Maybe if you go through them carefully, you can find a loophole to get yourself an audience with the boss.
+Assemble bricks, mortar, and scaffolding to construct the next level of your tower. You will need a lot of expert help for this.
+Athena sits across a marble table from you, ready to play.
+Attach Chains to the Island
+Attack Climbers
+Balance the flow of your chi and widen your meridians.
+Balance Your Chi
+Become a moneylender and make some real money. You'll need a shopfront of some kind.
+Become one with the tree.<br>Delve into the mysteries of wood.<br>Advance your understanding of all Tao concepts that stem from wood, ignoring your chosen contemplation.
+Begging
+Blacksmithing
+Body Cultivation
+Brew power, precipitate life, stir in some magic, and create consumable miracles.
+Bring down your mighty hammer and create works of metal wonder.
+Build Scaffolding
+Build the Next Level
+Build your physical power, master your craft, and create weapons.
+Burn Money
+Burn mortal realm money to receive hell money.
+Burning Things
+Burns a huge pile of mortal money (one million taels). Gives you some hell money.
+Carve pure poetry in wooden form.
+Carve wood into useful items.
+Cast your mind into the stone.<br>Delve into the mysteries of earth.<br>Advance your understanding of all Tao concepts that stem from earth, ignoring your chosen contemplation.
+Celestial Meditation
+Challenge Lord Yama
+Challenge the goddess of strategy to a strategy board game.
+Charm your way into civic leadership.
+Chopping Wood
+Clear a fallow plot of farmland into an empty plot of land.
+Clearing Land
+Climb the Mountain
+Combat Training
+Communing With Divinity
+Compile your research and if you have done enough you may produce a Tome of Wind Control.
+Conquer More Territory
+Contemplate Earth
+Contemplate Fire
+Contemplate Metal
+Contemplate Water
+Contemplate Wood
+Convert hides into leather items.
+Cooking
+Copper Mining
+Core Cultivation
+Costs 1M taels. Gives you a small chance of finding a follower, if you are powerful enough to attract any.
+Crafting With Hephaestus
+Create amazing potions and pills.
+Create an Everlasting Brick
+Create bricks sturdy enough to support the weight of your tower.
+Create the best of wooden weapons.
+Create the fanciest pants you can imagine. Maybe some boots, too.
+Create the most divine meals. You will need a cooking workstation worthy of you.
+Create useful and beautiful metal objects. You might produce a decent weapon occasionally.
+Cultivate the crops in your fields. This is a waste of time if you don't have planted fields ready to work.
+Delivering Messages
+Delve deep into wind lore to understand how the neverending storm can be controlled.
+Demeter points you to where she last saw her daughter. You can discern faint signs of her passing.
+Dig for treasure unique to the dark realm where Hades dwells.
+Dig in the ground for usable minerals.
+Digging in the black depths may seem hopeless at first, but Hades assures you that treasures can be found if you persist.
+Direct your magical energy into extending your lifespan, making you live longer.
+Direct your magical energy into reinforcing your physical body, making it healthier and more able to sustain damage without falling.
+Divine Cooking
+Divine Cultivation
+Divinity Portal
+Endure the Mill
+Enter a meditative state and begin your journey toward spiritual enlightenment.
+Escape from this hell
+Examine Contracts
+Extend your senses beyond the mortal realm and connect to deeper realities.
+Extend your vast magical powers into the heavens and force the stars into alignment.
+Extending Life
+Extracting Gems
+Farming
+Fashion!
+Find a nice spot on the side of the street, look sad, and put your hand out. Someone might put a coin in it if you are charasmatic enough.
+Find herbs and learn about plants
+Find out where the tomb looters here hid their stolen treasures. You might be able to reverse some of the damage they have done.
+Finding Pets
+Finding True Inner Peace
+Fishing
+Fishing with Poseidon
+Focus on the development of your body. Unblock your meridians, let your chi flow, and prepare your body for immortality.
+Focus on the development of your divine soul.
+Focus on the development of your immortal soul.
+Focus on the development of your mind. Unblock your meridians, let your chi flow, and prepare your mind for immortality.
+Focus on the development of your soul core.
+Focus your connection to fire and melt that sucker down.
+Focus your connection to water and turn that lava back to stone.
+Follow the signs to search for Persephone.
+Forge a chain strong enough to pull the island from the depths.
+Forge chains strong enough for divine purposes.
+Forge Hammer
+Forge Unbreakable Chain
+Forging Divine Chains
+Formation Creation
+Gather Armies
+Gather troops into armies. This will require vast amounts of food and money.
+Gathering Herbs
+Gaze into the Blaze.<br>Delve into the mysteries of fire.<br>Advance your understanding of all Tao concepts that stem from fire, ignoring your chosen contemplation.
+Gaze into the Depths.<br>Delve into the mysteries of Water.<br>Advance your understanding of all Tao concepts that stem from water, ignoring your chosen contemplation.
+Get a cauldron and do a little brewing of your own.
+Get a job at the alchemist's workshop. It smells awful but you might learn a few things.
+Get a log and learn about plants.
+Get smarter, make a few taels, and learn the secrets of alchemy.
+Get smarter, make money, and make some decent potions or pills.
+Get smarter, make money, practice your craft. If you have some herbs, you might make a usable potion or pill.
+Gives one of your followers some experience. They might learn more if you are a better leader.
+Go looking for an enemy and call them out to battle.
+Grab your net and see if you can catch some fish.
+Has a chance of finding the exit based on your intelligence.
+Has a chance to incite a fight.
+Has a chance to make a treasure map based on your charisma.
+Has a chance to recover a relic using a treasure map.
+Has a chance to successully put a relic back based on your speed.
+Hawking Wares
+Heal Animals
+Heals an animal.
+Help the wrongful dead to escape.
+Hone every fiber of your being to martial sepremacy. Your experience in the Hell of Mirrors allowed you to examine your own combat form and understand how to improve it. Now all you need is practice.
+Honor Ancestors
+How much can this guy drink?
+Hunt Down Typhon
+Hunt for animals in the nearby woods.
+Hunting
+I'm sure you have plenty of armies for this. You wouldn't try this without enough armies, that would end badly.
+If you have a formation workstation, you can make some excellent formations kits.
+If you have a formation workstation, you can make some formations kits.
+If you have a formation workstation, you can make some simple formations kits.
+If you have a formation workstation, you can make some weak formations kits.
+If you have the right facilities, materials, and knowledge you might be able to create a divine chain.
+If you have the right facilities, materials, and knowledge you might be able to create an unbreakable chain.
+If you have the right followers and materials you will build the next level.
+If you have the right followers and materials you will create some everlasting bricks.
+If you have the right followers, facilities, and materials you might succeed in mixing some proper mortar.
+If you have the right materials you might succeed in setting up the scaffolding for the next level.
+If you've discovered the way to the exit, you could teach the other damned souls here the way out.
+Improve your menagerie.
+Increases charisma and intelligence and provides a little money.
+Increases charisma and provides a little money.
+Increases charisma and provides money.
+Increases charisma and provides some money.
+Increases charisma, provides money, and makes you wonder if there is more to life than just money and fame.
+Increases intelligence and strength and you might catch a fish.
+Increases speed and a good hunt provides some meat.
+Increases speed and toughness and provides a little money.
+Increases speed and toughness and provides a little money. You may make something you want to keep now and then.
+Increases speed and toughness, earn some money, create leather equipment.
+Increases strength and intelligence and provides a little money.
+Increases strength and intelligence and provides a little money. You may make something you want to keep now and then.
+Increases strength and intelligence, earn some money, create wooden equipment.
+Increases strength and sometimes finds something useful.
+Increases strength and speed and helps your fields to produce more food.
+Increases strength and toughness and provides a little money.
+Increases strength, toughness, and money.
+Increases toughness and intelligence. If you have metal ores, you can make them into bars.
+Increases your mental abilities and strengthen your aptitudes in them.
+Increases your physical abilities and strengthen your aptitudes in them.
+Increases your understanding of earth based Tao principles.
+Increases your understanding of fire based Tao principles.
+Increases your understanding of metal based Tao principles.
+Increases your understanding of water based Tao principles.
+Increases your understanding of wood based Tao principles.
+Increases your weakest lore.
+Infuse Body
+Infuse Equipment
+Infuse the power of a gem into your equipment.
+Interrogate the Damned
+Investing
+It appears that you won't be able to get a duel with any of these strange foreign gods until their urgent needs are met.<br><br>You shrug and prepare to deliver some of these scrolls to their destinations.
+It turns out that dragons love a well-prepared meal. Bring the dragon a bunch and he may be more friendly.
+Journeyman Alchemy
+Journeyman Blacksmithing
+Journeyman Formation Creation
+Journeyman Leatherworking
+Journeyman Woodworking
+Jump off your tower and practice flying. This will definitely go well for you.
+Knock a climber off the mountain.
+Learn To Fly
+Leatherworking
+Let your divine mind contemplate the eternal universe.
+Let yourself become as strong as steel.<br>Delve into the mysteries of metal.<br>Advance your understanding of all Tao concepts that stem from metal, ignoring your chosen contemplation.
+Lift it!
+Lift the Boulder Higher
+Light things on fire and watch them burn.
+Look for animals that want to be your pets.
+Look for followers willing to help you.
+Look for followers willing to serve you.
+Looking at Hephaustus and his forge, you sense there may be room for some collaboration between the two of you.
+Looking for Trouble
+Make some progress and reduce health by 1000.
+Manipulate absorbed energy, allowing you to use an Energy Manipulator workstation to convert energy between different forms.
+Manipulating Energy
+Master Alchemy
+Master Blacksmithing
+Master Formation Creation
+Master Leatherworking
+Master Woodworking
+Masterfully create formation flags, talismans, arrays, and other essential parts of kits that can help you in battle.
+Meditation
+Melt the Mountain
+Mind Cultivation
+Mine Darklight Gems
+Mining
+Mix Everlasting Mortar
+Mix mortar powerful enough to hold your mighty tower together.
+Mold metal into useful things. You might even produce something you want to keep now and then.
+Moonlight Tracking
+Move Stars
+Move the crowds with your stirring speeches.
+Offer Demeter Wealth
+Offer Demeter wealth to calm her and get her to accept the marriage of Hades and Persphones.
+Offer Food
+Offer Wealth
+Olympian Cultivation
+Open a portal to
+Open a portal to Ascend to the Divine Realm.
+Open a portal to return to the Mortal Realm.
+Open a portal to the elemental Earth Realm.
+Open a portal to the elemental Fire Realm.
+Open a portal to the elemental Metal Realm.
+Open a portal to the elemental Water Realm.
+Open a portal to the elemental Wood Realm.
+Open up your own alchemy shop.
+Open your own tannery.
+Open your own woodworking shop.
+Oration
+Play Board Games
+Plow an unused plot of land into a field for growing crops.
+Plowing Land
+Politics
+Portal to
+Portal to the Divine Realm
+Portal to the Earth Realm
+Portal to the Fire Realm
+Portal to the Metal Realm
+Portal to the Mortal Realm
+Portal to the Water Realm
+Portal to the Wood Realm
+Practice the essentials in creating formation flags, talismans, arrays, and other parts of kits that can help you in battle.<br><br>This requires expertise in many other professions.
+Prepare a Feast
+Prepare a feast fit for the gods of the Philosopher states.
+Produces one copper bar.
+Produces the worst hammer in the world.
+Providing Wine
+Pull the sun across the sky of the Philosopher States. Plotting the proper course seems to be as important as the strength and qi required to move the sun
+Pulling the Sun Across the Sky
+Purify corrupted spirit gems into life gems.
+Purifying Gems
+Recover a stolen relic. You'll need all your wits to find it even if you have one the sketchy maps the damned can provide.
+Recover a Treasure
+Recruiting Followers
+Recruiting the Damned
+Reduce health by 100.
+Refine Techniques
+Refine your family techniques.<br>You will need a dedicated training chamber in your home and at least one Technique Master follower.
+Rehabilitate Ruffian
+Replace a Treasure
+Requires lots of stamina because hellish legalese is so incredibly boring.
+Research Wind Control
+Resting
+Restores 100 Stamina, 10 Health, and 1 Qi (if unlocked).
+Restores 1000 Stamina, 100 Health, and 50 Qi.
+Restores 200 Stamina, 20 Health, and 10 Qi (if unlocked).
+Restores 300 Stamina, 30 Health, and 20 Qi (if unlocked).
+Restores 50 Stamina and 2 Health.
+Return a stolen relic to the tomb where it came from. You'll need to be quick to avoid the tomb's traps.
+Return to Lord Yama's Realm
+Return to Lord Yama's Realm and face the trials of the 18 hells.
+Return to the gates of Lord Yama's realm.
+Rockify the Lava
+Run errands, pull weeds, clean toilet pits, or do whatever else you can to earn a coin. Undignified work for a future immortal, but you have to eat to live.
+Run errands, pull weeds, clean toilet pits, or do whatever else you can to earn a coin. Undignified work for an aspiring god, but you can't manage anything more profitable when you're projecting your spirit this far.
+Search for the Exit
+Search the natural world for useful herbs.
+Searching For Persephone
+Seek out the monster Typhon and deliver some divine discipline. You'll have to find him first though, and that doesn't seem like it's going to be easy.
+Sell your stuff at a large markup. You'll need a shopfront of some kind.
+Sell your stuff at a markup. You'll need a shopfront of some kind.
+Sell your stuff for a little money. You'll need a shopfront of some kind.
+Sells whatever you have in your shopfront and uses your wealth to make more wealth. It takes money to make money!
+Send out your armies to conquer the nation.
+Set up the scaffolding for the next level of your tower.
+Shape a bar of copper into a hammer using your bare hands. This would be so much easier with an anvil and tools.
+Shopkeeping
+Smelt metal ores and fuel into usable metal. You can even keep the metal bars if you have a smelter of your own.
+Smelting
+Soul Cultivation
+Soul Food Preparation
+Spa Day
+Speak with Demeter
+Step through a portal that will transform you back into a mortal and allow you to take on special challenges.
+Street Performing
+Supply this strange drunken god with the wine he needs for his celebrations.
+Swim deep and attach one of your chains to the island, then pull.
+Swim Deeper
+Swim Deeper into the Blood
+Swim down further into the crimson depths.
+Swim down further into the depths.
+Swimming in lava is less fun that it seemed like it would be.
+Synthesizing Gems
+Take a break and get some sleep. Good sleeping habits are essential for cultivating immortal attributes.
+Take another step up the mountain. The path before you seems exceptionally jagged. Maybe you shouldn't have killed so very many little spiders.
+Take Poseidon up on his offer to go fishing.
+Talk to the Dragon
+Tame Winds
+Teach the Way to the Exit
+The beasts in these strange woods are both exotic and delicious, but hunting them is exhausting.
+The boulder is heavy, but you are strong. See how high you can lift it.
+The copper pillars here look like they're made of a decent grade of copper. It looks like you have enough slack in your chains to turn and break off some pieces.
+The dragon probably likes you enough to talk to you now, right?
+The fish in these deep waters are both exotic and delicious, and fishing for them is more relaxing than you would have expected.
+The lost souls here are searching for a way out, and they can't seem to see the portal you came in on. You could help them search for the exit they're seeking.
+The mountain is far to slippery climb. The only way you're getting to the top is to bring the top down to you.
+The murderers on this mountain look pretty distracted. It wouldn't be hard to knock them down to the bottom.
+The treatments may be exhausting, but you will look your best after this, the goddess assures you.
+These chains are really, REALLY heavy. You better plan on having an Unbreakable Chain and a good place to rest afterwards.
+This realm has the strangest laws of motion. Instead of the world moving in clean arcs around the sun, here the sun is pulled across the sky. Apollo uses a divine chariot. You'll have to use your own strength and wits. And chains. Definitely some chains.
+Track woodland beasts by the light of the moon to prove your hunting skills.
+Trades whatever you have in your shopfront for items available at the store.
+Train your followers to make them more powerful.
+Train your pets to make them more powerful.
+Training Followers
+Training Pets
+Trains your Combat Mastery.
+Trapped under the millstone like this, there's not much you can do but endure the punishment. Fortunately, you probably never went out looking for tiny spiders to squash, right?
+Try not to give up. You can do this!
+Try to calm Demeter and convince her that her daughter ran off with Hades willingly.
+Try to strike up a conversation with the dragon.
+Turn your senses inward and find pure stillness within.
+Upgrade your menagerie to reduce its energy cost, allow it to hold more pets, or strengthen its ability to empower your pets.
+Upgrading Your Menagerie
+Use a
+Use an Energy Manipulator workstation.
+Use the knowledge you have gained from foreign gods to improve the development of your divine soul.
+Use your research to tame the winds.
+Use your training chamber to improve the family technique that you have selected for refinement.
+Use your understanding of creation to generate artificial spirit gems.
+Uses 1 hell money.
+Uses 10 hell money as bait. Breaks a ruffian out of their basket and picks a fight with them.
+Uses 100,000 food. Gives you a small chance of finding a pet.
+Uses 1000 hell money. Gives you a small chance of finding a follower.
+Uses 100k food. Gives you a small chance for each pet of increasing their power. They might learn more if you are a better with animals.
+Uses a corrupted spirit gem.
+Uses a lot of stamina. How does this little guy keep this up all day?
+Uses an obscene amount of money. Use a Tome of Wind Control to tame the hurricane.
+Uses gems from your inventory.
+Uses some taels to create a gem.
+Vending
+With a combination of the foods from your land and the new ones you have discovered since leaving, you hope to create festivities jubilant enough to make Hera forget her husband's indescretions.<br><br>You are tempted to try to send Zeus to the Hell of the Mountain of Ice for a few millenia to make sure this isn't required again.
+Woodworking
+Work as a chef. If you have a cooking workstation of your own, you can even make some meals for yourself.
+Work as a spiritual chef, devoting great energy to creating food that feeds both body and soul. If you have a cooking workstation of your own, you can even make some meals for yourself.
+Work as a woodcutter, cutting logs in the forest.
+Work for the local blacksmith. You mostly pump the bellows, but at least you're learning a trade.
+Work in a tannery, where hides are turned into leather items.
+Work in a woodcarver's shop.
+Work on your own in creating formation flags, talismans, arrays, and other essential parts of kits that can help you in battle.<br><br>This requires expertise in many other professions.
+Work the forges like a true master.
+Work under a formation master to learn the basics of creating formation flags, talismans, arrays, and other essential parts of kits that can help you in battle.<br><br>This requires expertise in many other professions before you can even begin to practice it.
+Work with Hephaestus and help him craft the ultimate gift for his wife, Aphrodite.
+Works off some of that murderous karma you have built up.
+You have heard that dragons like treasure. Bring the dragon a bunch and he may be more friendly.
+You look around and realize that you have many family members and ancestors here. You should probably give them some credit for what they have done for you. And some money.
+You notice that not all the animals here are frenzied killers. Some of them are sick, wounded, and miserable. You resolve to do what good you can here.
+You recognize a bunch of the ruffians here as people who used to beat and rob you in your past lives. Perhaps you can give them some some friendly rehabilitation. With your fists.
+You rule a province by now, right? If not, this isn't going to go well.
+You will be charged for what you burn. Teaches you to love fire.
+You will certainly, probably, maybe not die doing this.
+You will need a great deal of fine food for this to work.
+You will need a vast hoard of taels for this to work.
+You've had enough of this place and learned everything these hells can teach you. Your karmic debt is paid. Challenge Lord Yama to prove you deserve your rightful place in the heavens.

@@ -1,0 +1,45 @@
+Alchemy Success! Created a {}. Keep up the good work.
+An activity is available: {}.
+Your {} effect is blocked by your enemy's immunity.
+{} (level {} {}) has left your service.
+{} gains additional power as a {}
+{} is unavailable now.
+A concept is available for contemplation: {}
+A new {} has come to learn at your feet.
+A new enemy comes to battle: {}
+A new follower shows up, but they were a {} and you don't want any more of those.
+Activity upgraded! {}
+Alchemy Success! Created a {}. Its effect gets worse the more you take.
+All of your {} are fully trained.
+Congratulations! The cycle of reincarnation has brought you back into the world. You have been born again. You are certain that lucky life number {} will be the one.
+Demeter says: "What about some of those pretty {} gems from your land that you seem to like? Those would be a fine addition to the bride price. Let\'s say 100 of them."
+Extracted {} raw spirit energy from {} gems.
+The power of darklight prevents {} from healing {}.
+The power of darklight prevents {} from healing the enemy.
+The power of your understanding of the void cancels the enemy's {}
+They just keep coming! Two more {} appear!
+You add {} power to your {}
+You and your followers baked a batch of {}everlastingBrick{}s
+You and your followers made some {}everlastingMortar{}
+You don't have enough {} to do {} so you spend the day recovering instead.
+You don't have enough room for the {} so you sell it.
+You don't have enough room for the {} so you throw it away.
+You don't meet the requirements to do {} right now.
+You fail to train any {} because you don't have any.
+You finished upgrading your home. You now live in a {}
+You have expanded your available locations and can now explore {}
+You made {}scaffolding{}
+You manage to kill {}
+You need access to {} to begin this task.
+You start upgrading your home to a {}
+You started your journey on {} and achieved godhood on {}.
+You started your journey on {} and succeeded in your quest on {}.
+You took {} days over {} lifetimes to claim your throne on Mount Penglai.
+You took {} days over {} lifetimes to overcome death.
+You were too exhausted to do {} today, but you are getting better.
+Your attack healed you for {} as you struck the enemy.
+Your follower {} passed away from old age and was not replaced because of your choices in follower jobs.
+Your follower {} passed away from old age but was replaced by their child {}.
+Your hard work paid off! You created a new weapon: {}!
+Your hard work paid off! You created some armor: {}!
+Your ice shield blocks the enemy's {}

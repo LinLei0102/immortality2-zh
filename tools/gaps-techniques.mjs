@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+const g = fs.readFileSync('immortalityidle.github.io/src/assets/zh/zh-dict.js', 'utf8');
+const D = JSON.parse(g.slice(g.indexOf('{'), g.lastIndexOf('};', g.indexOf('window.__ZH_PATTERNS')) + 1));
+const raw = fs.readFileSync('immortalityidle.github.io/src/app/game-state/battle.service.ts', 'utf8');
+const out = new Map();
+for (const m of raw.matchAll(/export const (TECHNIQUE_[A-Z_]+)\s*=\s*'((?:\\.|[^'\\])*)'/g)) out.set(m[2], (out.get(m[2]) || 0) + 1);
+const list = [...out.keys()];
+const miss = list.filter((s) => D[s] === undefined);
+console.log('功法精炼描述', list.length, '| 未覆盖', miss.length);
+miss.forEach((s) => console.log(' -', s.slice(0, 90)));

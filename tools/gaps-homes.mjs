@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+const g = fs.readFileSync('immortalityidle.github.io/src/assets/zh/zh-dict.js', 'utf8');
+const D = JSON.parse(g.slice(g.indexOf('{'), g.lastIndexOf('};', g.indexOf('window.__ZH_PATTERNS')) + 1));
+const raw = fs.readFileSync('immortalityidle.github.io/src/app/game-state/home.service.ts', 'utf8');
+const names = new Set();
+const re = /name:\s*'((?:\\.|[^'\\])*)'/g;
+let m;
+while ((m = re.exec(raw))) names.add(m[1]);
+const miss = [...names].filter((n) => !D[n]);
+console.log('住宅名', names.size, '| 未覆盖', miss.length, JSON.stringify(miss));

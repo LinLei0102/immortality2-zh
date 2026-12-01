@@ -1,0 +1,2 @@
+const fs=require('fs');const p='src/index.html';let s=fs.readFileSync(p,'utf8');
+if(!s.includes('zh-overlay.js')){s=s.replace('  <link rel="icon" type="image/x-icon" href="./assets/images/favicon.png">','  <link rel="icon" type="image/x-icon" href="./assets/images/favicon.png">\n  <!-- Immortality Idle 2 简体中文覆盖层 -->\n  <script src="assets/zh/zh-dict.js"></script>\n  <script src="assets/zh/zh-overlay.js"></script>');fs.writeFileSync(p,s);console.log('patched');}else{console.log('already');}

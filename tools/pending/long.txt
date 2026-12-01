@@ -1,0 +1,91 @@
+} @if (homeService.displayHome.hasFurniture() && (!hellService.inHell() || homeService.hellHome())) {
+@if (!pantheon.collapsed()) { @for (god of pantheon.gods; track god.name()) { @if (god.discovered()) {
+} } @for (prefix of battleService.techniqueEffectsList; track prefix.value) { @if (prefix.discovered){
+{{(itemStack?.item) ? (itemStack?.item?.name | titlecase) + '. ' + (itemStack?.item?.description) : ''}}
+} @if ((inventoryService.displaySelectedItem.type() === 'food' && inventoryService.autoEatUnlocked())) {
+@for (activityType of activityService.lifeActivities | keyvalue: originalOrder; track activityType.key){
+} } @for (prefix of battleService.techniqueAttributeList; track prefix.value) { @if (prefix.discovered){
+@for (displayTechnique of battleService.displayLibraryTechniques; track displayTechnique.trackField()) {
+} @if (impossibleTaskService.activeTaskIndex === -1 && impossibleTaskService.nextTask === task.taskType) {
+Save The game autosaves every few minutes, but click here if you want to manually save the game right now.
+@for (prefix of battleService.techniquePrefixAdjectiveList; track prefix.value) { @if (prefix.discovered){
+{{entry.userDisabled ? 'Enable this activity on the schedule.' : 'Disable this activity on the schedule.'}}
+' + (characterService.equipment.head.description) : ''}}"> @if (characterService.equipment.head?.imageFile){
+' + (characterService.equipment.body.description) : ''}}"> @if (characterService.equipment.body?.imageFile){
+' + (characterService.equipment.legs.description) : ''}}"> @if (characterService.equipment.legs?.imageFile){
+' + (characterService.equipment.feet.description) : ''}}"> @if (characterService.equipment.feet?.imageFile){
+@for (enemy of battleService.displayEnemies; track enemy.name(); let firstEnemy = $first) { @if (!firstEnemy){
+@if (hellService.currentHellDisplayStatus.tasksComplete() && !hellService.currentHellDisplayStatus.hidden()) {
+This value will only apply to new {{followerType}}s. You'll have to dismiss current {{followerType}}s yourself.
+} @else { @if (homeService.displayHome.maxWorkstations() && (!hellService.inHell() || homeService.hellHome())) {
+} @for (technique of battleService.displayTechniques; track technique.trackField()) { @if (technique.unlocked()){
+@if (!characterService.inSeclusion()){ @for (panelLayout of gameStateService.layout() ?? []; track panelLayout.id){
+' + (characterService.equipment.leftHand.description) : ''}}"> @if (characterService.equipment.leftHand?.imageFile){
+' + (characterService.equipment.rightHand.description) : ''}}"> @if (characterService.equipment.rightHand?.imageFile){
+@if (characterService.immortal() && !hellService.inHell() && !hellService.hellUnlocked() && !characterService.god()) {
+@for (displayItemStack of inventoryService.displayItemStacks; track displayItemStack.id(); let idx = $index) { @if (idx
+@for (achievement of achievementService.achievements; track $index + '' + achievement.unlocked + achievement.disabled) {
+Only starting your journey to immortality from the beginning again (Hard Reset) will prove you never took the easy path.
+The more Family Techniques you already have, the longer it will take to develop a new one."> / Family Techniques Developed
+} @if ((inventoryService.displaySelectedItem.type() === 'equipment' || inventoryService.displaySelectedItem.pouchable())) {
+Balance between automatically using and selling this item. You can change this in the options menu later if you change your mind.
+@for (displayTechnique of battleService.displayTechniques; track displayTechnique.trackField()) { @if (displayTechnique.unlocked()){
+You have consumed Empowerment Pills which multiplies all your attribute gains by . You will always keep this bonus, even after ascending.
+@for (job of followerService.jobs | keyvalue; track job) { @if (!job.value.hidden && (job.value.pet === pets || (!job.value.pet && !pets))) {
+Sell one {{inventoryService.displaySelectedItem.name()}} for {{inventoryService.displaySelectedItem.value()}} taels. Right-click items to sell.
+Add a trigger to change schedules automatically. Triggers are activated in order, once per lifetime, as the selected attributes reach the chosen values.
+Add a trigger to change assignments automatically. Triggers are activated in order, once per lifetime, as the selected attributes reach the chosen values.
+Regular People Shop A store that sells regular stuff for regular mortals. You are destined for immortality, but you might want some stuff from here anyway.
+@for (entry of inventoryService.autoSellEntries; track entry; let i = $index) { @if (i === 0 || inventoryService.autoSellEntries[i - 1].type !== entry.type){
+@for (displayItemStack of inventoryService.displayItemStacks; track displayItemStack.id(); let idx = $index) { @if (idx >= inventoryService.heirloomSlots()){
+{{(characterService.equipment.head !== null) ? (characterService.equipment.head.name | titlecase) + '. ' + (characterService.equipment.head.description) : ''}}
+{{(characterService.equipment.body !== null) ? (characterService.equipment.body.name | titlecase) + '. ' + (characterService.equipment.body.description) : ''}}
+{{(characterService.equipment.legs !== null) ? (characterService.equipment.legs.name | titlecase) + '. ' + (characterService.equipment.legs.description) : ''}}
+{{(characterService.equipment.feet !== null) ? (characterService.equipment.feet.name | titlecase) + '. ' + (characterService.equipment.feet.description) : ''}}
+} @else { @for (entry of activityService.activityLoop; track entry; let indexOfelement = $index) { @if (activityService.getActivityName(entry.activity) !== '') {
+@for (displayActivity of activityService.displayActivities; track displayActivity.trackField(); let indexOfelement = $index) { @if (displayActivity.displayed()) {
+You will retain most of your achievements, your automatic behaviors, your Tao contemplation, and your understanding of the workings of the universe (game panels).
+} @if ((inventoryService.displaySelectedItem.useLabel() !== '' && inventoryService.displaySelectedItem.type() !== 'food' && inventoryService.autoUseUnlocked())) {
+Banked time accrues slowly as you play or more quickly when you pause or take a break. You can use banked time to make each moment feel as though ten have passed.
+Automatically sell this kind of item whenever you get one. You can change this in the options menu later if you change your mind. Ctrl-right-click items to autosell.
+Wisely {{inventoryService.displaySelectedItem.useLabel()}}. Automatically eat appropriate amounts of this food. You can change settings for this in the options menu.
+The game autosaves every few minutes, but click here if you want to manually save the game right now." class="iconButton" aria-label="Save" aria-hidden="false"> save
+@for (activity of activityService.portals; track activity.name + '' + activity.level; let indexOfelement = $index) { @if (activity.discovered || activity.unlocked) {
+Your aptitude of {{attribute.value.displayAptitude() | bigNumber}} multiplies your {{attribute.key | camelToTitle}} gains by {{attribute.value.aptitudeMult | bigNumber}}.
+{{(characterService.equipment.leftHand !== null) ? (characterService.equipment.leftHand.name | titlecase) + '. ' + (characterService.equipment.leftHand.description) : ''}}
+{{(characterService.equipment.rightHand !== null) ? (characterService.equipment.rightHand.name | titlecase) + '. ' + (characterService.equipment.rightHand.description) : ''}}
+Upgrade for {{followerService.hqs[followerService.hq].upgradeMoneyCost | displayPrice}} Taels and {{followerService.hqs[followerService.hq].upgradeLandCost | bigNumber}} land
+} @if (inventoryService.autoSellUnlocked() && inventoryService.displaySelectedItem.sellable() && !inventoryService.displaySelectedItem.equipment() && !hellService.inHell()) {
+} @if ((inventoryService.autoequipBestArmor && inventoryService.autoArmorMergeUnlocked) || (inventoryService.autoequipBestWeapon && inventoryService.autoWeaponMergeUnlocked)) {
+@for (balanceItem of inventoryService.autoBalanceItems; track balanceItem; let i = $index) { @if (i === 0 || inventoryService.autoBalanceItems[i - 1].type !== balanceItem.type){
+You will not be able to see or interact with most game functions until you leave seclusion." class="iconButton" aria-label="Enter Seclusion" aria-hidden="false"> self_improvement
+Defense. Reduces damage when a monster hits you. Based on your toughness and armor.{{characterService.righteousWrathUnlocked ? ' Doubled by the power of your righteous wrath.':''}}
+@for (entry of inventoryService.autoUseEntries; track entry; let i = $index) { @if (entry.type !== 'food'){ @if (i === 0 || inventoryService.autoUseEntries[i - 1].type !== entry.type){
+{{followerService.hqs[followerService.hq].description}} Costs {{followerService.hqs[followerService.hq].moneyPerDay | displayPrice}} Taels per day {{followerService.leftoverHQCostDisplay()}}
+@for (displayActivity of activityService.displayActivities; track displayActivity.trackField(); let indexOfelement = $index) { @if (displayActivity.displayed() && !displayActivity.hidden()) {
+You are destined for immortality, but you might want some stuff from here anyway." class="iconButton" aria-label="Store" aria-hidden="false" (click)="commonButtonsService.storeClicked()"> store
+Sell all the {{inventoryService.displaySelectedItem.name()}}(s) in this inventory slot for {{inventoryService.displaySelectedItem.stackValue()}} taels. Shift-right-click items to sell the stack.
+A store that sells special manuals for aspiring immortals." class="iconButton" aria-label="Manual Store" aria-hidden="false" [ngClass]="{highlighted: storeService.isManualAvailable()}"> local_library
+{{inventoryService.displaySelectedItem.useLabel()}}. {{inventoryService.displaySelectedItem.useDescription()}} Shift-click items to use them. Shift-click or Ctrl-click this button to use more of them.
+Pause the game. Hotkey: Alt-0 to pause or spacebar to toggle. Clicking this again while paused will step time forward a single day. When paused, you can also advance one day by pressing the Enter key.
+Use the identity you established in one of your avatar challenges to fool the gods into thinking you are a whole new deity. This allows you to challenge each one anew as if they had never encountered you.
+Items in your storage ring can be preserved for your next reincarnation. They also are not used automatically like normal items, so you may need to move them into your inventory if you need to use them now.
+The game autosaves every few minutes, but click here if you want to manually save the game right now." class="iconButton" aria-label="Save" aria-hidden="false" (click)="commonButtonsService.saveClicked()"> save
+{{(itemStack?.item) ? (itemStack?.item?.name | titlecase) + '. ' + (itemStack?.item?.description) : ''}} {{((itemStack?.item?.cooldown || 0) > 0) ? ' ' + 'Cooldown: ' + itemStack?.item?.cooldown + ' ticks' : ''}}
+Auto-{{inventoryService.displaySelectedItem.useLabel()}}. {{inventoryService.displaySelectedItem.useDescription()}} You can change this in the options menu later if you change your mind. Ctrl-click items to auto-use.
+This game is much too hard and takes much too long to play to the end. Click this to make it easier and allow you to rush through the game. Be warned: you will forever be known as a cultivator who took the easy path to immortality.
+This activity requires that you go through an apprenticeship. You can only do one apprenticeship in each lifetime, so choose carefully what trade you want to learn. Once you've started, other trades may be closed off until your next life.
+} @if ((inventoryService.displaySelectedItem.useLabel() !== '' && inventoryService.displaySelectedItem.type() !== 'food' && inventoryService.autoBalanceUnlocked() && inventoryService.displaySelectedItem.sellable()) && !hellService.inHell()) {
+@for (attribute of attributesByGroup[group] | keyvalue: originalOrder; track attribute.value.displayKey() + attribute.value.displayValue()) { @if ((attribute.value.displayValue() !== 0 || characterService.highestAttributes[attribute.key]())) {
+Ctrl-click to toggle descending." (click)="sortClicked($event)" class="iconButton" aria-label="Sort Inventory" aria-hidden="false" [ngClass]="{highlighted: inventoryService.autoSortEnabled(), sortHighlight: inventoryService.descendingSort()}"> sort
+A store that sells special manuals for aspiring immortals." class="iconButton" aria-label="Manual Store" aria-hidden="false" [ngClass]="{highlighted: storeService.isManualAvailable()}" (click)="commonButtonsService.manualStoreClicked()"> local_library
+Yang: {{characterService.displayYang() | bigNumber}} Yin: {{characterService.displayYin() | bigNumber}} Your balance is {{healthService.balanceString}}. A proper balance of Yin and Yang will strengthen you in combat and allow you develop your aptitudes more effectively.
+You can project your spiritual self to take on a second activity while your physical body continues its work. Whatever activity you drop here will be completed each day as long as you have enough Qi to support the effort. Requires 5 Qi per day in addition to the regular requirements of the activity.
+Enter a state of seclusion, avoiding all distractions from the external world. Time will flow at an accelerated rate and you will continue with your established schedule, but you will not engage in any battles. You will not be able to see or interact with most game functions until you leave seclusion.
+{{homeService.displayHome.upgradeTooltip()}} A better home will require {{homeService.displayHome.nextHomeCost() | displayPrice}} taels, {{homeService.displayHome.nextHomeLandRequired() | bigNumber}} land, and cost you {{homeService.displayHome.nextHomeCostPerDay() | displayPrice}} tael(s) per day in upkeep.
+{{follower.name}} is a level {{follower.power}} {{follower.job | titlecase}}. {{followerService.jobs[follower.job].description}} {{follower.name}} has followed you for {{follower.age / 365 | bigNumber}} years and will serve for another {{(follower.lifespan - follower.age) / 365 | bigNumber}} more years. Daily cost: {{follower.cost | displayPrice}}
+@if (inventoryService.autoSellOldHerbs || inventoryService.autoSellOldWood || inventoryService.autoSellOldOre || inventoryService.autoSellOldHides || inventoryService.autoSellOldGemsUnlocked || inventoryService.autoSellUnlocked() || inventoryService.autoUseUnlocked() || inventoryService.autoEatUnlocked() || inventoryService.autoBalanceUnlocked()) {
+0}" [tabindex]="itemStack?.item ? '0' : '-1'" cdkDrag (cdkDragStarted)="dragStart()" (cdkDragEnded)="dragEnd()" (cdkDragMoved)="dragMoved($event)" (cdkDragReleased)="dragReleased($event)" [cdkDragData]="itemStack" [cdkDragDisabled]="!itemStack?.item" (dblclick)="pouchDoubleClicked($index, $event)" tooltip="{{(itemStack?.item) ? (itemStack?.item?.name | titlecase) + '.
+Family Techniques are special techniques that you can develop through combat experience and that are passed down to each of your descendants. If your bloodline is powerful enough to support a new Family Technique, your every combat action contributes to the development of a new one. The more Family Techniques you already have, the longer it will take to develop a new one.
+A bunch of friendly people have contributed to the game's code on github, including my brother James (jimboradley), who helped me with the initial design of the game. Other contributors include: tyege, Chall T. Dow, Patriot, Myakot, Caldwell-74, VladFurman, slaymaker1907, LiquidAlmond, vhaldemar, kagejohn, Hornsoup, OneMoreGuy, KneeAwnn, jmrd98, 1234abcdcba4321, WilliamDickerson, ghost, PotatoArt, tobbez, Ch1pless, Croebh, owenpearson, ChandlerFerry, Kleptichron, illo210, and Lamphobic. I'd like to give a big thanks to all of them and everyone from the game's Discord who contributed ideas and helped test and make this game what it is today.
+Your attributes govern what you are able to do. At first, you will only be able to perform some very simple activities. As your attributes increase, you will find new activities appearing that you can try. Many of these activities will earn you money (taels), but the amount you earn depends on your attributes and knowledge of the related lore for the job. A strong and tough blacksmith with good knowledge of metal lore will make much more each day than a weak one just beginning the trade. Many activities have advanced ranks that you can achieve by increasing your attributes, and you may even create some items so good that you want to keep them for yourself.

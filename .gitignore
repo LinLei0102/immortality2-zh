@@ -1,0 +1,16 @@
+# 游戏本体克隆（约 2.4 GB，不入库，按 README 自行 clone）
+immortalityidle.github.io/
+
+# 依赖与缓存
+node_modules/
+tools/browser/node_modules/
+.angular/
+dist-cache/
+
+# 截图与临时产物
+tools/shots/*.png
+!tools/shots/00-cover.png
+*.log
+*.tsbuildinfo
+.DS_Store
+Thumbs.db

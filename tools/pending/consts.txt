@@ -1,0 +1,42 @@
+Sect
+QiUnlocked
+ImpossibleTasks
+JoinTheGods
+HellCompletion
+DistantRealms
+money
+energy
+brutal
+fearsome
+western
+eastern
+northern
+foodYield
+homeRecovery
+armorReduction
+woodshaped
+creation
+void
+expensive
+technique master
+alchemist
+Wanderer
+Ascetic
+Loading
+transform elemental energy into spirit energy
+transform spirit energy into elemental energy
+refined metal
+Yama
+Hermes
+Ares
+Dionysus
+Artemis
+Hephaestus
+Aphrodite
+Apollo
+Athena
+Demeter
+Hera
+Poseidon
+Hades
+Zeus

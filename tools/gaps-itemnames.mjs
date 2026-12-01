@@ -1,0 +1,15 @@
+import fs from 'node:fs';
+const g = fs.readFileSync('immortalityidle.github.io/src/assets/zh/zh-dict.js', 'utf8');
+const D = JSON.parse(g.slice(g.indexOf('{'), g.lastIndexOf('};', g.indexOf('window.__ZH_PATTERNS')) + 1));
+const P = JSON.parse(g.slice(g.indexOf('[', g.indexOf('window.__ZH_PATTERNS')), g.lastIndexOf('];') + 1)).map((p) => new RegExp(p[0], p[1] || ''));
+const cov = (s) => D[s] !== undefined || P.some((re) => re.test(s));
+const raw = fs.readFileSync('immortalityidle.github.io/src/app/game-state/item-repo.service.ts', 'utf8');
+const names = new Map();
+const re = /name:\s*'((?:\\.|[^'\\])*)'/g;
+let m;
+while ((m = re.exec(raw))) names.set(m[1], (names.get(m[1]) || 0) + 1);
+const list = [...names.keys()];
+const title = (s) => s.split(' ').map((w) => (w ? w[0].toUpperCase() + w.slice(1) : w)).join(' ');
+const miss = list.filter((n) => !cov(n) && !cov(title(n)));
+console.log('物品名总数', list.length, '| 未覆盖', miss.length);
+console.log(JSON.stringify(miss));

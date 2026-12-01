@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+const g = fs.readFileSync('immortalityidle.github.io/src/assets/zh/zh-dict.js', 'utf8');
+const D = JSON.parse(g.slice(g.indexOf('{'), g.lastIndexOf('};', g.indexOf('window.__ZH_PATTERNS')) + 1));
+const raw = fs.readFileSync('immortalityidle.github.io/src/app/game-state/store.service.ts', 'utf8');
+const seg = raw.slice(raw.indexOf('qiConsistency = ['), raw.indexOf('];', raw.indexOf('qiConsistency = [')));
+const qi = [...seg.matchAll(/'((?:\\.|[^'\\])*)'/g)].map((m) => m[1]);
+console.log('qiConsistency', JSON.stringify(qi), '未覆盖', JSON.stringify(qi.filter((q) => !D[q])));
+const bl = [...raw.matchAll(/bloodlineDescription\s*=\s*\n?\s*'((?:\\.|[^'\\])*)'/g)].map((m) => m[1]);
+const uniq = [...new Set(bl)];
+console.log('bloodline variants', uniq.length, '未覆盖', uniq.filter((b) => !D[b]).length);
+uniq.filter((b) => !D[b]).forEach((b) => console.log('  -', b.slice(0, 120)));

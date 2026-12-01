@@ -1,0 +1,632 @@
+Avatar
+Completed!
+Options
+Be Reborn as a
+Uses
+Layout Options
+Tutorial
+Goal: Defeat Death Itself
+Qi
+Save
+Memories
+Ascension
+Achievements
+Game Options
+Purchase Land
+Next rank requires
+Age
+Help
+Load
+Name
+Items
+Remove
+Credits
+Max Rank
+Statistics
+Current Rank:
+Join the Gods
+Schedule Options
+Items in Inventory
+Continue developing
+Automatically restores
+Technique Development Options
+What is this activity?<br>Click to learn all about it!
+Click to learn all about it!" aria-label="Help" aria-hidden="false"> help
+Buy
+Exp
+Job
+Max
+Use
+Food
+Show
+When
+Costs
+Level
+Money
+OWNED
+Store
+Health
+Status
+Stamina
+You are
+You have
+Equipment
+Inventory
+then load
+Next Track
+Daily cost:
+more years.
+Statistics!
+Base Damage:
+combat ticks
+Discord Link
+Farm Options
+Manual Store
+Manuals Shop
+Achievements!
+or higher gem
+Change Product
+Exit Seclusion
+Previous Track
+Turn Music Off
+Activates every
+Be Reborn as an
+Enter Seclusion
+Remove Activity
+Weapon Scaling:
+Cancel Formation
+Crafting Options
+Next Music Track
+On rebirth, load
+Rename your Sect
+Change Refinement
+Inventory Options
+Damage multiplier:
+Days in seclusion:
+Immortality Idle 2
+Change Default Crop
+Change Manipulation
+Regular People Shop
+Ascension Techniques
+Change Merchant Mode
+has followed you for
+Review Your Memories
+Ascension Techniques.
+Change Equipment Slot
+Damage increases with
+Downgrade Headquarters
+spirituality and a grade
+Enemies killed this life:
+Disassemble this Technique
+Remove this schedule trigger.
+Remove this assignment trigger.
+Who made this awesome free game?
+years and will serve for another
+Confused?<br>Click here for a tutorial.
+Remove this activity from the schedule.
+A store that sells regular stuff for regular mortals.
+You can change this in the options menu later if you change your mind.
+Manuals Shop<br>A store that sells special manuals for aspiring immortals.
+Save<br>The game autosaves every few minutes, but click here if you want to manually save the game right now.
+You are cultivating in a state of seclusion, tuning out the external world to focus on your divine progression.
+Time will flow at an accelerated rate and you will continue with your established schedule, but you will not engage in any battles.
+Triggers are activated in order, once per lifetime, as the selected attributes reach the chosen values." (click)="addTrigger()"> Add a Trigger
+Set
+(s).
+Door
+Next
+old.
+Sell
+Stop
+Type
+Yin:
+(new)
+Empty
+Equip
+Field
+Pause
+Pets)
+Power
+Sales
+Start
+Taels
+Value
+Manage
+taels,
+times)
+v2.0.1
+v2.0.2
+v2.0.3
+v2.0.4
+v2.0.5
+years.
+"> help
+Balance
+Days of
+Defense
+Highest
+Inputs:
+of Land
+Wealth:
+Add Days
+Aptitude
+Auto Eat
+Auto Use
+Element:
+Fighting
+It costs
+per day.
+Previous
+Sell All
+The Game
+Thoughts
+Dark Mode
+Easy Mode
+Merge Gem
+Next Rank
+Nutrition
+Progress:
+then Sell
+times per
+Your Farm
+Your Home
+A Monster!
+Auto-Pause
+Be warned:
+Challenge!
+Change All
+Change Log
+Fast Speed
+Filter Log
+Followers)
+Gems sold:
+Good Luck!
+Hard Reset
+Hell Money
+Lifesteal:
+more piece
+Sell Stack
+Slow Speed
+Stop Using
+Throw Away
+ticks left
+Assign plot
+Assignments
+BATTLING!!!
+Change crop
+Dismiss All
+Dismiss Pet
+Earns money
+Highest qi:
+Items sold:
+Log Filters
+Manage Pets
+maximum Qi.
+Most money:
+Oldest age:
+Pills used:
+Raw Energy:
+Reincarnate
+Remove Days
+Remove plot
+Shaolin Dub
+Sir Bastion
+Split Stack
+You can add
+Auto-Use All
+Faster Speed
+has room for
+Load layout.
+of furniture
+Stop Selling
+Upgrade Home
+Upkeep Cost:
+Your Bedroom
+Your Enemies
+Add New Panel
+Auto-Sell All
+Avatar Portal
+banked ticks.
+Boss Defeated
+Current Task:
+Energy Usage:
+Fastest Speed
+Headquarters:
+Join the gods
+Plots of Land
+Potions used:
+qi each night
+Taels per day
+You live in a
+Achievements (
+Add Game Panel
+Battle Options
+Current Realm:
+Downgrade Home
+Furniture Shop
+meals per day)
+Pause on Death
+Remaining Life
+Set up a field
+Sort Ascending
+Sort Inventory
+Standard Speed
+Stop Balancing
+Tasks Complete
+You are in the
+Add Workstation
+Battle Settings
+Clear the field
+Followers died:
+Generous Gifts:
+Hide this panel
+Highest health:
+Saved Schedules
+Times Defeated:
+Your balance is
+Your Techniques
+Across All Lives
+Activity Options
+Alchemy Product:
+Auto-Balance All
+Best home owned:
+Critical Chance:
+Critical Damage:
+Disable Activity
+Dismiss Follower
+Export Game File
+Family Specialty
+Feng Shui Score:
+Highest stamina:
+Import Game File
+Infusion Target:
+Manage Followers
+Manage your pets
+Most land owned:
+No item selected
+Potion Threshold
+Take this portal
+A New Life Begins
+Active Techniques
+Add a game panel.
+Automatically Buy
+Avatar Challenge:
+Current Location:
+Enable Insta-kill
+Focused Technique
+Harvest Quantity:
+health each night
+Items overflowed:
+Return to Godhood
+Saved Assignments
+Schedule Triggers
+Sort followers by
+Target this enemy
+Total days lived:
+You have consumed
+Your Workstations
+Average harvest of
+Challenge Progress
+Export Layout File
+Flee Like A Coward
+Import Layout File
+land, and cost you
+Manage Log Filters
+Most fields owned:
+Move this panel up
+Select Workstation
+stamina each night
+Stop Wisely Eating
+Total assignments:
+Total lives lived:
+You expect to live
+Available Locations
+Berzerk Multiplier:
+Equipped food used:
+Follower recruited:
+Healthy Food Eaten:
+Highest land price:
+Inventory Capacity:
+Manuals discovered:
+Prismatic Split Gem
+Save Current Layout
+Set limit on all to
+Stop Auto-Using All
+Wisely Eaten Foods:
+Assignments Triggers
+banked moments left.
+Days spent exhausted
+Eat until Qi is full
+Followers dismissed:
+Lock panels in place
+Move this panel down
+Reset Current Layout
+Upgrade Headquarters
+Upgrading your home.
+You are not in hell.
+Add a new Workstation
+Enable All Activities
+Give my books a shot.
+Highest damage dealt:
+Highest damage taken:
+Limit Formation Power
+Manage your followers
+Open apprenticeships:
+Pause on Battle Start
+Save Current Schedule
+Stop Auto-Selling All
+Total enemies killed:
+Clear Current Schedule
+Disable All Activities
+Display the next panel
+Equipped potions used:
+Schedule this activity
+Severing Damage Bonus:
+This Life's Activities
+Unlocked Achievements:
+All Monsters Eradicated
+Background Music Volume
+Game Engine Performance
+Highest follower level:
+Remove this workstation
+s yourself.">Keep up to
+Scout Followers Enabled
+Set all fields to size:
+Stop Auto-Balancing All
+Activities Panel Options
+Creative Commons License
+Damage to Divine Beings:
+Days Until Next Harvest:
+Eat until Health is full
+Purify Mortal Attributes
+Save Current Assignments
+Attributes and Activities
+Automatically sold items:
+Automatically Sold Items:
+Automatically used items:
+Automatically Used Items:
+Completed Apprenticeships
+Consecutive harvest days:
+Eat until Stamina is full
+Game years per real hour:
+Immortality Idle Discord.
+Progress to next harvest:
+Remove this saved layout.
+Save your current layout.
+Taels per day to maintain
+You are limited to eating
+(s). You can support up to
+0}" id="activityLoopIndex0
+0}" id="activityLoopIndex1
+0}" id="activityLoopIndex2
+A better home will require
+Display the previous panel
+Game days per real second:
+Requires an apprenticeship
+Reset your current layout.
+Split this stack of items.
+Archived Techniques Library
+Eat until nutrition is full
+Family Techniques Developed
+Followers recruited lately:
+Game years per real minute:
+Stop Wisely Eating All Food
+You expect to live forever.
+(no more room for furniture)
+avatar identities available.
+Looking for the old version?
+Pieces of equipment created:
+You are currently supporting
+, released for free under the
+Archive this Family Technique
+Automatically balanced items:
+Automatically Balanced Items:
+No saved schedules to trigger
+per day to maintain your home
+Relearn this Family Technique
+Focus on this Family Technique
+more workstations to this home
+Non-food items used this life:
+Plunging through the portal...
+Remove a plot from this field.
+Reward: New more powerful pets
+Shift-click items to use them.
+While you were away you earned
+You'll have to dismiss current
+Automatically consume all pills
+Automatically stagger harvests.
+Days you gorged yourself silly:
+No saved assignments to trigger
+Shift- or Ctrl-click to add 10x
+Shift-click to toggle autosort.
+Throw this stack of items away.
+A whole new version of the game.
+Set volume for background music.
+Wisely Eat All Food in Inventory
+Default crop type for new fields:
+Harvest fields for each crop type
+Reward: New technique refinements
+Fast Game Speed.<br> Hotkey: Alt-3
+Newest messages appear at the top.
+Shift- or Ctrl-click to remove 10x
+Assign a fallow plot to this field.
+food per day.'>Pouch Food Threshold
+Load this saved set of assignments.
+Reward: More powerful armor options
+0, 'popupTextNegativeColor' : update
+Faster Game Speed.<br> Hotkey: Alt-4
+When wisely eaten food is available:
+Fastest Game Speed.<br> Hotkey: Alt-5
+Forsake this Family Technique Forever
+Remove this saved set of assignments.
+Save your current set of assignments.
+Set up a new field for growing crops.
+tael(s) per day in upkeep."> add_home
+Reward: Lifesteal Technique Refinement
+Standard Game Speed.<br> Hotkey: Alt-2
+Use banked time to accelerate reality.
+, and they also host the playable game.
+Load this saved schedule of actviities.
+Money accepted as legal tender in hell.
+Reduces damage when a monster hits you.
+Reward: More powerful pills and potions
+Reward: New Tao concepts to contemplate
+Goal: Reach 1e20 in all basic attributes
+of land laying fallow and ready to plant
+The background music includes songs from
+Avatar (unbalanced, attempt with caution)
+Ctrl-click items to auto-use."> auto_mode
+Remove this saved schedule of actviities.
+Right-click items to sell."> attach_money
+Save your current schedule of activities.
+The code for the game is hosted on github
+Turn on numbers with scientific notation.
+Your Qi is compressed as far as possible.
+Automatically equip the best gear you have
+Clear your current schedule of actviities.
+Enable/Disable scouts looking for trouble.
+Hide all locked and unavailable activities
+Merge 10 of these into a higher grade gem.
+Try the Immortality Idle Discord.">Discord
+Automatically merge armor in your inventory
+Automatically merge onto equipped equipment
+Enable/Disable these followers' daily work.
+Show this summary at the start of each life
+Human followers? The very idea disgusts you.
+Increase the critical hit damage multiplier.
+Set a number to change all of the limits to.
+Automatically merge weapons in your inventory
+Clear this field and let its plots go fallow.
+Hotkey: Alt-0 to pause or spacebar to toggle.
+You are currently contemplating this concept.
+Slow Game Speed (1 day/sec).<br> Hotkey: Alt-1
+Your achievements increase attribute growth by
+Active Panels (unchecked panels will be hidden)
+Changing this will save and reload immediately.
+Eat all you can! (Your stomach can handle up to
+Purge your mortal attributes to gain aptitudes.
+Shatter this gem into its elemental components.
+Show animated updates when money values change.
+Warning: This challenge is extremely difficult.
+Background Music (also improves background play)
+Change how often the game autosaves (in seconds)
+Double-click weapons or armor to equip."> shield
+Goal: Eradicate every monster in the Mortal Realm
+Shift-right-click items to sell the stack."> paid
+Automatically pause if task related activity fails
+Automatically pause if you can't afford your home.
+Your schedule will resume when the battle is over.
+Automatically eat appropriate amounts of this food.
+Completely restart your journey toward immortality.
+Study the manual for this technique and relearn it.
+You should export your save file before proceeding!
+Have questions?<br>Try the Immortality Idle Discord.
+Looking for the old version of the game? Click here!
+Really, really want to support me and enjoy reading?
+Change the kind of crop you are growing in this field.
+Equip this.<br>Double-click weapons or armor to equip.
+Show a previous life summary at the start of each life
+Automatically reload crafting ingredients when acquired
+Chance to strike a critical hit that does extra damage.
+Ctrl-right-click items to autosell."> currency_exchange
+Goal: Create a metal weapon with 8,000,000 Attack power
+. You will always keep this bonus, even after ascending.
+Focus on developing additional power for this technique.
+Goal: Create a wooden weapon with 8,000,000 Attack power
+Got it. Now let me see my schedule anyway during battles.
+Add activities from the Activities panel or drag them here
+Reward: New divine homes (rewards still under construction)
+Shift-click to automatically dismiss every pet of this type.
+= 9" (click)="storeService.upgradeQiCompression()">Compress Qi
+Empowerment Pills which multiplies all your attribute gains by
+The Feng Shui of your home can improve your health and wealth.
+8" (click)="storeService.condenseSoulCore()">Condense Soul Core
+Shift-click to automatically dismiss everyone of this job type.
+Your farm is a distant memory, and can't help you here in hell.
+Your home is a distant memory, and can't help you here in hell.
+= 9" (click)="storeService.upgradeBloodline()">Enhance Bloodline
+Automatically buy this item when working one of your shopfronts.
+Is your new home too expensive? Downgrade to your previous home.
+Reward: New kinds of metal and increased power for metal weapons
+Reward: New kinds of wood and increased power for wooden weapons
+When you look for trouble or herbs, you will look for them here.
+Berzerk multiplier increases your damage when your health is low.
+The maximum number of fields depends on the quality of your home.
+You can change settings for this in the options menu."> auto_mode
+8" (click)="storeService.reinforceMeridians()">Reinforce Meridians
+Increase the power of this technique by expending absorbed energy.
+Automatically reload crafting ingredients when workstation runs low
+Automatically sell lower grade gems than what current monsters drop
+Click this to make it easier and allow you to rush through the game.
+Clicking this again while paused will step time forward a single day.
+Forsake this technique to make room in your heart to develop another.
+Automatically sell lower grade ore than what current activities produce
+Limit the power of products from this workstation to the selected value
+Automatically sell lower grade bars than what current activities produce
+Automatically sell lower grade wood than what current activities produce
+Enemy strength will not reset on reincarnation during avatar challenges.
+Increase damage by severing the threads of fate connected to your enemy.
+Automatically sell lower grade herbs than what current activities produce
+Automatically sell lower grade hides than what current activities produce
+Eat from equipped pouches out of battle when inventory doesn't have food.
+Shift-click or Ctrl-click this button to use more of them."> auto_awesome
+Automatically buy scraps each day if you have no food to avoid starvation.
+You can use banked time to make each moment feel as though ten have passed.">
+Your crafting stations are a distant memory, and can't help you here in hell.
+If you have enough fallow plots of land, set all fields to the specified size.
+You can change this in the options menu later if you change your mind."> balance
+you will forever be known as a cultivator who took the easy path to immortality.">
+Days will not pass, but your perception of time will decide the speed of the battle.
+Hotkey: Alt-5" class="iconButton" aria-label="Fastest Speed" aria-hidden="false"> bolt
+Pause Before Death - This will pause one day before the end of your expected lifespan.
+Hotkey: Alt-4" class="iconButton" aria-label="Faster Speed" aria-hidden="false"> skip_next
+Hotkey: Alt-3" class="iconButton" aria-label="Fast Speed" aria-hidden="false"> fast_forward
+Spend more days on this.<br>Shift- or Ctrl-click to add 10x<br>Shift-Ctrl-click to add 100x
+The more Family Techniques you already have, the longer it will take to develop a new one.">
+Hotkey: Alt-2" class="iconButton" aria-label="Standard Speed" aria-hidden="false"> play_arrow
+Click here for a tutorial." class="iconButton" aria-label="Tutorial" aria-hidden="false"> help
+Hotkey: Alt-1" class="iconButton" aria-label="Slow Speed" aria-hidden="false"> slow_motion_video
+Increase the power of this technique in proportion to the combined power of your equipped weapons.
+Spend fewer days on this.<br>Shift- or Ctrl-click to remove 10x<br>Shift-Ctrl-click to remove 100x
+Click to sort your inventory.<br>Shift-click to toggle autosort.<br>Ctrl-click to toggle descending.
+Ctrl-click to set the current number as the limit without dismissing.': 'Dismiss this pet.'"> cancel
+Automatically distribute crafting ingredients across workstations using the same item (when acquired)
+Include tips in the life summary. Warning, this can spoil the fun of discovering things for yourself.
+Requires 5 Qi per day in addition to the regular requirements of the activity."> Spiritual Projection
+This technique will develop additional power with each use and is the focus for Technique Refinement.
+You can only do one apprenticeship in each lifetime, so choose carefully what trade you want to learn.
+A clever cultivator may sometimes want to disable weaker but faster techniques to take advantage of this.
+Ctrl-click to set the current number as the limit without dismissing.': 'Dismiss this follower.'"> cancel
+Voluntarily end this life, allowing your current attributes to strengthen your aptitudes in the next life.
+This allows you to challenge each one anew as if they had never encountered you.">Assume an Avatar Identity
+Enable background music (this allows the game to run in the background without throttling on some browsers).
+As the master of this sect, you can bestow generous gifts on your followers to aid them in their development.
+Everything involved in this project (the game, the code, the art, and the music) is all open source and free.
+Whatever activity you drop here will be completed each day as long as you have enough Qi to support the effort.
+Each avatar challenge has a special goal that you will need to reach before you can resume your existence as a god.
+A proper balance of Yin and Yang will strengthen you in combat and allow you develop your aptitudes more effectively.">
+Bugfixes: The manual shop should now open without a manual selected. New farms should now have the right maximum yield.
+You have proven your worth and can return to your exalted state. Seek out the portal to take on your divine role again.
+Death by poverty now triggers correctly. Prices listed should now be accurate and include discounts from the haggling skill.
+This activity is a family specialty, and you will do it better than you could if your ancestors hadn't practiced this so much.
+You can set up farm fields to grow various foods. Fields need to have plots assigned and regular farming work to be productive.
+Shift-Ctrl-click to add 100x" (click)="onPlusClick(entry, $event)" class="iconButton" aria-label="Add Days" aria-hidden="false">add
+Balance between automatically using and selling this item.<br>You can change this in the options menu later if you change your mind.
+Take on the role of a mortal who fights only wearing thin robes. During this avatar challenge, you can never wear armor of any sort.
+There is no escape and no shortcut for returning to godhood without reaching this goal, so do not undertake these challenges lightly!
+When paused, you can also advance one day by pressing the Enter key." class="iconButton" aria-label="Pause" aria-hidden="false"> pause
+Avatar challenges persist across reincarnations, allowing you to attempt to reach your goal for as long as it takes until you reach it.
+Write a custom manual for this technique and relegate it to your family's technique library to make room in your heart to develop another.
+If your bloodline is powerful enough to support a new Family Technique, your every combat action contributes to the development of a new one.
+Shift-Ctrl-click to remove 100x" (click)="onMinusClick(entry, $event)" class="iconButton" aria-label="Remove Days" aria-hidden="false">remove
+Stepping through the avatar portal allows you to experience a new kind of rebirth, taking on a the role of a mortal with specific limitations.
+Click here for a tutorial." class="iconButton" (click)="commonButtonsService.tutorialClicked()" aria-label="Tutorial" aria-hidden="false"> help
+Take on the role of a mortal who cannot be affected by drugs of any sort. During this avatar challenge, you can never consume pills or potions.
+New achievement for maxing out all four ascension techniques. Soul cultivation activity type will now downgrade when status max values are too low.
+You are destined for immortality, but you might want some stuff from here anyway." class="iconButton" aria-label="Store" aria-hidden="false"> store
+They also are not used automatically like normal items, so you may need to move them into your inventory if you need to use them now."> Storage Ring
+Once you've started, other trades may be closed off until your next life." aria-label="Requires an apprenticeship" aria-hidden="false"> model_training
+You will not be able to see or interact with most game functions until you leave seclusion." (click)="characterService.startSeclusion()"> Enter Seclusion
+Add a trigger to change schedules automatically.<br>Triggers are activated in order, once per lifetime, as the selected attributes reach the chosen values.
+Add a trigger to change assignments automatically.<br>Triggers are activated in order, once per lifetime, as the selected attributes reach the chosen values.
+Take on the role of a mortal who cannot be bound to a home of any sort. During this avatar challenge, you can never have any kind of home or land of your own.

@@ -1,0 +1,43 @@
+Advanced Formation Workstation
+Advanced Infusion Station
+Advanced Leatherworking Station
+Advanced Woodworking Bench
+armor
+army
+Basic Anvil
+Basic Cauldron
+Basic Formation Workstation
+Basic Leatherworking Station
+Basic Woodworking Bench
+blanket
+candle
+Chef Kitchen
+Cook Pot
+Divine Kitchen
+Elaborate Emporium
+Enchanted Cauldron
+Heavy Anvil
+herb_
+hide
+immortality
+Large Cauldron
+Masterwork Anvil
+Masterwork Formation Workstation
+Masterwork Infusion Station
+Masterwork Leatherworking Station
+Masterwork Woodworking Bench
+Modest Store
+peachwoodlog
+pill
+pilllongevity
+potion
+Roasting Spit
+Shopfront Booth
+Simple Infusion Station
+Smelter
+Superior Smelter
+Tiny Shop
+Token of 
+tokenof
+water bucket 
+weapon

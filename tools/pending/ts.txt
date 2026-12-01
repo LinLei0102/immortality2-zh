@@ -1,0 +1,1318 @@
+Attack
+Stomp
+Ruffian
+This manual teaches you to store items more efficiently so you can keep more in each stack.
+Drown
+Smash
+Sting
+Clobber
+Trample
+wild meat
+Immortality
+Basic Strike
+Impossible Tasks
+A unique weapon made of
+A strike from the weapon in your left hand.
+A strike from the weapon in your right hand.
+Magical energy required for mysterious spiritual activities.
+A very simple strike that even the weakest mortal could perform.
+A more powerful workspace where you can infuse your equipment with the power and attributes of your gems.
+Icy
+Log
+Rip
+Zap
+Bite
+Burn
+Chop
+Claw
+Dope
+Farm
+Gaze
+Gnaw
+Holy
+Home
+Moo!
+Peck
+Pets
+Poke
+Rend
+Time
+Your
+Blorp
+Deity
+Fiery
+Grope
+Haunt
+Manor
+Oaken
+Sever
+Shame
+Shred
+Slice
+Steel
+Stone
+Swift
+Tank!
+Tough
+A Lake
+A Mine
+Addict
+Candle
+Castle
+Charge
+Chomp!
+Crush!
+Devour
+Farmer
+Junkie
+Palace
+Scorch
+Shriek
+Splash
+Strong
+Stuff!
+Tanner
+Typhon
+Waster
+Attack!
+Battles
+Capital
+Consume
+Cunning
+elm log
+Guzzler
+Hoarder
+Mansion
+Mugging
+Ox Head
+Paragon
+Penance
+Portals
+Squeeze
+Swallow
+tin bar
+tin ore
+Tsunami
+A Desert
+A Forest
+A Jungle
+Big Bite
+Bookworm
+Cerberus
+Charming
+Crafting
+Eruption
+Fireball
+Fortress
+Gear Up!
+Gem Snob
+ice core
+iron bar
+iron ore
+Landfill
+Location
+Mountain
+One Week
+Ore Snob
+pill box
+Schedule
+Token of
+Too Tall
+Undergod
+a ruffian
+Axe Demon
+balsa log
+bigNumber
+Busy Life
+Carpenter
+Claw Snap
+Conqueror
+Cow Crown
+fire core
+First Sip
+Followers
+Gigastomp
+Godthrone
+Heave Ho!
+Hide Snob
+Ice Golem
+Kind Face
+Land Rush
+Lava Bomb
+Lava Spew
+lavaLeech
+Lifesteal
+Lucky Paw
+Meta Meta
+mixed ore
+Nightmare
+pill mold
+Saw Crown
+Saw Demon
+Seduction
+Sly Swipe
+steel bar
+The Cheat
+thick fur
+thin pelt
+Wave Slap
+Wood Snob
+zitan log
+Activities
+Arrow Shot
+ashSerpent
+Attributes
+Big Earner
+bronze bar
+bronze tub
+Canopy Bed
+Club Swipe
+coin purse
+copper bar
+copper ore
+Deep Diver
+dog kennel
+Doom Vault
+emberHound
+Gemologist
+God of War
+Going Meta
+Headhunter
+Heated Bed
+heated tub
+Horse Face
+Impossible
+Insatiable
+Ivory Horn
+Lava Crown
+Lava Golem
+magmaGolem
+Mouth Grab
+Persephone
+Pharmacist
+Philosophy
+pill pouch
+Portal Key
+Qi Infused
+scale skin
+Simple Hut
+Still Spry
+Tao of Air
+walnut log
+wash basin
+wooden tub
+A soft log.
+a vast army
+abyssal fur
+adamant bar
+adamant ore
+Blood Crown
+Blood Drain
+Choking Ash
+cypress log
+Death Glare
+Demonic Cow
+Dirty Shack
+divine veil
+Heatstealer
+Hungry Crow
+Large House
+Let It Burn
+Loaded Dice
+Magic Blast
+Magma Stomp
+Meeting Hut
+mithril bar
+mithril ore
+MOOOOOOO!!!
+Off to Ikea
+Oiled Demon
+Sever Limbs
+Snack Time!
+spirit carp
+spirit meat
+The Crusher
+Thunderbolt
+Triple Bite
+umbral hide
+Yes We Can!
+A Large City
+armored hide
+Bearskin Rug
+Beauty Queen
+Bed of Nails
+Bilking Blow
+Blazing Bolt
+camelToTitle
+Condemnation
+Crown of Ice
+Death Itself
+displayPrice
+divine chain
+Divine Duels
+divine peach
+Dragon Blood
+felsteel bar
+felsteel ore
+First Fruits
+Flame Breath
+Force Feeder
+Going Places
+Hell of Saws
+Hollow Crown
+Hunting Snob
+infernal fur
+Jealous Rage
+Karmic Crush
+Learn to fly
+mirror shard
+Mocking Jeer
+Mommy Issues
+pearwood log
+Played a Bit
+redsteel bar
+redsteel ore
+rosewood log
+Sleeping Mat
+Stacked Deck
+stolen relic
+Stop Looking
+Storage Ring
+Storm Shower
+Storm Strike
+Sturdy Walls
+Swift Strike
+Tao of Steel
+The Deep Sea
+treasure map
+Tricky Whack
+water bucket
+You Like Me!
+Zombie Decoy
+A bar of tin.
+a hungry wolf
+A Sunny Beach
+an angry army
+Animal Friend
+Argonaut Fury
+Battle Spears
+Bigger Earner
+blackwood log
+Blazing Blood
+bluesteel bar
+bluesteel ore
+Boulder Crown
+Cabbage Stand
+Contemplation
+Copper Hammer
+Crushing Blow
+Cute Portrait
+Cutting Words
+Dark Grimoire
+darklight gem
+darksteel bar
+darksteel ore
+Deep Thoughts
+devilwood log
+Dirty Old God
+dreamwood log
+Drowning Call
+Dusty Potions
+Eat Like Goku
+Elite Academy
+fireElemental
+Force Feeding
+frozen scales
+Gates of Hell
+Gnawing Swarm
+Habitual User
+Harmony's End
+Hell of Mills
+Hell Progress
+Limit Breaker
+Magic Missile
+Master Hunter
+Maternal Love
+peachwood log
+plain leather
+prayer shrine
+Regrowth Bite
+Scythe Strike
+Sect Compound
+Self Loathing
+Simple School
+Smelting Snob
+Squatter Tent
+Strangulation
+Sweeter Still
+tattered hide
+Tentacle Lash
+titanwood log
+Tongue Ripper
+Ugly Portrait
+Viscious Bite
+woodElemental
+A bar of iron.
+A common fish.
+A Sect Emerges
+A tasty fruit.
+A yummy fruit.
+Biggest Earner
+Blazing Strike
+Breaks are Bad
+Bubble, Bubble
+Cauldron Crown
+Cleansing Rain
+cloudsteel bar
+cloudsteel ore
+cormorant cage
+Cotton Blanket
+Crown of Limbs
+Crown of Steam
+divinewood log
+Divisive Slice
+dragonwood log
+dreadsteel bar
+dreadsteel ore
+earthElemental
+Eat Like Luffy
+Emergency Swig
+Eternal Nation
+evergreen veil
+First Disciple
+flamesteel bar
+flamesteel ore
+Forbidden City
+froststeel bar
+froststeel ore
+Goddess of War
+greensteel bar
+greensteel ore
+Guardian Growl
+jack-o-lantern
+laurelwood log
+metalElemental
+Mighty Citadel
+Monster Hunter
+Monster Slayer
+Paternal Pride
+Ranni's Ending
+Scissors Demon
+Smooth Farming
+Tame the winds
+Tao of Brewing
+tempest scales
+Tongue Lashing
+Unending Guilt
+Veggie Barrage
+Verbal Barrage
+Wailing Beauty
+waterElemental
+Weapons Master
+Your Home Town
+Your Very Self
+A bar of steel.
+Alluring Beauty
+Altar of Nature
+An Annoying Imp
+Argo Duo Strike
+Arts and Crafts
+Backbiting Blow
+Breaks are Good
+brightsteel bar
+brightsteel ore
+Courtyard House
+Crown of Knives
+Deeper Thoughts
+diamondwood log
+Disdainful Slap
+Gathering Field
+Grandma's Stick
+Greedy Gobbling
+Hell of Mirrors
+Hurricane Force
+Ingredient Snob
+Leg Day Trainer
+Lightning Blast
+Loyal Followers
+Millstone Crown
+orichalcum hide
+Scholarly Texts
+Tao of the Kiln
+The Cow Emperor
+The Pain Begins
+The Power of Qi
+This Sparks Joy
+Training Center
+Unlimited Taels
+wing-chun dummy
+Your Reflection
+A bar of bronze.
+A bar of copper.
+A Creepy Dungeon
+A lavish palace.
+A thin fur pelt.
+Blazing Grimoire
+Contentious Fist
+Crown of Mirrors
+Crown of Pillars
+Cruel Oppression
+Deepest Thoughts
+Devil Milk Flood
+Empowerment Pill
+Flattering Words
+Gluttonous Crown
+Hell of Scissors
+Hell of Steamers
+Hell Vanquished!
+Joining the Gods
+Leave Them Alone
+lignum vitae log
+mystical leather
+Pleasant Cottage
+Pocket Dimension
+Quarrelous Clash
+Rice, Rice, Baby
+Seductive Beauty
+Shambling Strike
+Shower of Sparks
+Some metal junk.
+Sprawling Campus
+Tao of Corrosion
+Tao of the Forge
+Tent of Your Own
+The Ashen Crater
+Underworld Shade
+Unrefusable Deal
+Up, Up, and Away
+A bar of adamant.
+An Ancestral Home
+Ashen Scale Vault
+Befriend a dragon
+Combat Techniques
+Crown of Scissors
+Dino Tooth Dagger
+Ephemeral Essence
+Eternal Damnation
+everlasting brick
+Eyestalk Hatstand
+Handcrafted Realm
+Murderous Rampage
+Scorpion in Amber
+Serpentine Strike
+Shameful Thoughts
+sovereign leather
+Tao of Irrigation
+Tao of the Hearth
+The Arena Is Open
+The Magical Fruit
+The Mountain Tops
+The Old Soulsmith
+They're Grrrrreat
+Treacherous Twist
+Troll Tusk Trophy
+unbreakable chain
+Wisdom of the Sea
+Your aptitude for
+A bar of felsteel.
+A bar of redsteel.
+A delicious fruit.
+A diabolical pelt.
+A Follower Appears
+A really soft log.
+A Sect of Your Own
+Aphrodite's Vanity
+Beyond the Heavens
+Conquer the nation
+Don't Sell My Bed!
+everlasting mortar
+Grandpa's Old Tent
+Hippo Tusk Artwork
+Little Green Trees
+Master of Elements
+phanosAndStaphylos
+rotten wood scraps
+Seat of the Empire
+Tao of Agriculture
+Tao of Flexibility
+Tao of the Harvest
+Tao of Woodshaping
+token of gratitude
+Veteran Cultivator
+Weaponized Seasons
+Yama, King of Hell
+A bar of bluesteel.
+A bar of darksteel.
+A chunk of tin ore.
+A good quality log.
+A nice quality log.
+A poor quality log.
+A thick animal fur.
+Adulterating Strike
+Altar of the Depths
+An excellent fruit.
+An imposing castle.
+Ascended Techniques
+Basically an Expert
+Burn! Burn! BURN!!!
+coal-mixed iron ore
+Contemptuous Cleave
+Decapitating Strike
+Disgusting Disgrace
+I don't want to go.
+Master of the Forge
+Nestor the Molestor
+Not Unlimited Taels
+Rearrange the stars
+Soul Food Special #
+Spiritual Awakening
+Tempting Immolation
+Weapons Grandmaster
+What a Strange Vine
+You Really Like Me!
+A bar of cloudsteel.
+A bar of flamesteel.
+A bar of froststeel.
+A bar of greensteel.
+A bar of of mithril.
+A chunk of iron ore.
+A frozen scaly hide.
+a gang of nasty mice
+A great quality log.
+Absolute Destruction
+Beauty of the Depths
+Bigger on the Inside
+Clang! Clang! Clang!
+Disposable Followers
+Fortified Stronghold
+Magmar the Lava King
+Merciful Thunderclap
+Monster Exterminator
+Some delicious meat.
+Tome of Wind Control
+Tyranical Domination
+You're a wizard now.
+A bar of brightsteel.
+A basic leather hide.
+A divine quality log.
+A scaly reptile skin.
+A Spiritual Awakening
+An elaborate mansion.
+Bruce Is Proud of You
+Crushing Constriction
+Hell of Dismemberment
+Industrial Revolution
+Just Learn Their Name
+Manual of Timely Rest
+Marriage of Materials
+Overcome death itself
+Phoenix Down Mattress
+Preserved Ingredients
+Purple Sweet and Sour
+red ancestor portrait
+Stactolus the Steamer
+Tao of Scorched Earth
+Tao of the Mighty Dam
+Tao of the Sea Dragon
+Time to Buy a Tractor
+You'll Never Find Her
+Your base lifespan of
+A chunk of copper ore.
+A crude copper hammer.
+A demonic quality log.
+A potion that restores
+blue ancestor portrait
+Essence of Immortality
+Fish from the deep sea
+gray ancestor portrait
+Hell of Copper Pillars
+Hell of the Blood Pool
+Hell of the Cattle Pit
+Hell of Tongue-ripping
+It's Not Just for Boba
+Just Put It Over There
+Meat from a wild beast
+pink ancestor portrait
+Practically Invincible
+refined dreadsteel bar
+The depths of the sea.
+A chunk of adamant ore.
+A chunk of mithril ore.
+A lush tropical jungle.
+A mystical animal hide.
+A tattered animal hide.
+A unique piece of armor
+An amazing quality log.
+An armored animal hide.
+black ancestor portrait
+Boneyard Reconstruction
+brown ancestor portrait
+distilled peach essence
+Don't mess with Grandma
+green ancestor portrait
+Hell of Trees of Knives
+I'll help you, my love!
+Peaches Peaches Peaches
+Persistent Reincarnator
+Tao of the Sand Dragons
+Tao of Unbridled Growth
+This Does Not Spark Joy
+white ancestor portrait
+A chunk of felsteel ore.
+A chunk of redsteel ore.
+A city of your very own.
+A simple hunting trophy.
+All Things In Moderation
+An adequate quality log.
+An indomitable fortress.
+Druskall the Dismemberer
+Harmony of Mind and Body
+orange ancestor portrait
+pastel ancestor portrait
+purple ancestor portrait
+Tao of the Deep Dwellers
+This creature is slowed.
+yellow ancestor portrait
+You got your first item.
+A chunk of bluesteel ore.
+A chunk of darksteel ore.
+A healthy root vegetable.
+A log as hard as diamond.
+A log blessed by dragons.
+A sandy desert wasteland.
+An excellent quality log.
+Crognaslark the Corrupter
+Hell of the Wrongful Dead
+Manual of Pelt Perception
+Mastery of combat skills.
+Tao of the Forest Spirits
+A chunk of cloudsteel ore.
+A chunk of flamesteel ore.
+A chunk of froststeel ore.
+A chunk of greensteel ore.
+A Gourd You Might Not Know
+An entire mighty mountain.
+Manual of Obscene Gluttony
+Manual of Remembered Plans
+Manual of Wise Consumption
+Mastery of magical skills.
+Tao of the Frozen Mountain
+You found Bob the Builder.
+A chunk of brightsteel ore.
+A Tiny Taste of Immortality
+An extremely durable hide .
+Crown of the Knife Mountain
+Crown of the Tongue Rippers
+Flamgolus the Family Flayer
+Glorbulskath the Gluttonous
+Gorbolash the Gossip Gasher
+Grandmother's Walking Stick
+Grimstone The Human Grinder
+Hell of Mortars and Pestles
+Hell of the Mountain of Ice
+Manual of Facilitated Usage
+Tao of the Ocean Leviathans
+A simple, healthy vegetable.
+A strong magic-infused hide.
+Hell of the Cauldrons of Oil
+Hell of the Crushing Boulder
+Hell of the Mountain of Fire
+Manual of Gemological Purity
+Manual of Mercantile Fluency
+Manual of Mineral Pragmatism
+Manual of Perpetual Crafting
+Raise an island from the sea
+Skill with saws and chisels.
+They Come in Different Sizes
+You plowed your first field!
+Azoth-Raketh the Storm Master
+Gnarlyathor the Ever-Bleeding
+Ignificor the Forever Burning
+Malgorath the Marriage Masher
+Malignus the Murderer Muncher
+Mastery of financial matters.
+Mastery of potions and pills.
+Techniques that inflict doom.
+Almost Eating Like an Immortal
+Build a tower past the heavens
+Hell of the Mountain of Knives
+Manual of Aged Time Perception
+Manual of Herbal Understanding
+Myorshuggath the Mirror Master
+Real Housewives of Immortality
+Tao of the Wasteland Behemoths
+Manual of Basic Qi Regeneration
+Manual of Defensive Preparation
+Manual of Wise Weapon Selection
+Skill with the forge and anvil.
+Swim to the bottom of the ocean
+Techniques that inflict poison.
+Unity of Spirit, Mind, and Body
+You learned to fly? Impossible!
+A handful of healthy vegetables.
+A treasure pilfered from a tomb.
+Manual of Efficient Item Storage
+Manual of Efficient Time Banking
+Manual of the Herbal Connoisseur
+Tao of the Invincible Stronghold
+Tao of the Shimmering Rice Field
+A fur brimming with unholy power.
+A home-made meal that can nourish
+A spirit gem full of the power of
+Doom is coming for this creature.
+Manual of Unwise Food Consumption
+The entire province is yours now.
+You are under attack by an enemy.
+A chunk of coal.<br>Handy as fuel.
+A hide bristling with electricity.
+A hide made of shadows themselves.
+A log with the strength of titans.
+A magical pill that increases your
+A powerful hide of a noble animal.
+A spirit gem dropped by a monster.
+Manual of Consistent Troublemaking
+Manual of Effortless Armor Merging
+Manual of Lifetime Time Perception
+Manual of Spirit Gem Comprehension
+Techniques from the Eastern lands.
+Techniques from the Western lands.
+The tops of the highest mountains.
+A strange cluster of foreign fruit.
+Her voice still haunts your dreams.
+Manual of Basic Health Regeneration
+Manual of Customized Danger Sensing
+Manual of Effortless Weapon Merging
+Manual of Hyperspatial Item Storage
+Manual of Ludicrous Time Perception
+Manual of Reckless Pill Consumption
+Techniques from the Northern lands.
+Techniques from the Southern lands.
+You can now grow taro in your farm.
+You used 888 items and unlocked the
+A chunk of iron ore laced with coal.
+A freshwater lake ideal for fishing.
+A highly prized and delicious fruit.
+A log of the highest mortal quality.
+Experience creating formation flags.
+Miners gather ore for your crafting.
+You can now grow beans in your farm.
+You can now grow pears in your farm.
+You can now grow plums in your farm.
+A log brimming with spiritual energy.
+A tiny shop to display wares to sell.
+Manual of Expeditious Time Perception
+Manual of Hyperefficient Item Storage
+You acquired 88 gems and unlocked the
+You can now grow grapes in your farm.
+You can now grow melons in your farm.
+You earned 50 achievements. Good job!
+All in the land kneel far beneath you.
+Congratulations! You are now immortal.
+Manual of Judicious Disciple Selection
+Skill shaping hides into useful items.
+You can now grow apricot in your farm.
+You can now grow peaches in your farm.
+You earned 100 achievements. Good job!
+You plowed 888 fields and unlocked the
+Your own physical and spiritual being.
+A lovely shop to display wares to sell.
+Manual of the Discerning Wood Collector
+Manual of Transdimensional Item Storage
+Nothing but fire as far as you can see.
+Nothing but wood as far as you can see.
+Techniques that focus on lucky strikes.
+You can now grow broccoli in your farm.
+You can now grow calabash in your farm.
+You clicked the credits button. Hurray!
+You have sold 888 gems and unlocked the
+A simple booth to display wares to sell.
+Nothing but earth as far as you can see.
+Nothing but metal as far as you can see.
+Nothing but water as far as you can see.
+Skinners gather hides for your crafting.
+Techniques that slow your foe's attacks.
+The ultimate beauty preparation station.
+You fought 131 monsters and unlocked the
+Your corruption has left you vulnerable.
+A massive store to display wares to sell.
+A small keepsake from your family member.
+An immortal must have raw physical power.
+Techniques infused with the fire element.
+Techniques infused with the wood element.
+Techniques that focus on their brutality.
+A hide consecrated with divine protection.
+A large house where you can live and work.
+Herbalists gather herbs for your crafting.
+Lumberjacks gather wood for your crafting.
+So cute, so fuzzy, so little. So dead now.
+Techniques infused with the earth element.
+Techniques infused with the metal element.
+Techniques infused with the water element.
+Techniques that focus on stealthy strikes.
+You have burned an insane amount of money.
+You have lived many lives and unlocked the
+You survived your first week of this game!
+A refined fuel that burns hotter than most.
+An immortal must be quick of foot and hand.
+Coal Diggers gather coal for your crafting.
+Hades has taught you new secrets of wealth.
+Skill in working with animals and monsters.
+You tamed the winds themselves? Impossible!
+You've mastered many professions. Good job!
+Your shielding technique is protecting you.
+A magical pill that increases your lifespan.
+A strange fruit from the Philosopher States.
+A tasty gourd with health-giving properties.
+Falcons amplify your speed gains. Whooooosh!
+Techniques inspired by the power of dragons.
+Techniques that focus on their flowing form.
+You conquered the entire nation? Impossible!
+You opened the manuals shop and unlocked the
+You threw away 10,000 items and unlocked the
+A mine where you can find coal or metal ores.
+Little green trees. A very healthy vegetable.
+Manual of Greatly Expeditious Time Perception
+Skill in manipulating others with your voice.
+Techniques that inspire you to strike faster.
+You can now grow Divine Peaches in your farm.
+You have begun to work your way through hell.
+You sold and used 8888 items and unlocked the
+You threw away 100,000 items and unlocked the
+A gem full of the dark power of the underworld
+Techniques that focus on devastating your foes.
+This dark and dank dungeon is full of monsters.
+A picture of an ugly creature that you defeated.
+Mastery of the wok and other kitchen essentials.
+Techniques inspired by your people's traditions.
+You rearranged the stars themselves? Impossible!
+You've built quite a little empire for yourself.
+A nice little home where you can rest peacefully.
+Hunters collect meat and help you hunt for hides.
+Poison is sapping away at this creature's health.
+You filled your entire inventory and unlocked the
+You have developed enough spirituality to ascend.
+A metal mold for compressing a very powerful pill.
+A quality of lumber that only gods could dream of.
+They're so good, you just want to drink them down.
+This concept is beyond your current comprehension.
+You have discovered the arena where the gods duel.
+You took 88 pills in one lifetime and unlocked the
+A frozen crown. Using this will unlock a new spell.
+A small sphere containing the essence of pure cold.
+A small sphere containing the essence of pure heat.
+A small village, the ancestral home of your family.
+A strange foreign drink made from fermented grapes.
+A treasure map with the location of a stolen relic.
+A true deity must have compassion on lesser beings.
+This manual teaches you to automatically use items.
+Understanding metals and how to forge and use them.
+You created some equipment and now you can wear it.
+You have lived to be 300 years old and unlocked the
+You made it to the bottom of the ocean? Impossible!
+You've eaten healthy food 88 items and unlocked the
+Techniques inspired by your study of ancient combat.
+This manual teaches you to automatically sell items.
+Your following is growing and can now get organized.
+A bustling city. A thriving hub of crafts and trades.
+A distilled aspect of a technique.<br>This aspect can
+An immortal must find deep connections to the divine.
+Farmers work your fields, helping your crops to grow.
+Techniques inspired by the wicked strength of devils.
+Techniques that focus on inspiring fear in your foes.
+This manual teaches you to automatically merge armor.
+A chunk of ore containing copper, tin, lead, and zinc.
+A shield of concentrated qi that reduces damage taken.
+A true deity projects an aura of commands and majesty.
+Techniques that trade a your own life for extra power.
+A wooden box required for holding a very powerful pill.
+An immortal must develop resilience to endure hardship.
+Techniques inspired by beasts that focus on fierceness.
+This manual teaches you to automatically merge weapons.
+This manual teaches you to automatically use all pills.
+Turtles teach you the secrets of unconquerable defense.
+Understanding plants and how to grow and care for them.
+Manual of Balanced Consumption and Mercantile Moderation
+Techniques inspired by the holy power of angelic beings.
+The perfectly preserved hide and head of a massive bear.
+You armored yourself with epic defenses and unlocked the
+You drank 888 potions and unlocked a second potion slot.
+A purse with strange coins. You could probably sell this.
+An immortal must understand the workings of the universe.
+This brick is specially made to bear unimaginable weight.
+A blazing shield that protects you and harms your enemies.
+A lush garden where mortals cavort and preen. What vanity!
+An immortal must influence the hearts and minds of others.
+Contemplate emptyness, the complete absence of everything.
+The arena where the gods gather to spar for fun and glory.
+This manual teaches you to perceive time as moving faster.
+Useful herbs.<br>Can be used in creating pills or potions.
+You achieved a deep understanding of wood and unlocked the
+You earned your first million taels! Do you feel rich yet?
+You equipped yourself with powerful armor and unlocked the
+You have found your first pet and unlocked the Pets panel.
+A large manor house. You are really moving up in the world.
+Contemplate the absolute annihilation of energy and matter.
+Fishers fish up delicious fish to contribute to your meals.
+Physical well-being. Take too much damage and you will die.
+You achieved a deep understanding of herbs and unlocked the
+You clicked the support link and saw my first book. Thanks!
+A fine portrait of one of your ancestors wearing a red robe.
+The power of darklight prevents the enemy from being healed.
+You have saturated your body with qi energy and unlocked the
+A basic staple of life. One pouch will sustain you for a day.
+A dedicated space for combat training or refining techniques.
+A fine portrait of one of your ancestors wearing a blue robe.
+A fine portrait of one of your ancestors wearing a gray robe.
+A fine portrait of one of your ancestors wearing a pink robe.
+Pale skin, red lips. You almost wish you hadn't defeated her.
+Techniques that focus on emulating the verdant natural world.
+Techniques that focus on piercing through your foe's defense.
+Techniques that trade a bit of your own life for extra power.
+Understanding potions and pills and how to make and use them.
+A crown made of pure lava. Using this will unlock a new spell.
+A fine portrait of one of your ancestors wearing a black robe.
+A fine portrait of one of your ancestors wearing a brown robe.
+A fine portrait of one of your ancestors wearing a green robe.
+A fine portrait of one of your ancestors wearing a white robe.
+A true deity must have a deep sense of what is fair and right.
+Physical well-being.<br>Take too much damage and you will die.
+You have built a home strong enough to endure for generations.
+Your attacks strike more quickly, with less time between them.
+A fine portrait of one of your ancestors wearing a pastel robe.
+A fine portrait of one of your ancestors wearing a purple robe.
+A fine portrait of one of your ancestors wearing a yellow robe.
+Pigs understand the secrets of water and can teach them to you.
+This god cannot be harmed as long as any of their allies stand.
+This manual teaches you to perceive time as moving much faster.
+A fine portrait of one of your ancestors wearing an orange robe.
+Contemplate creation through the synthesis of the five elements.
+The object of your obsession. Using this will make you immortal.
+You wielded epic weapons of both metal and wood and unlocked the
+Your vast tracts of land make you the envy of all your neighbors
+Techniques that focus on shielding you from your enemies attacks.
+You drank 8888 equipped potions and reduced your potion cooldown.
+You earned your first trillion taels! Your greed knows no bounds.
+A special family technique that can be passed to your descendants.
+A well-defended fort guarded by soldiers in gleaming bronze armor.
+Scouts help you track down and get in fights with monsters faster.
+Techniques that deliver explosive damage to both you and your foe.
+This manual teaches you to avoid overwork by resting just in time.
+This manual teaches you to perceive time faster the older you are.
+You drank your first potions and unlocked a special equipment slot
+You really love holding vast amounts of materials and unlocked the
+It kind of looks like it might have been part of a log once. Maybe.
+It's too brittle to be any good for combat, but it sure looks cool.
+Owls amplify your intelligence gains, teaching you their wise ways.
+This chain is specially forged to be unimaginably strong and light.
+This manual teaches you to perceive time as moving incredibly fast.
+This mortar is specially made to hold up even the highest building.
+You are immortal. If you had remained mortal, your base lifespan of
+You are really good at contemplating the deep mysteries of the Tao!
+You have collected two hour's worth of banked time and unlocked the
+You lived one thousand years across your lifetimes and unlocked the
+You lived ten thousand years across your lifetimes and unlocked the
+This manual teaches you to incorporate spirit gems in your crafting.
+Understanding the earth and how to draw power and materials from it.
+You wielded powerful weapons of both metal and wood and unlocked the
+A forest where you can chop wood or look for a wide variety of herbs.
+A home-made meal that can nourish you much more than raw ingredients.
+A liquid crown made of blood. Using this will empower your bloodline.
+A true deity is capable of fierce anger far beyond mortal capability.
+An bookshelf to read and expand your mind.<br>Increases intelligence.
+Having learned from Artemis, your hunting is now much more effective.
+Mediators teach you how to persuade others, increasing your charisma.
+Monkeys know more about metal than the greatest of human blacksmiths.
+This scaffolding allows you to work for the next level of your tower.
+You pulled a sunken island up from the bottom of the sea? Impossible!
+You tracked down and killed 20 different kinds of monsters. Good job!
+You tracked down and killed 40 different kinds of monsters. Good job!
+A divine token that can be absorbed to improve your divine attributes.
+An undersea estate surrounded by colorful coral and statues of horses.
+Aphrodite has opened your eyes to new ways to improve your appearance.
+Chefs work in your kitchens, turning raw ingredients into tasty meals.
+Sprinters challenge you to footraces and help you increase your speed.
+Torment for animal abusers.<br>The cows are looking a little restless.
+You are getting better at contemplating the deep mysteries of the Tao.
+You got a taste of those sweet, sweet empowerment pills and want more.
+You have crafted the mightiest stick.<br>Grandmother would be so proud.
+Priests help you get closer to the divine, increasing your spirituality.
+This manual teaches you how to stuff more food into your belly each day.
+A bar of dreadsteel. Its blackness is so absolute no light can escape it.
+A frozen shield that will negate damage from the next fatal enemy attack.
+You've eaten way more than you should have for 8888 days and unlocked the
+A candle taken from a kobold. He told you not to take it, but you took it.
+A great sun-lit auditorium where mortals play out scenes from their poems.
+Techniques that trade a dangerous amount of your own life for extra power.
+Torment for rapists and abusers.<br>Next on the menu: deep fried immortal.
+You have made an animal friend who can provide you with a tasty breakfast.
+A temple dedicated to the faithful and jealous wife of a scoundrel husband.
+Elephants lend you the massive reserve of health that their hearts contain.
+A crown topped with tiny copper pillars. Using this will unlock a new spell.
+A disgusting creature that sucks the heat and life out of anything it grabs.
+This manual teaches you to automatically equip the best armor that you have.
+You have become powerful enough that you may now start attracting followers.
+You've done 888 days of begging and come to understand the value of mothers.
+A trophy made from a small monster you defeated. Could brighten up your home.
+Gorillas amplify your strength gains, giving you unbelievable physical power.
+This manual teaches you how to stuff even more food into your belly each day.
+You've eaten way more than you should have for 88888888 days and unlocked the
+A kennel that comes with a faithful hunting dog.<br>Increases animal handling.
+A shard of broken glass. You carefully turn the reflective side away from you.
+A training dummy for practicing martial arts.<br>Increases strength and speed.
+Administrators are required to operate complex organizations to their fullest.
+Apollo has taught you a whole new way of thinking about the nature of reality.
+Oxen connect deeply to the earth and can teach you their secret understanding.
+This chain is specially forged to be incredibly strong, but it's REALLY heavy.
+This manual teaches you to automatically equip the best weapons that you have.
+This manual teaches you to more efficiently bank ticks when paused or offline.
+A cheap dirt-floored wooden shack. At least it has a door to keep ruffians out.
+A dark and gloomy palace buried deep in the earth below the philosopher states.
+This manual teaches you to automatically dismiss followers based on their jobs.
+You've worked 888 days of odd jobs and come to understand the value of fathers.
+A chunk of dreadsteel ore. It's blackness is so absolute no light can escape it.
+Money Burners dedicate themselves to burning mortal money to produce hell money.
+This manual teaches you to customize options for automatically pausing the game.
+You achieved a deep understanding of digging and smelting metal and unlocked the
+You have recruited so many people you can now freely dismiss followers using the
+A bar of refined dreadsteel. Its strength and durability are almost unimaginable.
+Technique masters can help you refine family techniques in your training chamber.
+This manual teaches you to automatically balance between using and selling items.
+You achieved a deep understanding of hunting and gathering hides and unlocked the
+A true deity must have a depth of understanding that exceeds that of mere mortals.
+You worked toward immortality for ten years across your lifetimes and unlocked the
+A heavy stone crown. Using this will greatly improve your physical characteristics.
+A kit containing formation flags and other essentials for creating a formation.<br>
+Metallurgists operate your smelting workstations, turning ores into refined metals.
+You have broken past human limits and improve constantly! What new fate awaits you?
+You have honed your mind and body enough to begin meditating to develop your spirit.
+A simple cook pot to prepare meals.<br>You will need to provide your own ingredients.
+Tutors teach you all about the wonders of the universe, increasing your intelligence.
+You befriended a dragon? Impossible! The dragon's greed might have rubbed off on you.
+You died from overwork performing an activity without necessary rest and unlocked the
+You have achieved incredible power and are ready to begin taking on impossible tasks.
+You've developed enough spirituality to come to understand the value of grandmothers.
+A lofty palace at the peak of one of the local mountains. Thunderclouds loom overhead.
+Brawlers will spar with you in wrestling and boxing matches, increasing your strength.
+She's retired from soulsmithing and just goes fishing now. Also, go read Cradle again.
+The home of the gods. an immortal isl shrouded in mists and crowned with golden light.
+This manual makes looking for trouble more effective, calling out an enemy every time.
+Athena has taught you to leverage the power of your divine wisdom to protect youreself.
+A huge black dog made of smoke and ash, with red eyes and flames leaking from its mouth.
+Divine monstrous fluid, probably usable in alchemy if you don't fear divine retribution.
+This book contains a great deal of research on how winds work and how they can be tamed.
+You can now grow cabbage in your farm. Watch out for kids running by when you sell them.
+You have developed your first family technique and unlocked the Combat Techniques Panel.
+Your family has learned to keep their ancestors' workstations exactly as they left them.
+A pill that permanently empowers the increase of your attributes based on your aptitudes.
+Alchemists work in your alchemy workstations, supporting your experiments and production.
+Torment for those who ruin marriages.<br>The demons here will cut your fingers right off.
+You have mastered all the ascension techniques and become a paragon of cultivation power.
+You've sorted through so many applicants that you can now always find followers you want.
+A huge snake-like monster that hides under the ash. Its body is covered in blazing scales.
+A magnificent backpack with all the tools a wanderer might need to do various handycrafts.
+A small hut where your followers can rest.<br>Requires one food item per follower per day.
+This manual teaches you to automatically recover a small amount of Qi during your battles.
+You worked toward immortality for one hundred years across your lifetimes and unlocked the
+Zeus has revealed his secrets of shapeshifting, allowing you to change your physical form.
+A fiery serpent. Snakes understand fire and can teach you the hidden secrets of the flames.
+A workspace where you can infuse your equipment with the power and attributes of your gems.
+Rhinoceroses amplify your toughness gains, granting you the resilience of their tough hide.
+Techniques that devastate your finances and use the power of money to increase their power.
+Tigers know the secrets of the jungle and can teach you the deepest mysteries of Wood Lore.
+A pair of decorative blazing spears. Super manly! You feel invigorated just looking at them.
+Gemologists combine spirit gems into higher grades or help you use gem-focused workstations.
+This manual teaches you to automatically eat to maximize your health, nutition, and stamina.
+This manual teaches you to automatically sell any logs below your current ability to gather.
+Your ascensions have led you to the secrets of maintaining a second family combat technique.
+A decent tent pitched on your own bit of land. The occasional ruffian might give you trouble.
+This manual teaches you to automatically sell any herbs below your current ability to gather.
+This manual teaches you to automatically sell any hides below your current ability to gather.
+Trainers make sure you follow their strict fitness and diet rules, increasing your toughness.
+A heavenly place for preparing divine meals.<br>You will need to provide your own ingredients.
+A large house with a wall and an enclosed courtyard. Perfect for building a thriving business.
+A vault made from unbreakable scales.<br>Crazy expensive, but magically increases your wealth.
+Contemplate beauty.<br><br>Allows a small amount of spirituality to emerge from your charisma.
+Monster Hunters take on low level monsters for you and offer you some of the gems they gather.
+This manual teaches you to automatically recover a small amount of health during your battles.
+This manual teaches you to perceive time faster the longer you've lived across all your lives.
+You have reached beyond the confines of your home town and started to explore the wider world.
+Your fishers have performed a ritual burned offering of fish to send you this spiritual feast.
+Your hunters have performed a ritual burned offering of meat to send you this spiritual feast.
+This is an army. It fits nicely in your backpack due to your mastery of transdimensional magic.
+Torment for hypocrites and ruffians.<br>The steam baskets here are just the right size for you.
+A cage holding a trained cormorant that can help you with fishing.<br>Increases animal handling.
+A huge campus where your followers rest and train.<br>Requires two proper meals per follower and
+A toothy crown with sawblades pointing in all directions. Using this will unlock a new follower.
+Artful arrangement of the yellowed tusks of a hippo with other knickknacks from your adventures.
+A handful of bloody fingers. The demons carry them as grisly trophies. Now, it seems, you do too.
+A heavy crown with the weight of a millstone. Using this will increase the limits of your health.
+A misty crown proving your mastery over the Hell of Steamers. Using this will unlock a new spell.
+Artful arrangement of the blackened tusks of a troll with other knickknacks from your adventures.
+Builders reduce the cost of the next home you upgrade to. They can also help you build it faster.
+You have established an empire that will never fall, and a bloodline that will always inherit it.
+A strange outpost with rows of scrolls and winged shoes. What sort of god would want to live here?
+An elite school where your followers rest and train.<br>Requires three food items per follower and
+Pandas amplify your charisma gains. Look at those guys, rolling around and eating bamboo. So cute!
+You've gone through four cycles of reincarnation and come to understand the value of grandfathers.
+A vault made from the nearly indestructable hide of a doomworm.<br>Magically increases your wealth.
+Contemplate the flow of air as fire combines with wood.<br><br>Increases speed and some lore gains.
+You propbably shouldn't have used the disintegrating eye for this, your hats keep disappearing now.
+This manual teaches you to use the space between dimensional realms to store items more efficiently.
+Torment for adulterers and schemers.<br>The chill wind blowing through the gate is so cold it burns.
+A crown proving your mastery over the Hell of Trees of Knives. Using this will unlock a new follower.
+A crown so light you can barely feel it. Using this will greatly improve your mental characteristics.
+This manual teaches you to automatically sell any ores and bars below your current ability to gather.
+A leather pouch designed to fit inside a pill box and preserve the power of certain very potent pills.
+An immense citadel where your followers rest and train.<br>Requires five proper meals per follower and
+Contemplate the powerful combination of fire and metal.<br><br>Increases strength and some lore gains.
+This manual teaches you to automatically schedule activities that you performed in your previous life.
+Torment for thieves.<br>The volcano where the poor souls are thrown looks a little toasty for comfort.
+You have delved into the elemental realms and started to understand the power of raw elemental energy!
+An army camp in the middle of a battlefield. The mortals here seem to be fighting for no reason at all.
+An elaborate compound where your followers rest and train.<br>Requires one proper meal per follower and
+There she was, the queen under the sea. If she hadn't tried to kill you, you might have fallen in love.
+Using the same principles as your storage ring, you have carved out a larger dimension all of your own.
+Using the same principles as your storage ring, you have carved out a modest dimension all of your own.
+You have harvested crops every day for a month and can now count on more regular and reliable harvests.
+A divinely prized and delicious fruit. It might even have alchemical applications if properly distilled.
+A powerful fortress where your followers rest and train.<br>Requires three proper meals per follower and
+Torment for tomb-raiders and grave-robbers.<br>The demons here look awfully handy with those giant axes.
+Your storage ring has improved to be able to preserve three stacks of items for your next reincarnation.
+A crown topped with mortars full of hellfire. Using this will lead you to a new enlightenment about food.
+A thin mat woven from brown reeds.<br>Increases daily stamina recovery by 1 and restores a bit of health.
+Your family has acquired a storage ring that can preserve one stack of items for your next reincarnation.
+You have made enough pills to study the properties of the herbs you use to make them. You can now read the
+Contemplate the flowing aspects of water combined with wood.<br><br>Increases charisma and some lore gains.
+Torment for those who disrespect others.<br>The pool looks deep, but it's hard to tell with all that blood.
+You earned your first few taels by working hard.<br>Maybe you should invest in some land and a better home.
+A crown proving your mastery over the Hell of Mirrors. Using this will unlock a new understanding of combat.
+A crown proving your mastery over the Hell of Tongue Rippers. Using this will unlock a new type of follower.
+This manual teaches you to automatically reload crafting input items into workstations when you obtain them.
+Torment for those who escaped punishment for their crimes.<br>The mirrors here shine with a terrifying glow.
+Contemplate the true nature of life, coming to understand its vital essence.<br><br>Increases maximum health.
+This manual teaches you to see the properties of every new herb you gather and how it can be used in alchemy.
+You have discovered a wide variety of activities and developed some additional capabilites for managing them.
+A solid board with iron nails poking upwards.<br>You won't sleep as well, but it is certain to toughen you up.
+Bankers put your money to use, earning interest on what you have. Surprisingly, this works for hell money too.
+Now you are the Cow Emperor. Using this will let you understand animals, making your pets much more effective.
+The faded essence of a defeated spirit. It doesn't do much, but it shimmers when the light hits it just right.
+A clay wash basin with a rag to clean yourself.<br>Increases charisma, and good hygiene can lengthen your life.
+A crown shaped like a mountain covered in tiny blades. Using this will unlock a new understanding of the world.
+A smelter that will produce metal bars when you do Smelting.<br>You will need to provide your own ore and fuel.
+A crown proving your mastery over the Hell of Scissors. Using this will unlock a new ability for your followers.
+An alchemical masterpiece created from the most perfect of peaches. Can increase the power of pills and potions.
+You have conquered the trials of the eighteen hells and emerged as worthy to claim a throne in the Divine Realm.
+A vineyard overflowing with juicy grapes. Some mortals seem to be fermenting them in leather skins and clay pots.
+Bring forth your inner fire to form a blistering barrier around you. Each use of this ability requires 10,000 Qi.
+Contemplate the serenity of the natural world.<br><br>Allows spiritual development from activities out in nature.
+Contemplate the simmering aspects of fire combined with water.<br><br>Increases intelligence and some lore gains.
+Contemplate the true nature of water, coming to understand its fluid keys.<br><br>Increases your Water Lore gain.
+Training in the secret practice of hardening your fists through unarmed combat, reducing all combat damage taken.
+Your family has unlocked the secrets of compound interest.<br>You probably never have to worry about money again.
+A very simple hut. This home and all future homes will remain in your family, and you will reincarnate as its heir.
+Contemplate the overflowing abundance of the growing seasons.<br><br>Increases the production and benefits of food.
+This manual teaches you to automatically sell gems that are below the value of the gems your current monster drops.
+An irredescently beautiful horn taken from a unicorn who didn't mind its own business and mounted on a golden stand.
+Contemplate the true nature of wood, coming to understand its growing enigmas.<br><br>Increases your Wood Lore gain.
+Torment for those who killed for pleasure.<br>The mountain of sharp blades looks like it might be rough on footwear.
+A desicated paw from a monkey you defeated. This will certainly bring you lots of luck. Maybe you should make a wish.
+A verdant wooded grove rife with game animals but no home. Does the goddess of this place simply sleep on the ground?
+Ares has taught you to appreciate a whole new level of violence. Such a senseless concept, but perhaps useful to you.
+A large cauldron for brewing potions and making pills when you do alchemy.<br>You will need to provide your own herbs.
+A restaurant quality kitchen allowing you to make magnificent meals.<br>You will need to provide your own ingredients.
+Contemplate the true nature of earth, coming to understand its deepest secrets.<br><br>Increases your Earth Lore gain.
+Contemplate the true nature of fire, coming to understand its burning mysteries.<br><br>Increases your Fire Lore gain.
+A simple cauldron for brewing potions and making pills when you do alchemy.<br>You will need to provide your own herbs.
+An ugly pot you can wear on your head. Using this will unlock a new respect for the sanctity and dignity of human life.
+Contemplate space, the careful arrangement of all things in existence.<br><br>Allows travel to the most distant realms.
+A crown topped with dismembered limbs. Using this will open up a new understanding of spirit gems and a new workstation.
+Contemplate the gathering aspects of metal combined with wood.<br><br>Increases some lore gains and all food production.
+Contemplate the true nature of metal, coming to understand its strongest aspects.<br><br>Increases your Metal Lore gain.
+Your descendants have so much respect for you that they will preserve all your equipped potions for when you are reborn.
+Contemplate the nature of divinity.<br><br>Allows you to take your first steps in discovering gods beyond your own realm.
+Torment for food wasters.<br>You didn't really need to eat all those peaches, did you?<br>The diet here is pure hellfire.
+Contemplate the cultivating aspects of wood combined with earth.<br><br>Increases some lore gains and all food production.
+Contemplate the nourishing aspects of water combined with earth.<br><br>Increases some lore gains and all food production.
+Torment for any who abused their power to oppress the weak.<br>You don't look forward to being ground into immortal flour.
+Torment for those who cause trouble between family members.<br>The demons here will tie you to a tree made of sharp knives
+You got tremendous powerout of those empowerment pills, and your body has adapted to use them better. More. More! MORE!!!!
+A beautiful beach where you can definitely relax without worrying about any monsters creeping from the waves to murder you.
+A unique piece of armor that you made.<br>Drag and drop onto similar armor to merge them into something better.<br>Defense:
+An enchanted cauldron for brewing potions and making pills when you do alchemy.<br>You will need to provide your own herbs.
+Contemplate the true nature of death, coming to understand its destructive power.<br><br>Increases power of all techniques.
+A tattered, gray cotton blanket.<br>Not much, but it could keep you warm at night.<br>Increases daily stamina recovery by 1.
+Contemplate the devastating and brutal scarcity of an extended winter.<br><br>Improves damage, defense, and some techniques.
+Contemplate the destructive aspects of water combined with metal.<br><br>Increases some lore gains and reduces enemy defense.
+Torment for arsonists.<br>The red-hot copper pillars you will be bound to remind you of all those times you played with fire.
+A plot of empty land, suitable for building a home on or plowing into a farm field.<br>Price increases with each plot purchased
+A simple spit to roast your foods, letting you add more variety to your diet.<br>You will need to provide your own ingredients.
+Torment for gossips and everyone one who made trouble with their words.<br>The demons here reach for your tongue to rip it out.
+You have balanced your powerful spirit with your mind and body.<br>You unlocked the ability to use your Qi to protect yourself.
+Your grandmother's walking stick.<br>Drag and drop onto similar weapons to merge them into something better.<br>Base Damage: 10
+Your time with Poseidon has taught you a whole new appreciation of the wisdom and power that can be found in the ocean's tides.
+Mortals gather large bushels of wheat from all around this fruitful plain. The orchards all around are rich with apples and figs.
+Your taste in decor is so excellent that the furniture in your bedroom will be preserved untouched until your next reincarnation.
+You set up some great furniture and can now better discern where furniture items should go to improve the flow of Qi in your home.
+A simple gray bucket of water that lets you splash your face clean.<br>Increases charisma, and good hygiene can lengthen your life.
+The undersea wonders point you to a secret shrine high above the clouds. You'll need to build an impossibly tall tower to reach it.
+You can't get the image of that siren out of your mind. Maybe if you commission a portrait of her you'll get it out of your system.
+A divine anvil that will let you craft godlike equipment when you do Blacksmithing.<br>You will need to provide your own metal bars.
+A simple anvil that will let you craft your own equipment when you do Blacksmithing.<br>You will need to provide your own metal bars.
+Contemplate the comforting aspects of the hearth and home.<br><br>Increases some lore gains and the recovery that your home provides.
+Contemplate the enduring stability of earth combined with metai and wood.<br><br>Increases some lore gains, and reduced damage taken.
+Contemplate the enduring tradition and artistry of fired clay.<br><br>Increases some lore gains, and the power of certain techniques.
+The softest bed you can imagine, with magical restorative properties to ensure your sleep is perfect.<br>Restores health and stamina.
+A mystical altar found buried in the depths of the sea. The cost of bringing it home would be breathtaking.<br>Increases spirituality.
+Contemplate the devastating aspects of fire combined with earth.<br><br>Increases some lore gains and the power of certain techniques.
+Having faced the personification of death itself, you have decided it is time to start really thinking about the nature of everything.
+How did that walking shark get such massive quads? You don't know, but you're determined to find out.<br>Increases strength and speed.
+You have unlocked your very own workstations to create your own gear, meals, potions, and pills. You can now access the crafting panel.
+A giant creature made of molten rock and lava. Some say it was created to guard the wealth of a legendary cultivator now long forgotten.
+A huge anvil in a massive cavern. A river of molten bronze flows past a row of giant hammers. A painting of Aphrodite hangs on one wall.
+Contemplate the strong and flexible aspects of wood shaped by steam.<br><br>Increases some lore gains and the power of certain techniques.
+Damned are souls working off karmic debt in hell that hav decided to join you. Having this follower seems to enrage the demons around you.
+You have balanced your powerful mind and body and unlocked the ability to develop techniques that use your Qi to strike down your enemies.
+A massive anvil that will let you craft more powerful equipment when you do Blacksmithing.<br>You will need to provide your own metal bars.
+You find a scrap in an ancient text that leads you to believe that the secret of immortality lies buried deep beneath the ocean's currents.
+An empty field where your followers can gather.<br>Your followers need to supply their own meals.<br>It provides no benefits, but it's free.
+Contemplate happiness without depending on material things or other beings.<br><br>Increases appreciation for the most basic things in life.
+The entrance to the shrine is sealed by a fierce hurricane that never stops blowing. You'll need to defeat the power of the storm to get in.
+Weaponsmiths help you take care of your currently equipped weapons, adding power to them each day. Higher levels can also help improve them.
+A colorful collection of scholarly textbooks arranged on a custom-made shelf. Who knew some monsters were readers?<br>Increases intelligence.
+A luxurious bronze tub where you can get sparkling clean.<br>Increases charisma and health recovery, and good hygiene can lengthen your life.
+A simple woodworking workbench that will let you craft your own equipment when you do Woodworking.<br>You will need to provide your own wood.
+The pinnacle of the beverages fron the realm of the strange philosopher gods. It tastes fine, but might be more useful in other applications.
+A quiet shrine for contemplative prayer.<br>You won't be able to use this unless you have some innate spirituality.<br>Increases spirituality.
+A simple workspace where you can assemple flags, talismans, arrays, and other items and assemble them into kits that can support you in battle.
+A tall and narrow wooden tub where you can squat and bathe.<br>Increases charisma and health recovery, and good hygiene can lengthen your life.
+Torment for swindlers and business cheats.<br>The demons sharpen their saws and grin at you.<br>You wish now that you'd stayed out of politics.
+You filled up your purse, your wall safe, the box under your bed, and a giant money pit in the backyard.<br>You just can't hold any more money.
+The key to Lord Yama's kingdom. With this key, you can use his portals to travel back to the mortal realm and even to higher realms of existence.
+A luxurious tub with its own heating stove.<br>Good for your health and beauty, increases maximum health, and good hygiene can lengthen your life.
+A simple leatherworking station that will let you craft your own equipment when you do Leatherworking.<br>You will need to provide your own hides.
+Am advanced workspace where you can assemple flags, talismans, arrays, and other items and assemble them into kits that can support you in battle.
+Armorers help you take care of your currently equipped pieces of armor, adding defense to them each day. Higher levels can also help improve them.
+Prophets are dedicated to spreading the word of your greatness. Prophets can even find other followers for you if you are out of the mortal realm.
+The stars are aligned, the power to achieve immortality is finally within your grasp. The only thing you need to do now is use it to defeat death.
+You fly far and wide across the world and finally find an ancient dragon. You'll need to convince it to speak with you to get any secrets from it.
+An enchanted anvil that will let you craft extremely powerful equipment when you do Blacksmithing.<br>You will need to provide your own metal bars.
+A sacred shrine guarded by the most powerful creatures in the forest. You can move it to your home, but it won't be cheap.<br>Increases spirituality.
+Contemplate the strong and flexible aspects of metal tempered by fire and wood.<br><br>Increases some lore gains and the power of certain techniques.
+Contemplate the verdant combination of water, wood, and earth.<br><br>Increases some lore gains, food production, and the power of certain techniques.
+A bed built over a small clay oven. Keeps you toasty on even the coldest nights.<br>Increases daily stamina recovery by 5 and improves health recovery.
+Contemplate the shining metalic scales and fiery breath of the great sea dragons.<br><br>Increases some lore gains and the power of certain techniques.
+A workstation to extract and manipulate absorbed energy.<br><br>Can convert raw energy from all five elements into spirit energy or reverse the process.
+Contemplate the power of precious gold and gems, the influence of treasure and currency. Increases your wealth cap and allows new technique development.
+You built a tower that ascends above the clouds? Impossible! The tower's prominence makes it a powerful trade hub. Income from professions is increased.
+A fully stocked woodworking workbench that will let you craft more powerful equipment when you do Woodworking.<br>You will need to provide your own wood.
+A workspace where you can assemple the most powerful flags, talismans, arrays, and other items and assemble them into kits that can support you in battle.
+An enchanted woodworking workbench that will let you craft extremely powerful equipment when you do Woodworking.<br>You will need to provide your own wood.
+A huge empty hole in the ground, covered in gray ash and smoke. The ground here is scorching, with glowing red cracks revealing fire just under the surface.
+Focus your Qi to form a protective shroud around your body, protecting you and decreasing the damage that you take. Each use of this ability requires 10 Qi.
+Physical energy to accomplish tasks. Most activities use stamina, and if you let yourself run down you could get sick and have to stay in bed for a few days.
+A fully stocked leatherworking station that will let you craft more powerful equipment when you do Leatherworking.<br>You will need to provide your own hides.
+Torment for child-killers and abandoners where the damned have to lift giant boulders or be crushed under them.<br>Atlas had it easy compared to these people.
+One of your followers has trained under you so long they have nothing else to learn.<br>In an epiphany you realized how to double your new followers' lifespan.
+An enchanted leatherworking station that will let you craft extremely powerful equipment when you do Leatherworking.<br>You will need to provide your own hides.
+Bring forth the ice inside you to form a freezing barrier around you that will stop your enemy's next fatal attack. Each use of this ability requires 10,000 Qi.
+Physical energy to accomplish tasks.<br>Most activities use stamina, and if you let yourself run down you could get sick and have to stay in bed for a few days.

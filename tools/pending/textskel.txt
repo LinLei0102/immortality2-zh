@@ -1,0 +1,101 @@
+Max {}
+Show {}
+Yin: {}
+-{} Use
+{} Field
+{} Taels
+{} Avatar
+{}"> help
+, {} days
+Manage {}s
+({} times)
+Days of {}
+Highest {}
+Uses {} Qi
+{} Thoughts
+{} Equipment
+{} ticks left
+{} Hell Money
+Lifesteal: {}
+} @else { {} }
+({} / {} Pets)
+Uses {} health
+Upkeep Cost: {}
+Dismiss All {}s
+Base Damage: {}
+Uses {} stamina
+Current Rank: {}
+{} Plots of Land
+Daily cost: {}">
+You are {} years
+You live in a {}
+Current Task: {}
+Energy Usage: {}
+You are in the {}
+Current Realm: {}
+Times Defeated: {}
+Weapon Scaling: {}
+({} / {} Followers)
+{} Empty {} of Land
+Your balance is {}.
+Feng Shui Score: {}
+Critical Damage: {}
+Harvest Quantity: {}
+Avatar Challenge: {}
+Current Location: {}
+Critical Chance: {}%
+Total assignments: {}
+Days in seclusion: {}
+Damage multiplier: {}
+Achievements ({} / {})
+Costs {} Taels per day
+Berzerk Multiplier: {}
+{} banked moments left.
+Be Reborn as a {} Avatar
+Damage increases with {}
+Be Reborn as an {} Avatar
+Severing Damage Bonus: {}
+Days Until Next Harvest: {}
+Damage to Divine Beings: {}
+Progress to next harvest: {}
+You expect to live {} years.
+Stop Auto-Using All {} Items
+Average harvest of {} per day.
+Stop Auto-Selling All {} Items
+0}" id="activityLoopIndex0{}">
+0}" id="activityLoopIndex1{}">
+0}" id="activityLoopIndex2{}">
+Activates every {} combat ticks
+Stop Auto-Balancing All {} Items
+Next rank requires {} maximum Qi.
+Continue developing {} techniques
+Costs {} Taels per day to maintain
+Auto-Use All {} Items in Inventory
+Auto-Sell All {} Items in Inventory
+Next rank requires {} spirituality{}.
+Auto-Balance All {} Items in Inventory
+Automatically restores {} qi each night
+You have {} avatar identities available.
+has room for {} more piece{} of furniture
+Automatically restores {} health each night
+{} Avatar (unbalanced, attempt with caution)
+Automatically restores {} stamina each night
+It costs {} {} per day to maintain your home
+You can add {} more workstations to this home
+While you were away you earned {} banked ticks.
+Your achievements increase attribute growth by {}%
+You have {} {} of land laying fallow and ready to plant
+You'll have to dismiss current {}s yourself.">Keep up to
+You are limited to eating {} food per day.'>Pouch Food Threshold
+You are currently supporting {} {}(s). You can support up to {}.
+Eat all you can! (Your stomach can handle up to {} meals per day)
+Next rank requires {} spirituality and a grade {} or higher gem{}.
+{} has followed you for {} years and will serve for another {} more years.
+Show {} Log Entries @if (logService.topicProperties[topic].hasNewMessages) {
+Based on your toughness and armor.{{characterService.righteousWrathUnlocked ? '
+{} formation active @if (battleService.displayFormationDuration() > 0){ for {} ticks
+' + (itemStack?.item?.description) : ''}} {{((itemStack?.item?.cooldown || 0) > 0) ? '
+A better home will require {} taels, {} land, and cost you {} tael(s) per day in upkeep."> add_home
+The more Family Techniques you already have, the longer it will take to develop a new one."> {} / {} Family Techniques Developed
+You have consumed {} Empowerment Pills which multiplies all your attribute gains by {}. You will always keep this bonus, even after ascending.
+0}" [tabindex]="itemStack?.item ? '0' : '-1'" cdkDrag (cdkDragStarted)="dragStart()" (cdkDragEnded)="dragEnd()" (cdkDragMoved)="dragMoved($event)" (cdkDragReleased)="dragReleased($event)" [cdkDragData]="itemStack" [cdkDragDisabled]="!itemStack?.item" (dblclick)="pouchDoubleClicked($index, $event)" tooltip="{{(itemStack?.item) ? (itemStack?.item?.name | titlecase) + '.

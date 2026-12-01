@@ -1,0 +1,234 @@
+[
+ {
+  "skel": "Your base lifespan of {} is extended by",
+  "to": "你的基础寿命为 $1，以下因素使其延长："
+ },
+ {
+  "skel": "You reach the end of your natural life and pass away from natural causes at the age of {} years, {} days",
+  "to": "你的自然寿命走到尽头，因自然原因离世，享年 $1 岁 $2 天"
+ },
+ {
+  "skel": "Your {} Qi implodes within you, strengthening and thickening until it has an almost {} consistency. You will have greater power when you use Qi to strengthen your lifespan, infuse your body, or strike foes in battle. It may take more effort to build up your maximum Qi, but you are certain the struggle will be worth it.",
+  "to": "你的$1真气在体内内爆，不断强化、凝实，直到具有近乎$2的稠度。用真气延长寿命、灌注身体或战斗伤敌时，你将拥有更强的力量。积累真气上限也许会更费力，但你确信这份苦工值得。"
+ },
+ {
+  "skel": "You finished upgrading your home. You now live in a {}",
+  "to": "你已完成住宅升级。你现在住在$1"
+ },
+ {
+  "skel": "You start upgrading your home to a {}",
+  "to": "你开始把住宅升级为$1"
+ },
+ {
+  "skel": "Beaten by {}! How Humiliating!",
+  "to": "被$1击败！真是羞辱！"
+ },
+ {
+  "skel": "Ow! {} hit you for {} damage",
+  "to": "哎哟！$1 打了你 $2 点伤害"
+ },
+ {
+  "skel": "The hellfire burns as it goes down, damaging you for {} extra damage.",
+  "to": "地狱之火烧灼着咽下去，额外造成 $1 点伤害。"
+ },
+ {
+  "skel": "The knives dig into your flesh, causing {} damage.",
+  "to": "刀刃扎进你的血肉，造成 $1 点伤害。"
+ },
+ {
+  "skel": "The oil scorches you, causing {} damage.",
+  "to": "热油灼伤你，造成 $1 点伤害。"
+ },
+ {
+  "skel": "The steam cooks your skin, causing {} damage.",
+  "to": "蒸汽烫熟你的皮肉，造成 $1 点伤害。"
+ },
+ {
+  "skel": "You take {} damage from starvation.",
+  "to": "你因饥饿受到 $1 点伤害。"
+ },
+ {
+  "skel": "Your follower {} passed away from old age.",
+  "to": "你的追随者$1因年老去世。"
+ },
+ {
+  "skel": "Alchemy Success! Created a {}. Keep up the good work.",
+  "to": "炼丹成功！制成了$1。继续保持！"
+ },
+ {
+  "skel": "An activity is available: {}.",
+  "to": "有新活动可用：$1。"
+ },
+ {
+  "skel": "Your {} effect is blocked by your enemy's immunity.",
+  "to": "你的$1效果被敌人的免疫抵挡了。"
+ },
+ {
+  "skel": "{} (level {} {}) has left your service.",
+  "to": "$1（等级 $2 $3）离开了你的门下。"
+ },
+ {
+  "skel": "{} gains additional power as a {}",
+  "to": "$1作为$2获得额外威力"
+ },
+ {
+  "skel": "{} is unavailable now.",
+  "to": "$1现在不可用。"
+ },
+ {
+  "skel": "A concept is available for contemplation: {}",
+  "to": "有新的可参悟概念：$1"
+ },
+ {
+  "skel": "A new {} has come to learn at your feet.",
+  "to": "一位新的$1前来拜你为师。"
+ },
+ {
+  "skel": "A new enemy comes to battle: {}",
+  "to": "新的敌人进入战斗：$1"
+ },
+ {
+  "skel": "A new follower shows up, but they were a {} and you don't want any more of those.",
+  "to": "有新的追随者前来，但他是个$1，而你不想再要这类人了。"
+ },
+ {
+  "skel": "Activity upgraded! {}",
+  "to": "活动已升级！$1"
+ },
+ {
+  "skel": "Alchemy Success! Created a {}. Its effect gets worse the more you take.",
+  "to": "炼丹成功！制成了$1。服用越多效果越差。"
+ },
+ {
+  "skel": "All of your {} are fully trained.",
+  "to": "你所有的$1都已训练完毕。"
+ },
+ {
+  "skel": "Congratulations! The cycle of reincarnation has brought you back into the world. You have been born again. You are certain that lucky life number {} will be the one.",
+  "to": "恭喜！轮回将你带回人世。你重获新生。你确信第 $1 次幸运人生会是那一次。"
+ },
+ {
+  "skel": "Demeter says: \"What about some of those pretty {} gems from your land that you seem to like? Those would be a fine addition to the bride price. Let's say 100 of them.\"",
+  "to": "得墨忒耳说：“那些你家乡的漂亮$1宝石怎么样？你似乎很喜欢。它们会是很好的聘礼添头。就要 100 颗吧。”"
+ },
+ {
+  "skel": "Extracted {} raw spirit energy from {} gems.",
+  "to": "从 $2 颗宝石中提取了 $1 点原始灵力。"
+ },
+ {
+  "skel": "The power of darklight prevents {} from healing the enemy.",
+  "to": "暗光之力阻止$1治疗敌人。"
+ },
+ {
+  "skel": "The power of darklight prevents {} from healing {}.",
+  "to": "暗光之力阻止$1治疗$2。"
+ },
+ {
+  "skel": "The power of your understanding of the void cancels the enemy's {}",
+  "to": "你对虚无的理解抵消了敌人的$1"
+ },
+ {
+  "skel": "They just keep coming! Two more {} appear!",
+  "to": "它们源源不断！又出现了两只$1！"
+ },
+ {
+  "skel": "You add {} power to your {}",
+  "to": "你为你的$2增加了 $1 点威力"
+ },
+ {
+  "re": "^You and your followers baked a batch of (.+?)s$",
+  "to": "你和追随者们烤好了一批$1。"
+ },
+ {
+  "re": "^You and your followers made some (.+)$",
+  "to": "你和追随者们制作了一些$1。"
+ },
+ {
+  "skel": "You don't have enough {} to do {} so you spend the day recovering instead.",
+  "to": "你的$1不足以进行$2，于是这一天用来恢复了。"
+ },
+ {
+  "skel": "You don't have enough room for the {} so you sell it.",
+  "to": "空间不足放不下$1，于是你把它卖掉了。"
+ },
+ {
+  "skel": "You don't have enough room for the {} so you throw it away.",
+  "to": "空间不足放不下$1，于是你把它丢掉了。"
+ },
+ {
+  "skel": "You don't meet the requirements to do {} right now.",
+  "to": "你目前不满足进行$1的条件。"
+ },
+ {
+  "skel": "You fail to train any {} because you don't have any.",
+  "to": "因为没有任何$1，这次训练毫无收获。"
+ },
+ {
+  "skel": "You finished upgrading your home. You now live in a {}",
+  "to": "你完成了住宅升级。你现在住在$1"
+ },
+ {
+  "skel": "You have expanded your available locations and can now explore {}",
+  "to": "你扩展了可前往的地点，现在可以探索$1"
+ },
+ {
+  "re": "^You made (.+)$",
+  "to": "你制作了$1。"
+ },
+ {
+  "skel": "You manage to kill {}",
+  "to": "你成功击杀了$1"
+ },
+ {
+  "skel": "You need access to {} to begin this task.",
+  "to": "你需要能前往$1才能开始这项任务。"
+ },
+ {
+  "skel": "You start upgrading your home to a {}",
+  "to": "你开始把住宅升级为$1"
+ },
+ {
+  "skel": "You started your journey on {} and achieved godhood on {}.",
+  "to": "你在$1开始旅程，并在$2成就神位。"
+ },
+ {
+  "skel": "You started your journey on {} and succeeded in your quest on {}.",
+  "to": "你在$1开始旅程，并在$2完成了求道。"
+ },
+ {
+  "skel": "You took {} days over {} lifetimes to claim your throne on Mount Penglai.",
+  "to": "你历经 $2 世共 $1 天，在蓬莱山夺得神位。"
+ },
+ {
+  "skel": "You took {} days over {} lifetimes to overcome death.",
+  "to": "你历经 $2 世共 $1 天，战胜了死亡。"
+ },
+ {
+  "skel": "You were too exhausted to do {} today, but you are getting better.",
+  "to": "你今天太疲惫，没能做$1，但你在进步。"
+ },
+ {
+  "skel": "Your attack healed you for {} as you struck the enemy.",
+  "to": "你的攻击命中敌人时为你恢复了 $1 点生命。"
+ },
+ {
+  "skel": "Your follower {} passed away from old age and was not replaced because of your choices in follower jobs.",
+  "to": "你的追随者$1因年老去世，并因你在追随者职业上的选择而未被替补。"
+ },
+ {
+  "skel": "Your follower {} passed away from old age but was replaced by their child {}.",
+  "to": "你的追随者$1因年老去世，由其后代$2接替。"
+ },
+ {
+  "skel": "Your hard work paid off! You created a new weapon: {}!",
+  "to": "你的努力有了回报！你打造了新武器：$1！"
+ },
+ {
+  "skel": "Your hard work paid off! You created some armor: {}!",
+  "to": "你的努力有了回报！你打造了护甲：$1！"
+ },
+ {
+  "skel": "Your ice shield blocks the enemy's {}",
+  "to": "你的冰盾挡下了敌人的$1"
+ }
+]

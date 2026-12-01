@@ -1,0 +1,28 @@
+ATTR | Defense.<br>Reduces damage when a monster hits you.<br>Based on your toughness and armor.{}
+ATTR | This value will only apply to new {}s.<br>You'll have to dismiss current {}s yourself.
+ATTR | {} is a level {} {}.<br>{}<br> {} has followed you for {} years and will serve for another {} more years.<br>Daily cost: {}
+ATTR | {}.<br>{}<br>Shift-click items to use them.<br>Shift-click or Ctrl-click this button to use more of them.
+ATTR | {}<br> Costs {} Taels per day<br> {}
+ATTR | {}<br>A better home will require {} taels, {} land, and cost you {} tael(s) per day in upkeep.
+ATTR | {}<br>{}
+BR | "Lord Yama\'s proposal seems fair.
+BR | A few millennia under Yama\'s watch will do the upstart good, granting temperence... or the peace of utter destruction. Either way, the problem is resolved."
+BR | And suddenly, you think you\'re a god?"
+TEXT | ' + (itemStack?.item?.description) : ''}} {{((itemStack?.item?.cooldown || 0) > 0) ? '
+TEXT | -{} Use
+TEXT | 0}" id="activityLoopIndex0{}">
+TEXT | 0}" id="activityLoopIndex1{}">
+TEXT | 0}" id="activityLoopIndex2{}">
+TEXT | A better home will require {} taels, {} land, and cost you {} tael(s) per day in upkeep."> add_home
+TEXT | Based on your toughness and armor.{{characterService.righteousWrathUnlocked ? '
+TEXT | It costs {} {} per day to maintain your home
+TEXT | The more Family Techniques you already have, the longer it will take to develop a new one."> {} / {} Family Techniques Developed
+TEXT | You are currently supporting {} {}(s). You can support up to {}.
+TEXT | You are limited to eating {} food per day.'>Pouch Food Threshold
+TEXT | You have {} {} of land laying fallow and ready to plant
+TEXT | You'll have to dismiss current {}s yourself.">Keep up to
+TEXT | has room for {} more piece{} of furniture
+TEXT | {} Empty {} of Land
+TEXT | {} Taels
+TEXT | {}"> help
+TEXT | } @else { {} }

@@ -1,0 +1,14 @@
+../follower-management-panel/follower-management-panel.component
+../inventory-options-modal/inventory-options-modal.component
+../technique-options-modal/technique-options-modal.component
+../workstation-selection-modal/workstation-selection-modal.component
+If you\'re really sure, type "REBIRTH" to proceed through the portal and return to mortal infancy.
+Qi implodes within you, strengthening and thickening until it has an almost
+allow the technique to steal the vital essence of your enemy
+big, wide world, full of sights to see and places to travel. Homes are not for a free soul like yours.
+consistency. You will have greater power when you use Qi to strengthen your lifespan, infuse your body, or strike foes in battle.
+gems from your land that you seem to like? Those would be a fine addition to the bride price. Let\'s say 100 of them."
+grant a chance to get a critical hit that does increased damage
+passed away from old age and was not replaced because of your choices in follower jobs.
+raw energy of each element available, it will also grant each pet
+src/app/impossible-task-panel/impossible-task-panel.component

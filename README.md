@@ -1,0 +1,122 @@
+# 不朽放置 2 简体中文汉化层（Immortality Idle 2 · zh-CN Overlay）
+
+面向 **[Immortality Idle 2](https://immortalityidle.github.io/)**（v2.0.4）的简体中文汉化层。
+采用**运行时 DOM 覆盖**方案：不修改游戏逻辑，只在页面上叠加一层翻译引擎，可在游戏内 **选项 → 简体中文界面** 随时开关。
+
+> 本仓库只包含汉化层、词典与构建脚本，**不包含游戏本体**。游戏版权归原作者所有。
+
+---
+
+## 效果概览
+
+| 指标 | 数值 |
+|---|---|
+| 词典条目 | 8320 条（含 `<br>` 分段、压平、首字母/全词大写、标签去冒号等自动别名） |
+| 正则模板 | 460 条（58 条日志骨架 + 61 条敌人品质 + 界面与数值模板） |
+| 覆盖范围 | 全部面板、模态框、tooltip、日志、剧情、成就、商店、战斗、飞升、转世摘要 |
+| 保留原文 | `Discord`、`github`、曲名与人名、Material 图标连字、`REBIRTH`/`RESET` 等输入关键词 |
+
+## 截图
+
+| 选项面板（语言开关在首行） | 提示框 | 教程 |
+|---|---|---|
+| ![](docs/cover-options.png) | ![](docs/cover-tooltip.png) | ![](docs/cover-tutorial.png) |
+
+---
+## 目录结构
+
+```
+dist/                     可直接使用的产物（丢进游戏 assets/zh/ 即可）
+  zh-dict.js              词典 + 模板（window.__ZH_DICT / __ZH_PATTERNS）
+  zh-overlay.js           翻译引擎（DOM 覆盖 + MutationObserver + 周期兜底）
+patch/
+  zh-localization.patch   游戏源码改动补丁（选项开关 + 6 处界面文案）
+scripts/
+  apply.ps1 / apply.sh    一键把 dist + patch 应用到你的游戏克隆
+tools/
+  zh/                     词典源分片（manifest 对位）+ 正则模板 + 日志骨架
+  pending/                对齐基准清单（冻结，勿改）
+  build-dict.mjs          构建：分片 + 别名展开 + 模板 → zh-dict.js
+  sync-overlay.mjs        同步引擎并给 index.html 打版本参数（防缓存）
+  gaps*.mjs               各类缺口扫描器（见下）
+  zh-overlay.src.js       引擎源码（唯一真源）
+汉化说明.md                技术细节与踩坑记录
+```
+
+---
+
+## 快速使用
+
+### 方式 A：直接套到自己的克隆（推荐）
+
+```bash
+git clone https://github.com/immortalityidle/immortalityidle.github.io.git
+cd immortalityidle.github.io
+
+# 1) 放入汉化资源
+mkdir -p src/assets/zh
+cp ../dist/zh-dict.js ../dist/zh-overlay.js src/assets/zh/
+
+# 2) 打补丁（选项面板开关 + 界面文案）
+git apply ../patch/zh-localization.patch
+
+# 3) 在 src/index.html 的 </body> 前加入两行
+#    <script src="assets/zh/zh-dict.js"></script>
+#    <script src="assets/zh/zh-overlay.js"></script>
+
+npm install
+npx ng serve --port 4200 --host localhost
+```
+
+打开 **http://localhost:4200/**（必须是 `localhost`，游戏会校验主机名，用 `127.0.0.1` 会导致存档写入失败）。
+
+### 方式 B：从词典源重新构建
+
+```bash
+node tools/build-dict.mjs     # 分片 → immortalityidle.github.io/src/assets/zh/zh-dict.js
+node tools/sync-overlay.mjs   # 引擎同步 + index.html 版本参数
+```
+
+---
+
+## 检查工具
+
+```bash
+node tools/gaps.mjs              # 模板插值 / tooltip 属性 / 纯静态文本 / <br> 分段 / 日志骨架
+node tools/gaps-logs.mjs         # log() / injury() / fullLog() 三入口的静态与拼接缺口
+node tools/gaps-ts-literals.mjs  # TS 字符串字面量（长句 / 名称）
+node tools/gaps-itemnames.mjs    # 物品名（含家具、丹药、材料）
+node tools/gaps-monsters.mjs     # 敌人与非玩家名称
+node tools/gaps-tooltips.mjs     # 静态 tooltip 属性
+node tools/gaps-consts.mjs       # 导出字符串常量（战斗效果、元素、形态）
+node tools/check-icons.mjs       # 图标连字与词典冲突检查
+```
+
+浏览器端自检（需先启动 dev server）：
+
+```js
+window.__ZH_DICT['Wares']   // "货物" → 词典为最新
+zhSweepNow()                // 强制整树重扫
+zhReport()                  // 返回仍含英文的文本节点（含 tag / class）
+```
+
+---
+
+## 已知边界
+
+- **图标绝不翻译**：Material 图标用英文连字（`shield`、`store`）渲染，翻译会退化成文字。
+- **原生弹窗按钮**（`confirm/alert/prompt` 的按钮）由浏览器渲染，无法汉化；对话框正文已翻译。
+- **缓存**：`index.html` 里的脚本带 `?v=<时间戳>`，每次构建自动刷新；手动替换 `dist` 后请 `Ctrl+F5`。
+- 游戏内数值可能为科学计数法（`1.80e+4 Taels`），模板已兼容。
+
+---
+
+## 致谢
+
+- 游戏本体：[Immortality Idle 2](https://immortalityidle.github.io/)（作者 immortalityidle）
+- 汉化层、词典与脚本：本项目贡献者
+
+## 许可
+
+- 本仓库的**代码与词典**采用 MIT 许可（见 `LICENSE`）。
+- 游戏代码、文本与美术资源的版权归原作者，本仓库仅提供翻译覆盖层，不再分发游戏本体内容。

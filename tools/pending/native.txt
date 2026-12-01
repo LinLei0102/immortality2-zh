@@ -1,0 +1,4 @@
+This will reset everything permanently. Are you sure?
+This will end your current life. Are you sure?
+This will enable easy mode and mark your save permanently. Are you sure?
+This will destroy this technique. Are you sure?

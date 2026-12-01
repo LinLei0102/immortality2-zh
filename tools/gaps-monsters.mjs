@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+const g = fs.readFileSync('immortalityidle.github.io/src/assets/zh/zh-dict.js', 'utf8');
+const D = JSON.parse(g.slice(g.indexOf('{'), g.lastIndexOf('};', g.indexOf('window.__ZH_PATTERNS')) + 1));
+const raw = fs.readFileSync('immortalityidle.github.io/src/app/game-state/battle.service.ts', 'utf8');
+const names = new Set();
+for (const m of raw.matchAll(/name:\s*'((?:\\.|[^'\\])*)'/g)) names.add(m[1]);
+const list = [...names].filter((n) => /[A-Za-z]/.test(n));
+const miss = list.filter((n) => D[n] === undefined);
+console.log('敌人/相关名', list.length, '| 未覆盖', miss.length);
+console.log(JSON.stringify(miss.slice(0, 60)));

@@ -1,0 +1,8 @@
+(s) in the whole inventory.
+(s) in this inventory slot for
+tael(s) per day in upkeep.
+The game autosaves every few minutes, but click here if you want to manually save the game right now." class="iconButton" aria-label="Save" aria-hidden="false" (click)="commonButtonsService.saveClicked()"> save
+The game autosaves every few minutes, but click here if you want to manually save the game right now." class="iconButton" aria-label="Save" aria-hidden="false"> save
+You are destined for immortality, but you might want some stuff from here anyway." class="iconButton" aria-label="Store" aria-hidden="false" (click)="commonButtonsService.storeClicked()"> store
+You will not be able to see or interact with most game functions until you leave seclusion." class="iconButton" aria-label="Enter Seclusion" aria-hidden="false"> self_improvement
+You will retain most of your achievements, your automatic behaviors, your Tao contemplation, and your understanding of the workings of the universe (game panels).

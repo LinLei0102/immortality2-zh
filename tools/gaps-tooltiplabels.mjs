@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+const g = fs.readFileSync('immortalityidle.github.io/src/assets/zh/zh-dict.js', 'utf8');
+const D = JSON.parse(g.slice(g.indexOf('{'), g.lastIndexOf('};', g.indexOf('window.__ZH_PATTERNS')) + 1));
+const raw = fs.readFileSync('immortalityidle.github.io/src/app/game-state/activity.service.ts', 'utf8');
+const labels = new Set();
+for (const m of raw.matchAll(/tooltipText \+= '<br>([A-Za-z][^'<]*)'/g)) labels.add(m[1].trim());
+const list = [...labels];
+const miss = list.filter((l) => D[l] === undefined);
+console.log('tooltip 标签', list.length, '| 未覆盖', miss.length, JSON.stringify(miss));
+console.log('全部:', JSON.stringify(list));

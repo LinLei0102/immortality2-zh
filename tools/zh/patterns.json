@@ -1,0 +1,666 @@
+[
+ {
+  "re": "^You reach the end of your natural life and pass away from natural causes at the age of ([\\d,.]+) years, ([\\d,.]+) days\\.$",
+  "to": "你的自然寿命走到尽头，因自然原因离世，享年 $1 岁 $2 天。"
+ },
+ {
+  "re": "^You reach the end of your natural life and pass away from natural causes at the age of (.+?)$",
+  "to": "你的自然寿命走到尽头，因自然原因离世，享年 $1。"
+ },
+ {
+  "re": "^([\\d.,eE+\\-]+[kKmMbBtTqQsS]*) (Taels?|taels?)\\.?$",
+  "to": "$1 银两"
+ },
+ {
+  "re": "^You release your soul from your body at the age of ([\\d,.]+) years, ([\\d,.]+) days\\.$",
+  "to": "你在 $1 岁 $2 天时灵魂离体，结束此生。"
+ },
+ {
+  "re": "^You release your soul from your body at the age of (.+?)\\.$",
+  "to": "你在 $1 时灵魂离体，结束此生。"
+ },
+ {
+  "re": "^Your aptitude for (.+?) increased by (.+?)$",
+  "to": "你的$1资质提升 $2"
+ },
+ {
+  "re": "^New aptitude: (.+?)$",
+  "to": "新资质：$1"
+ },
+ {
+  "re": "^New starting value: (.+?)$",
+  "to": "新起始数值：$1"
+ },
+ {
+  "re": "^([\\d,.]+) years, ([\\d,.]+) days$",
+  "to": "$1 岁 $2 天"
+ },
+ {
+  "re": "^Show (.+?) Log Entries$",
+  "to": "显示$1日志条目"
+ },
+ {
+  "re": "^Compress your Qi from its current (.+?) state\\. This increases the power of Qi-based attacks and has other beneficial effect on abilities that use Qi\\.?$",
+  "to": "从当前的$1状态压缩你的真气。这会提升真气类攻击的威力，并对使用真气的功法有其他增益。"
+ },
+ {
+  "re": "^Next rank requires (.+?) spirituality and a grade (.+?) or higher gem(?: (of each element))?\\.?$",
+  "to": "下一阶需要 $1 灵性，以及 $2 级或更高等级的宝石$3。"
+ },
+ {
+  "re": "^Next rank requires (.+?) spirituality and a (?!grade)(.+?)\\.?$",
+  "to": "下一阶需要 $1 灵性与一座$2。"
+ },
+ {
+  "re": "^Next rank requires (.+?) maximum Qi\\.?$",
+  "to": "下一阶需要 $1 真气上限。"
+ },
+ {
+  "re": "^Next rank requires (.+?) spirituality and a (.+?)\\.?$",
+  "to": "下一阶需要 $1 灵性与一座$2。"
+ },
+ {
+  "re": "^and a (.+)$",
+  "to": "与一座$1"
+ },
+ {
+  "re": "^Saved Schedule #(.+)$",
+  "to": "已存日程 #$1"
+ },
+ {
+  "re": "^Saved Assignments #(.+)$",
+  "to": "已存派遣 #$1"
+ },
+ {
+  "re": "^Layout #(.+)$",
+  "to": "布局 #$1"
+ },
+ {
+  "re": "^(.+?) #(\\d+)$",
+  "to": "$1 #$2"
+ },
+ {
+  "re": "^has room for (.+?) more piece of furniture$",
+  "to": "还可容纳 $1 件家具"
+ },
+ {
+  "re": "^has room for (.+?) more pieces of furniture$",
+  "to": "还可容纳 $1 件家具"
+ },
+ {
+  "re": "^([\\d.,eE+\\-]+[kKmMbBtTqQsS]*) years?\\.?$",
+  "to": "$1 年"
+ },
+ {
+  "re": "^([\\d.,eE+\\-]+[kKmMbBtTqQsS]*) months?\\.?$",
+  "to": "$1 个月"
+ },
+ {
+  "re": "^([\\d.,eE+\\-]+[kKmMbBtTqQsS]*) food\\.?$",
+  "to": "$1 食物"
+ },
+ {
+  "re": "^([\\d.,eE+\\-]+[kKmMbBtTqQsS]*) gems?\\.?$",
+  "to": "$1 颗宝石"
+ },
+ {
+  "re": "^([\\d.,eE+\\-]+[kKmMbBtTqQsS]*) land\\.?$",
+  "to": "$1 土地"
+ },
+ {
+  "re": "^([\\d.,eE+\\-]+[kKmMbBtTqQsS]*) Qi\\.?$",
+  "to": "$1 真气"
+ },
+ {
+  "re": "^([\\d.,eE+\\-]+[kKmMbBtTqQsS]*) stamina\\.?$",
+  "to": "$1 体力"
+ },
+ {
+  "re": "^([\\d.,eE+\\-]+[kKmMbBtTqQsS]*) health\\.?$",
+  "to": "$1 生命"
+ },
+ {
+  "re": "^([\\d.,eE+\\-]+[kKmMbBtTqQsS]*) days?\\.?$",
+  "to": "$1 天"
+ },
+ {
+  "re": "^([\\d.,eE+\\-]+[kKmMbBtTqQsS]*) ticks?\\.?$",
+  "to": "$1 回合"
+ },
+ {
+  "re": "^([\\d.,eE+\\-]+[kKmMbBtTqQsS]*) taels?\\.$",
+  "to": "$1 银两。"
+ },
+ {
+  "re": "^([\\d.,eE+\\-]+[kKmMbBtTqQsS]*) taels?$",
+  "to": "$1 银两"
+ },
+ {
+  "re": "^([\\d.,eE+\\-]+[kKmMbBtTqQsS]*) hell money\\.?$",
+  "to": "$1 冥币"
+ },
+ {
+  "re": "^Lifesteal heals you for (.+?)\\.$",
+  "to": "吸血为你恢复 $1。"
+ },
+ {
+  "re": "^The boulder crushes you for (.+?)\\.$",
+  "to": "巨石碾压你，造成 $1 点伤害。"
+ },
+ {
+  "re": "^The heat of the pillars burns you for (.+?)\\.$",
+  "to": "铜柱的热浪灼伤你，造成 $1 点伤害。"
+ },
+ {
+  "re": "^The mountain's blades shred you for (.+?)\\.$",
+  "to": "刀山割裂你，造成 $1 点伤害。"
+ },
+ {
+  "re": "^The mountain's ice freezes you for (.+?)\\.$",
+  "to": "山上的寒冰冻伤你，造成 $1 点伤害。"
+ },
+ {
+  "re": "^The oppressive heat of the volcano burns you for (.+?)\\.$",
+  "to": "火山的闷热灼伤你，造成 $1 点伤害。"
+ },
+ {
+  "re": "^You didn't have enough money to suppport your follower (.+?)$",
+  "to": "你的钱不够供养追随者 $1"
+ },
+ {
+  "re": "^Your menagerie increases the maximum pets you can support by (.+?)$",
+  "to": "你的兽园使可养宠物上限增加 $1"
+ },
+ {
+  "re": "^You have (.+?) plot of land laying fallow and ready to plant$",
+  "to": "你有 $1 块休耕可种的土地"
+ },
+ {
+  "re": "^You have (.+?) plots of land laying fallow and ready to plant$",
+  "to": "你有 $1 块休耕可种的土地"
+ },
+ {
+  "re": "^(.+?) of (.+?) fields planted$",
+  "to": "已播种 $1 / $2 块田地"
+ },
+ {
+  "re": "^(.+?) Grade (\\d+)$",
+  "to": "$1（$2 级）"
+ },
+ {
+  "re": "^It costs (.+?) taels? per day to maintain your home$",
+  "to": "每日维护住宅需 $1 银两"
+ },
+ {
+  "re": "^(.+?) Empty Plot of Land$",
+  "to": "$1 块空地"
+ },
+ {
+  "re": "^(.+?) Empty Plots of Land$",
+  "to": "$1 块空地"
+ },
+ {
+  "re": "^A unique weapon made of (.+?)\\.$",
+  "to": "一件由$1制成的独特武器。"
+ },
+ {
+  "re": "^A unique armor made of (.+?)\\.$",
+  "to": "一件由$1制成的独特护甲。"
+ },
+ {
+  "re": "^Base Damage: (.+?)\\.?$",
+  "to": "基础伤害：$1"
+ },
+ {
+  "re": "^Defense: (.+?)\\.?$",
+  "to": "防御：$1"
+ },
+ {
+  "re": "^(.+?) techniques$",
+  "to": "$1 门功法"
+ },
+ {
+  "re": "^You are limited to eating (.+?) food per day\\.$",
+  "to": "你每天最多只能吃 $1 份食物。"
+ },
+ {
+  "re": "^Auto-Sell All (.+?) Items in Inventory$",
+  "to": "自动出售背包中全部$1物品"
+ },
+ {
+  "re": "^Auto-Use All (.+?) Items in Inventory$",
+  "to": "自动使用背包中全部$1物品"
+ },
+ {
+  "re": "^Auto-Balance All (.+?) Items in Inventory$",
+  "to": "自动平衡背包中全部$1物品"
+ },
+ {
+  "re": "^You are currently supporting ([\\d.,kKmMbB]+) (.+?)\\. You can support up to ([\\d.,kKmMbB]+)\\.$",
+  "to": "你当前供养 $1 $2。最多可支持 $3。"
+ },
+ {
+  "re": "^Next rank requires (.+?) spirituality and a grade (.+?) or higher gem\\.?$",
+  "to": "下一阶需要 $1 灵性与 $2 级或更高等级宝石。"
+ },
+ {
+  "re": "^Automatically restores (.+?) health each night$",
+  "to": "每晚自动恢复 $1 生命"
+ },
+ {
+  "re": "^Automatically restores (.+?) stamina each night$",
+  "to": "每晚自动恢复 $1 体力"
+ },
+ {
+  "re": "^Automatically restores (.+?) qi each night$",
+  "to": "每晚自动恢复 $1 真气"
+ },
+ {
+  "re": "^Continue developing (.+?) techniques$",
+  "to": "继续开发$1功法"
+ },
+ {
+  "re": "^Costs (.+?) Taels per day to maintain$",
+  "to": "每日维护需 $1 银两"
+ },
+ {
+  "re": "^Next rank requires (.+?) maximum Qi\\.$",
+  "to": "下一阶需要 $1 真气上限。"
+ },
+ {
+  "re": "^Next rank requires (.+?) spirituality(.*)$",
+  "to": "下一阶需要 $1 灵性$2"
+ },
+ {
+  "re": "^Show (.+)$",
+  "to": "显示 $1"
+ },
+ {
+  "re": "^You can add (.+?) more workstations to this home$",
+  "to": "此住宅还可添加 $1 个更多工作台"
+ },
+ {
+  "re": "^You have consumed (.+?) Empowerment Pills which multiplies all your attribute gains by (.+?)\\.$",
+  "to": "你已服用 $1 颗强化丹，使全部属性成长乘以 $2。"
+ },
+ {
+  "re": "^You have (.+?) avatar identities available\\.$",
+  "to": "你有 $1 个化身身份可用。"
+ },
+ {
+  "re": "^(.+?) Avatar \\(unbalanced, attempt with caution\\)$",
+  "to": "$1化身（未平衡，谨慎尝试）"
+ },
+ {
+  "re": "^(.+?) Avatar$",
+  "to": "$1化身"
+ },
+ {
+  "re": "^(.+?) formation active(.*)for (.+?) ticks$",
+  "to": "$1 阵法已激活，持续 $3 回合"
+ },
+ {
+  "re": "^(.+?) \\((.+?) (days?)\\)$",
+  "to": "$1（$2 天）"
+ },
+ {
+  "re": "^(.+?) \\((.+?) times?\\)$",
+  "to": "$1（$2 次）"
+ },
+ {
+  "re": "^You currently have (.+?) of (.+?) (health|stamina|qi|nutrition)\\.$",
+  "to": "你当前有 $1 / $2 点$3。"
+ },
+ {
+  "re": "^Yin/Yang Balance Multiplier \\(applies to soul and magic bonuses\\): (.+?)\\.$",
+  "to": "阴阳平衡倍率（作用于魂与魔法加成）：$1。"
+ },
+ {
+  "re": "^Multiplier from Feng Shui, Contemplation, etc\\.: (.+?)\\.$",
+  "to": "风水、参悟等带来的倍率：$1。"
+ },
+ {
+  "re": "^Multiplier from pets: (.+?)\\.$",
+  "to": "宠物带来的倍率：$1。"
+ },
+ {
+  "re": "^Base (.+?): (.+?)\\.$",
+  "to": "基础$1：$2。"
+ },
+ {
+  "re": "^(.+?) Bonus: (.+?)\\.$",
+  "to": "$1加成：$2。"
+ },
+ {
+  "re": "^(.+?) Energy: (.+)$",
+  "to": "$1能量：$2"
+ },
+ {
+  "re": "^Takes additional damage from (.+?) and (.+?) techniques\\.$",
+  "to": "受到$1系与$2系功法额外伤害。"
+ },
+ {
+  "re": "^Takes reduced damage from (.+?) and (.+?) techniques\\.$",
+  "to": "受到$1系与$2系功法减免伤害。"
+ },
+ {
+  "re": "^This enemy is associated with the (.+?) element\\.$",
+  "to": "此敌人与$1元素相关联。"
+ },
+ {
+  "re": "^While you were away you earned (.+?) banked ticks\\.$",
+  "to": "你离开期间获得了 $1 个储蓄回合。"
+ },
+ {
+  "re": "^Achievement Unlocked: (.+)$",
+  "to": "成就解锁：$1"
+ },
+ {
+  "re": "^Manage (.+?)s$",
+  "to": "管理$1"
+ },
+ {
+  "re": "^Dismiss All (.+?)s$",
+  "to": "全部解散$1"
+ },
+ {
+  "re": "^Stop Auto-Using All (.+?) Items$",
+  "to": "停止全部自动使用$1物品"
+ },
+ {
+  "re": "^Stop Auto-Selling All (.+?) Items$",
+  "to": "停止全部自动出售$1物品"
+ },
+ {
+  "re": "^Stop Auto-Balancing All (.+?) Items$",
+  "to": "停止全部自动平衡$1物品"
+ },
+ {
+  "re": "^Activates every (.+?) combat ticks$",
+  "to": "每 $1 战斗回合激活"
+ },
+ {
+  "re": "^Average harvest of (.+?) per day\\.$",
+  "to": "平均每日收获 $1。"
+ },
+ {
+  "re": "^\\((.+?) / (.+?) Pets\\)$",
+  "to": "（$1 / $2 宠物）"
+ },
+ {
+  "re": "^\\((.+?) / (.+?) Followers\\)$",
+  "to": "（$1 / $2 追随者）"
+ },
+ {
+  "re": "^You live in a (.+)$",
+  "to": "你住在$1"
+ },
+ {
+  "re": "^You are in the (.+)$",
+  "to": "你身处$1"
+ },
+ {
+  "re": "^Be Reborn as an? (.+?) Avatar$",
+  "to": "转生为$1化身"
+ },
+ {
+  "re": "^Damage increases with (.+)$",
+  "to": "伤害随$1提高"
+ },
+ {
+  "re": "^(.+?) Field$",
+  "to": "$1田地"
+ },
+ {
+  "re": "^(.+?) Thoughts$",
+  "to": "$1心得"
+ },
+ {
+  "re": "^(.+?) Equipment$",
+  "to": "$1装备"
+ },
+ {
+  "re": "^(.+?) Hell Money$",
+  "to": "$1冥币"
+ },
+ {
+  "re": "^(.+?) Plots of Land$",
+  "to": "$1 块土地"
+ },
+ {
+  "re": "^(.+?) banked moments left\\.$",
+  "to": "剩余 $1 个储蓄时刻。"
+ },
+ {
+  "re": "^\\((.+?) times\\)$",
+  "to": "（$1 次）"
+ },
+ {
+  "re": "^, (.+?) days$",
+  "to": "，$1 天"
+ },
+ {
+  "re": "^Uses (.+?) qi\\.$",
+  "to": "消耗 $1 真气。"
+ },
+ {
+  "re": "^Uses (.+?) health\\.$",
+  "to": "消耗 $1 生命。"
+ },
+ {
+  "re": "^Uses (.+?) Qi$",
+  "to": "消耗 $1 真气"
+ },
+ {
+  "re": "^Uses (.+?) health$",
+  "to": "消耗 $1 生命"
+ },
+ {
+  "re": "^Uses (.+?) stamina$",
+  "to": "消耗 $1 体力"
+ },
+ {
+  "re": "^Restores (.+?) Qi(.*)$",
+  "to": "恢复 $1 真气$2"
+ },
+ {
+  "re": "^([A-Z][A-Za-z ]{2,30}): (.+)$",
+  "to": "$1：$2"
+ },
+ {
+  "re": "^Land: (.+)$",
+  "to": "土地：$1"
+ },
+ {
+  "re": "^Fallow Land: (.+)$",
+  "to": "休耕地：$1"
+ },
+ {
+  "re": "^Farmed Land: (.+)$",
+  "to": "已耕地：$1"
+ },
+ {
+  "re": "^Access to (.+)$",
+  "to": "需要可前往 $1"
+ },
+ {
+  "re": "^Location: (.+)$",
+  "to": "地点：$1"
+ },
+ {
+  "re": "^Uses (.+?) stamina\\.$",
+  "to": "消耗 $1 体力。"
+ },
+ {
+  "re": "^Uses (.+?) food\\.$",
+  "to": "消耗 $1 食物。"
+ },
+ {
+  "re": "^Uses (.+?) hell money\\.$",
+  "to": "消耗 $1 冥币。"
+ },
+ {
+  "re": "^Reduce health by (.+?)\\.$",
+  "to": "减少 $1 生命。"
+ },
+ {
+  "re": "^Restores (.+?) Stamina, (.+?) Health, and (.+?) Qi(.*)$",
+  "to": "恢复 $1 体力、$2 生命与 $3 真气$4"
+ },
+ {
+  "re": "^Restores (.+?) Stamina and (.+?) Health\\.$",
+  "to": "恢复 $1 体力与 $2 生命。"
+ },
+ {
+  "re": "^Uses (.+?) taels?\\.$",
+  "to": "消耗 $1 银两。"
+ },
+ {
+  "re": "^Your aptitude of (.+?) multiplies your (.+?) gains by (.+?)\\.$",
+  "to": "你的资质（$1）使你的 $2 成长 ×$3。"
+ },
+ {
+  "re": "^Now Playing: (.+)$",
+  "to": "正在播放：$1"
+ },
+ {
+  "re": "^Upgrade for (.+?) Taels and (.+?) land$",
+  "to": "升级需 $1 银两与 $2 土地"
+ },
+ {
+  "re": "^(.+?) form\\. Click to change to a new form\\.$",
+  "to": "$1 形态。点击可换成新形态。"
+ },
+ {
+  "re": "^Sell one (.+?) for (.+?) taels\\.$",
+  "to": "出售一个 $1，得 $2 银两。"
+ },
+ {
+  "re": "^Sell all the (.+?)\\(s\\) in the whole inventory\\.$",
+  "to": "出售背包中全部 $1。"
+ },
+ {
+  "re": "^Sell all the (.+?)\\(s\\) in this inventory slot for (.+?) taels\\.$",
+  "to": "出售本格全部 $1，得 $2 银两。"
+ },
+ {
+  "re": "^This value will only apply to new (.+?)s\\.$",
+  "to": "此数值仅对新建的 $1 生效。"
+ },
+ {
+  "re": "^Auto-(.+?)\\.$",
+  "to": "自动$1。"
+ },
+ {
+  "re": "^Wisely (.+?)\\.$",
+  "to": "智能$1。"
+ },
+ {
+  "re": "^Yang: (.+)$",
+  "to": "阳：$1"
+ },
+ {
+  "re": "^Yin: (.+)$",
+  "to": "阴：$1"
+ },
+ {
+  "re": "^Your balance is (.+?)\\.$",
+  "to": "你的平衡为 $1。"
+ },
+ {
+  "re": "^(.+?) is a level (.+?) (.+?)\\.$",
+  "to": "$1 为 $2 级 $3。"
+ },
+ {
+  "re": "^(.+?) has followed you for (.+?) years and will serve for another (.+?) more years\\.$",
+  "to": "$1 已追随你 $2 年，还会再效力 $3 年。"
+ },
+ {
+  "re": "^Daily cost: (.+)$",
+  "to": "每日消耗：$1"
+ },
+ {
+  "re": "^Costs (.+?) Taels per day$",
+  "to": "每天花费 $1 银两"
+ },
+ {
+  "re": "^A better home will require (.+?) taels, (.+?) land, and cost you (.+?) tael\\(s\\) per day in upkeep\\.$",
+  "to": "更好的住宅需要 $1 银两、$2 土地，且每天需 $3 银两维护。"
+ },
+ {
+  "re": "^(.+?) \\(s\\) in this inventory slot for (.+)$",
+  "to": "$1 本格共 $2"
+ },
+ {
+  "re": "^You are (.+?) years$",
+  "to": "你今年 $1 岁"
+ },
+ {
+  "re": "^You are (.+?) years,(.*)$",
+  "to": "你今年 $1 岁，$2"
+ },
+ {
+  "re": "^You expect to live (.+?) years\\.$",
+  "to": "预计可活 $1 年。"
+ },
+ {
+  "re": "^You expect to live forever\\.$",
+  "to": "你将永生不死。"
+ },
+ {
+  "re": "^([\\d.,]+[kKmMbBtTqQ]*) Taels$",
+  "to": "$1 银两"
+ },
+ {
+  "re": "^([\\d.,]+[kKmMbBtTqQ]*) Taels per day$",
+  "to": "$1 银两/天"
+ },
+ {
+  "re": "^(.+?) days$",
+  "to": "$1 天"
+ },
+ {
+  "re": "^(.+?) years\\.$",
+  "to": "$1 年。"
+ },
+ {
+  "re": "^(.+?) years$",
+  "to": "$1 年"
+ },
+ {
+  "re": "^(.+?) ticks left$",
+  "to": "剩余 $1 回合"
+ },
+ {
+  "re": "^Level (\\d+)$",
+  "to": "等级 $1"
+ },
+ {
+  "re": "^(.+) \\((\\d+)\\)$",
+  "to": "$1（$2）"
+ },
+ {
+  "re": "^< 1 year$",
+  "to": "不足 1 年"
+ },
+ {
+  "re": "^Highest (.+)$",
+  "to": "最高 $1"
+ },
+ {
+  "re": "^Achievements \\((.+)\\)$",
+  "to": "成就（$1）"
+ },
+ {
+  "re": "^Your achievements increase attribute growth by (.+)$",
+  "to": "你的成就提高属性成长 $1"
+ },
+ {
+  "re": "^Days of (.+)$",
+  "to": "$1 天数"
+ },
+ {
+  "re": "^Max (.+)$",
+  "to": "$1 上限"
+ }
+]
