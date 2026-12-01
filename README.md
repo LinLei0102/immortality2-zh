@@ -1,5 +1,7 @@
 # 不朽放置 2 简体中文汉化层（Immortality Idle 2 · zh-CN Overlay）
 
+> **在线试玩：<https://linlei0102.github.io/immortality2-zh/>**（GitHub Pages 托管，打开即玩，无需安装）
+
 面向 **[Immortality Idle 2](https://immortalityidle.github.io/)**（v2.0.4）的简体中文汉化层。
 采用**运行时 DOM 覆盖**方案：不修改游戏逻辑，只在页面上叠加一层翻译引擎，可在游戏内 **选项 → 简体中文界面** 随时开关。
 
