@@ -1,5 +1,29 @@
 [
  {
+  "re": "^You starve to death at the age of ([\\d,.]+) years, ([\\d,.]+) days\\.$",
+  "to": "你饿死了，享年 $1 岁 $2 天。"
+ },
+ {
+  "re": "^You starve to death at the age of (.+?)$",
+  "to": "你饿死了，享年 $1。"
+ },
+ {
+  "re": "^You die from overwork at the age of ([\\d,.]+) years, ([\\d,.]+) days\\.$",
+  "to": "你因过劳而死，享年 $1 岁 $2 天。"
+ },
+ {
+  "re": "^You die from overwork at the age of (.+?)$",
+  "to": "你因过劳而死，享年 $1。"
+ },
+ {
+  "re": "^You succumb to your wounds and die at the age of ([\\d,.]+) years, ([\\d,.]+) days\\.$",
+  "to": "你伤重不治，享年 $1 岁 $2 天。"
+ },
+ {
+  "re": "^You succumb to your wounds and die at the age of (.+?)$",
+  "to": "你伤重不治，享年 $1。"
+ },
+ {
   "re": "^You reach the end of your natural life and pass away from natural causes at the age of ([\\d,.]+) years, ([\\d,.]+) days\\.$",
   "to": "你的自然寿命走到尽头，因自然原因离世，享年 $1 岁 $2 天。"
  },
