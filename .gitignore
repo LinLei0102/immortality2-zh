@@ -6,6 +6,9 @@ node_modules/
 tools/browser/node_modules/
 .angular/
 dist-cache/
+.upstream-old/
+.upstream-cur/
+compressed/
 .deploy-tmp/
 
 # 截图与临时产物

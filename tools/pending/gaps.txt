@@ -8,6 +8,7 @@ ATTR | {}<br>{}
 BR | "Lord Yama\'s proposal seems fair.
 BR | A few millennia under Yama\'s watch will do the upstart good, granting temperence... or the peace of utter destruction. Either way, the problem is resolved."
 BR | And suddenly, you think you\'re a god?"
+BR | You will need to provide your own herbs and other ingredients.
 TEXT | ' + (itemStack?.item?.description) : ''}} {{((itemStack?.item?.cooldown || 0) > 0) ? '
 TEXT | -{} Use
 TEXT | 0}" id="activityLoopIndex0{}">

@@ -1,0 +1,14 @@
+package.json
+src/app/app.component.ts
+src/app/changelog-panel/changelog-panel.component.html
+src/app/common-buttons.service.ts
+src/app/game-state/character.service.ts
+src/app/game-state/game-state.service.ts
+src/app/game-state/home.service.ts
+src/app/mobile-layout/mobile-panel-wrapper/mobile-panel-wrapper.component.html
+src/app/mobile-layout/mobile-panel-wrapper/mobile-panel-wrapper.component.ts
+src/app/panel-options-modal/panel-options-modal.component.html
+src/app/panel-options-modal/panel-options-modal.component.less
+src/app/panel-options-modal/panel-options-modal.component.spec.ts
+src/app/panel-options-modal/panel-options-modal.component.ts
+src/app/standard-layout/standard-layout.component.html

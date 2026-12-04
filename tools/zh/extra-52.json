@@ -1,0 +1,11 @@
+{
+ "Panel Customization Options": "面板自定义选项",
+ "Reset all customizations for this panel.": "重置此面板的所有自定义设置。",
+ "Reset Customizations": "重置自定义设置",
+ "Custom Label (Leave blank to use the current display's label)": "自定义标签（留空则沿用当前显示的名称）",
+ "Set a custom label for this panel.": "为此面板设置自定义标签。",
+ "Allowed Displays (unchecked displays will not be shown in this panel)": "允许的显示项（未勾选的显示项不会出现在此面板）",
+ "Customize Panel": "自定义面板",
+ "A portal opens to return you to your divine state.": "一道传送门开启，带你返回神性之躯。",
+ "Panels can now be customized to only allow selected displays. Balance changes to bloodline ascension requirements. Bugfixes: Death by poverty now triggers correctly. Prices listed should now be accurate and include discounts from the haggling skill.": "面板现在可以自定义为只显示选中的内容。调整了血脉飞升需求的平衡性。修复：因贫困而死亡现在会正确触发。显示的价格现在应当准确，并计入砍价技能带来的折扣。"
+}

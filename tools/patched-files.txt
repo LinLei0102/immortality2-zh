@@ -1,0 +1,7 @@
+src/index.html
+src/app/options-modal/options-modal.component.html
+src/app/options-modal/options-modal.component.ts
+src/app/layout-options-modal/layout-options-modal.component.ts
+src/app/time-options-panel/time-options-panel.component.ts
+src/app/follower-management-panel/follower-management-panel.component.ts
+src/app/game-state/game-state.service.ts
