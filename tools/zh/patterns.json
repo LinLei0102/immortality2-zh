@@ -1,5 +1,29 @@
 [
  {
+  "re": "^Health Potion \\+ (.+)$",
+  "to": "生命药水 + $1"
+ },
+ {
+  "re": "^Stamina Potion \\+ (.+)$",
+  "to": "体力药水 + $1"
+ },
+ {
+  "re": "^Qi Potion \\+ (.+)$",
+  "to": "真气药水 + $1"
+ },
+ {
+  "re": "^A potion that restores (.+)$",
+  "to": "一瓶可恢复$1的药水。"
+ },
+ {
+  "re": "^Drink to restore (.+?)\\.$",
+  "to": "饮用可恢复$1。"
+ },
+ {
+  "re": "^Can be used to produce pills that increase your (.+?)\\.$",
+  "to": "可用于制作提升$1的丹药。"
+ },
+ {
   "re": "^You starve to death at the age of ([\\d,.]+) years, ([\\d,.]+) days\\.$",
   "to": "你饿死了，享年 $1 岁 $2 天。"
  },

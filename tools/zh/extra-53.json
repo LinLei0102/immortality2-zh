@@ -1,0 +1,17 @@
+{
+ "health": "生命",
+ "stamina": "体力",
+ "qi": "真气",
+ "toughness": "坚韧",
+ "strength": "力量",
+ "speed": "速度",
+ "intelligence": "智力",
+ "charisma": "魅力",
+ "attribute pills": "资质丹",
+ "longevity pills": "延寿丹",
+ "Health Potion": "生命药水",
+ "Stamina Potion": "体力药水",
+ "Qi Potion": "真气药水",
+ "pills": "丹药",
+ "Potion": "药水"
+}
