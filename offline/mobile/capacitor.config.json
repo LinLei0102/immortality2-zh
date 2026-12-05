@@ -1,0 +1,11 @@
+{
+  "appId": "io.github.linlei0102.immortality2zh",
+  "appName": "不朽放置2",
+  "webDir": "www",
+  "loggingBehavior": "none",
+  "android": {
+    "backgroundColor": "#0f1115",
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false
+  }
+}

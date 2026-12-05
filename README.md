@@ -9,6 +9,23 @@
 
 ---
 
+## 离线版下载（Windows / Android）
+
+不想开浏览器、想断网也能玩的话，这里有两个打包好的离线外壳，内容和在线版完全一致：
+
+| 平台 | 文件 | 体积 | 说明 |
+|---|---|---|---|
+| Windows 10/11 x64 | `ImmortalityIdle2-zh-2.0.5-win64-setup.exe` | 261 MB | Electron 安装包，带桌面快捷方式，可一键卸载 |
+| Android 7.0+ | `ImmortalityIdle2-zh-2.0.5-android.apk` | 185 MB | Capacitor 独立应用，资源全内置，自签可直接安装 |
+
+**下载地址**：<https://github.com/LinLei0102/immortality2-zh/releases/latest>
+
+- Windows：装完双击桌面「不朽放置2 汉化」。存档在 `%APPDATA%\immortality-idle-2-zh`。
+- Android：允许「安装未知来源应用」即可；仅申请 INTERNET 权限（Capacitor 本地资源加载用）。
+- 打包流程与定制点见 [`offline/README.md`](offline/README.md)。
+
+---
+
 ## 效果概览
 
 | 指标 | 数值 |

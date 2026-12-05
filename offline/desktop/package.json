@@ -1,0 +1,69 @@
+{
+  "name": "immortality-idle-2-zh",
+  "version": "2.0.5",
+  "private": true,
+  "description": "Immortality Idle 2 简体中文汉化版 · 离线桌面客户端",
+  "author": "LinLei0102",
+  "license": "MIT",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win --x64"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "io.github.linlei0102.immortality2zh",
+    "productName": "ImmortalityIdle2-zh",
+    "copyright": "Game © its original author. Chinese overlay © LinLei0102.",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "package.json",
+      "www/**/*"
+    ],
+    "asar": false,
+    "compression": "normal",
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "artifactName": "ImmortalityIdle2-zh-${version}-${arch}.${ext}"
+    },
+    "portable": {
+      "artifactName": "ImmortalityIdle2-zh-${version}-portable.${ext}",
+      "unpackDirName": "ImmortalityIdle2-zh"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "不朽放置2 汉化",
+      "artifactName": "ImmortalityIdle2-zh-${version}-setup.${ext}",
+      "deleteAppDataOnUninstall": false
+    }
+  },
+  "allowScripts": {
+    "electron@33.4.11": true
+  }
+}

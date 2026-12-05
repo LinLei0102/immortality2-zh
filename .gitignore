@@ -18,3 +18,24 @@ tools/shots/*.png
 *.tsbuildinfo
 .DS_Store
 Thumbs.db
+
+# ── 离线版打包（offline/）──
+offline/dist/
+offline/desktop/www/
+offline/desktop/app/
+offline/desktop/payload/
+offline/desktop/release/
+offline/desktop/node_modules/
+offline/desktop/smoke-out.txt
+offline/desktop/*.log
+offline/mobile/www/
+offline/mobile/node_modules/
+offline/mobile/keystore/
+offline/mobile/android/keystore.properties
+offline/mobile/android/local.properties
+offline/mobile/android/.gradle/
+offline/mobile/android/build/
+offline/mobile/android/app/build/
+offline/mobile/android/app/src/main/assets/public/
+offline/mobile/android/capacitor-cordova-android-plugins/src/main/assets/
+offline/mobile/android/.idea/
