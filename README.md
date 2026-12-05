@@ -9,6 +9,26 @@
 
 ---
 
+## 一键发布（在线 + 离线）
+
+在 `immortalityidle.github.io/` 里执行：
+
+```bash
+npm run zh:release     # 词典 → 生产构建 → 发布 gh-pages → 重打 exe/apk
+npm run zh:upload      # 把 offline/dist/* 传上 GitHub Release（--clobber 覆盖同名资产）
+```
+
+| 子命令 | 作用 |
+|---|---|
+| `zh:dict` | 由 `tools/zh/*.json` 重建词典并同步 runtime overlay |
+| `zh:build` | 生产构建（`--base-href ./`，不触发上游 `prebuild` 的版本自增） |
+| `zh:pages` | 增量发布 `gh-pages`（产物树未变时自动跳过） |
+| `zh:offline` | 重打 Windows 安装包 + Android apk，生成 `SHA256SUMS.txt` |
+| `zh:upload` | 上传离线包到 `v<版本>-zh` Release |
+
+离线打包细节与已知坑见 [`offline/README.md`](offline/README.md)。
+
+---
 ## 离线版下载（Windows / Android）
 
 不想开浏览器、想断网也能玩的话，这里有两个打包好的离线外壳，内容和在线版完全一致（最近同步：2026-12-05 20:30）：

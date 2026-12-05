@@ -4,7 +4,7 @@
 set -euo pipefail
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
 GAME="$ROOT/immortalityidle.github.io/build/browser"
-VER=$(node -p "require('$ROOT/immortalityidle.github.io/package.json').version")
+VER=$(grep -m1 '"version"' "$ROOT/immortalityidle.github.io/package.json" | sed 's/.*: *"//; s/".*//')
 [ -f "$GAME/index.html" ] || { echo "缺少构建产物：$GAME（先 ng build）" >&2; exit 1; }
 echo "==> 目标版本 $VER"
 

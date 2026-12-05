@@ -4,11 +4,41 @@
 
 | 目录 | 外壳 | 产物 |
 |---|---|---|
-| `desktop/` | Electron 33 + 自定义 `app://` 协议 | Windows x64 安装包（NSIS） |
-| `mobile/` | Capacitor 7 + WebView（本地资源） | Android apk |
+| `desktop/` | Electron 33 + 自定义 `app://` 协议 | Windows x64 安装包（NSIS，约 252 MB） |
+| `mobile/` | Capacitor 7 + WebView（本地资源） | Android apk（约 185 MB） |
 
-> 前置：先按根目录 README 构建出 `immortalityidle.github.io/build/browser`（`npx ng build --configuration production --base-href ./`）。
-> 本目录**不包含**游戏本体与构建产物，全部由脚本生成。
+> 前置：先构建出 `immortalityidle.github.io/build/browser`。
+> 本目录**不包含**游戏本体与构建产物，全部由脚本生成（`offline/dist/` 与各 `www/` 已在 `.gitignore` 中）。
+
+---
+
+## 一键重建（推荐）
+
+在 `immortalityidle.github.io/` 目录下：
+
+```bash
+npm run zh:release      # = 词典 → 生产构建 → 发布 Pages → 重打 exe + apk
+```
+
+或单独跑：
+
+| 命令 | 作用 |
+|---|---|
+| `npm run zh:dict` | 由 `tools/zh/*.json` 重建 `zh-dict.js` 并同步 overlay |
+| `npm run zh:build` | `ng build --configuration production --base-href ./`（不触发上游的 `prebuild` 版本自增） |
+| `npm run zh:pages` | 增量发布到 `gh-pages`（树未变化时自动跳过） |
+| `npm run zh:offline` | 重建 `offline/dist/` 下的 exe + apk 并生成 `SHA256SUMS.txt` |
+| `npm run zh:upload` | `gh release upload v<版本>-zh offline/dist/* --clobber` |
+
+底层脚本是 `tools/rebuild-offline.sh`，它做三件事：刷新两个 `www/` → `electron-builder --win --x64` → `cap sync` + `gradlew assembleRelease --offline`，最后归档并用 `sha256sum` 记账。
+
+---
+
+## 两个已知坑（已在仓库里修好）
+
+1. **Gradle 分发下载被重置**：`~/.gradle/wrapper/dists/gradle-8.11.1-all/…` 可能只剩 `.part`，构建会静默卡住。
+   处理：从 `https://mirrors.cloud.tencent.com/gradle/gradle-8.11.1-all.zip` 下载完整 zip 放进同一目录，`touch gradle-8.11.1-all.zip.ok` 后重跑（脚本已用 `--offline` 构建）。
+2. **中文路径被拒**：报 `Your project path contains non-ASCII characters`。`android/gradle.properties` 里必须有 `android.overridePathCheck=true`。
 
 ---
 
