@@ -33,7 +33,11 @@
   }
 
   function tidy(s) {
-    return s.replace(/\s+([,.;:!?。，、！？：；])/g, '$1');
+    return s
+      .replace(/\s+([,.;:!?。，、！？：；])/g, '$1')
+      .replace(/([\u4e00-\u9fff]) +([\u4e00-\u9fff])/g, '$1$2')
+      .replace(/ +([\u4e00-\u9fff])/g, '$1')
+      .replace(/([\u4e00-\u9fff]) +/g, '$1');
   }
 
   function wordPass(s) {
@@ -100,6 +104,17 @@
     }
     return parts.join('');
   }
+  function tryHeadTail(core) {
+    var sp = core.indexOf(' ');
+    while (sp > 0) {
+      var head = core.substring(0, sp);
+      var rest = core.substring(sp + 1);
+      if (DICT[head] && DICT[rest]) return tidy(DICT[head] + DICT[rest]);
+      sp = core.indexOf(' ', sp + 1);
+    }
+    return null;
+  }
+
   function translateString(s) {
     if (!s || s.length < 2) return null;
     if (!/[A-Za-z]{2,}/.test(s)) return null;
@@ -125,6 +140,10 @@
       // 已经半中半英的节点：继续做词级翻译（如 “Odd  Jobs 天数”）
       var wp2 = wordPass(core);
       if (wp2 && wp2 !== core) hit = wp2;
+    }
+    if (hit === null) {
+      var ht = tryHeadTail(core);
+      if (ht !== null) hit = ht + (core.charAt(core.length - 1) === '.' ? '。' : '');
     }
     if (hit === null) {
       var w = translateByWords(core);

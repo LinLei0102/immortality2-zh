@@ -1,5 +1,17 @@
 [
  {
+  "re": "^A magical pill that increases your (.+?) and (.+)$",
+  "to": "一颗能提升$1与$2的灵丹。"
+ },
+ {
+  "re": "^A magical pill that increases your (.+)$",
+  "to": "一颗能提升$1的灵丹。"
+ },
+ {
+  "re": "^([A-Z][A-Za-z'\\- ]{2,40}) of ([A-Z][A-Za-z'\\- ]{1,40})$",
+  "to": "$1之$2"
+ },
+ {
   "re": "^Health Potion \\+ (.+)$",
   "to": "生命药水 + $1"
  },

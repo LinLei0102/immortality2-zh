@@ -1,0 +1,12 @@
+import fs from 'node:fs';
+const g = fs.readFileSync('immortalityidle.github.io/src/assets/zh/zh-dict.js', 'utf8');
+const D = JSON.parse(g.slice(g.indexOf('{'), g.lastIndexOf('};', g.indexOf('window.__ZH_PATTERNS')) + 1));
+const raw = fs.readFileSync('immortalityidle.github.io/src/app/game-state/itemResources.ts', 'utf8');
+const grab = (name) => { const i = raw.indexOf('export const ' + name); const s = raw.indexOf('[', i); const e = raw.indexOf('];', s); return [...raw.slice(s, e).matchAll(/'((?:\\.|[^'\\])*)'/g)].map((m) => m[1]); };
+const list = grab('ItemPrefixes');
+const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+const have = [], miss = [];
+for (const w of [...new Set(list)]) (D[cap(w)] !== undefined ? have : miss).push(w);
+console.log('已有', have.length, JSON.stringify(have.map((w) => w + '=>' + D[cap(w)])));
+console.log('缺失', miss.length);
+console.log(JSON.stringify(miss));
