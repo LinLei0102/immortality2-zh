@@ -1,0 +1,13 @@
+import fs from 'node:fs';
+const raw = fs.readFileSync('immortalityidle.github.io/src/app/game-state/battle.service.ts', 'utf8');
+const g = fs.readFileSync('immortalityidle.github.io/src/assets/zh/zh-dict.js', 'utf8');
+const D = JSON.parse(g.slice(g.indexOf('{'), g.lastIndexOf('};', g.indexOf('window.__ZH_PATTERNS')) + 1));
+const start = raw.lastIndexOf('= [', raw.indexOf("value: 'Lucky'"));
+const s = raw.lastIndexOf('[', raw.indexOf("value: 'Eastern'"));
+const e = raw.indexOf('];', raw.indexOf("value: 'Lucky'"));
+const seg = raw.slice(s, e + 1);
+const values = [...seg.matchAll(/value:\s*'([^']+)'/g)].map((m) => m[1]);
+const uniq = [...new Set(values)];
+const miss = uniq.filter((w) => D[w] === undefined);
+console.log('功法前缀总', uniq.length, '缺', miss.length);
+console.log(JSON.stringify(miss));

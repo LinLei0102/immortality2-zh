@@ -5,9 +5,11 @@ const page = await browser.newPage();
 await page.goto('http://127.0.0.1:4300/immortality2-zh/', { waitUntil: 'networkidle2', timeout: 60000 });
 await new Promise((r) => setTimeout(r, 5000));
 const samples = [
-  "Heavenly Steel Katana of Infinite Supremacy",
-  "Poor Wooden Rungu of Burning Flames",
-  "Simple Hulking Gorilla Pill"
+  "Simple Brilliant Jade Owl Pill.",
+  "Lucky Holy Barrage",
+  "Potions",
+  "Northern Lucky Fist",
+  "Devastating Dragon's Kick"
 ];
 const out = await page.evaluate(async (list) => {
   const host = document.createElement('div'); document.body.appendChild(host);

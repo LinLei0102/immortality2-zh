@@ -1,0 +1,16 @@
+import fs from 'node:fs';
+const raw = fs.readFileSync('immortalityidle.github.io/src/app/game-state/battle.service.ts', 'utf8');
+const g = fs.readFileSync('immortalityidle.github.io/src/assets/zh/zh-dict.js', 'utf8');
+const D = JSON.parse(g.slice(g.indexOf('{'), g.lastIndexOf('};', g.indexOf('window.__ZH_PATTERNS')) + 1));
+const seg = (startMarker, endMarker) => { const s = raw.indexOf(startMarker); const e = raw.indexOf(endMarker, s); return raw.slice(s, e); };
+const prefSeg = seg('techniquePrefixList', 'techniqueAttributeList');
+const values = [...prefSeg.matchAll(/value:\s*'([^']+)'/g)].map((m) => m[1]);
+const attrSeg = seg('techniqueAttributeList', 'techniqueAttributeList[') === '' ? '' : raw.slice(raw.indexOf('techniqueAttributeList'), raw.indexOf('];', raw.indexOf('techniqueAttributeList')));
+const descs = [...attrSeg.matchAll(/description:\s*'([^']+)'/g)].map((m) => m[1]);
+const nouns = ['Fist','Strike','Kick','Blow','Slam','Slap','Smack','Pumelling','Barrage','Attack'];
+const uniq = (a) => [...new Set(a)];
+const report = (label, arr) => { const miss = uniq(arr).filter((w) => D[w] === undefined); console.log(label, '总', uniq(arr).length, '缺', miss.length, JSON.stringify(miss)); };
+report('功法前缀', values);
+report('属性形容词', descs);
+report('攻击名词', nouns);
+console.log('SUFFIX SAMPLE:', /const suffix = [^;]+;/.exec(raw)?.[0]);

@@ -115,6 +115,14 @@
     return null;
   }
 
+  // 对核心串做一轮完整匹配：词典 → 前缀+短语 → 3 词以内逐词
+  function matchCore(c) {
+    var h = tryCore(c);
+    if (h === null) h = tryHeadTail(c);
+    if (h === null) h = translateByWords(c);
+    return h;
+  }
+
   function translateString(s) {
     if (!s || s.length < 2) return null;
     if (!/[A-Za-z]{2,}/.test(s)) return null;
@@ -123,36 +131,33 @@
     var end = s.length - trail.length;
     if (end <= lead.length) return null;
     var core = s.substring(lead.length, end);
-    var hit = tryCore(core);
+
+    var hit = matchCore(core);
+
+    // 项目符号等前缀（"- Apricot"）
     if (hit === null) {
-      // 去掉项目符号等前缀（如 "- Apricot"、"• Smelter"）后重试
       var pm = core.match(/^([^A-Za-z0-9]+)([A-Za-z0-9].*)$/);
       if (pm) {
-        var rest = tryCore(pm[2]);
-        if (rest !== null) hit = pm[1] + rest;
+        var bare = matchCore(pm[2]);
+        if (bare !== null) hit = pm[1] + bare;
       }
     }
+
+    // 结尾句号：去掉后再匹配一次，命中则补中文句号
     if (hit === null && core.length > 2 && core.charAt(core.length - 1) === '.') {
-      var inner = tryCore(core.substring(0, core.length - 1));
+      var inner = matchCore(core.substring(0, core.length - 1));
       if (inner !== null) hit = inner + '。';
     }
+
+    // 已半中半英：继续做词级替换（自愈）
     if (hit === null && /[\u4e00-\u9fff]/.test(core)) {
-      // 已经半中半英的节点：继续做词级翻译（如 “Odd  Jobs 天数”）
       var wp2 = wordPass(core);
       if (wp2 && wp2 !== core) hit = wp2;
     }
-    if (hit === null) {
-      var ht = tryHeadTail(core);
-      if (ht !== null) hit = ht + (core.charAt(core.length - 1) === '.' ? '。' : '');
-    }
-    if (hit === null) {
-      var w = translateByWords(core);
-      if (w !== null) hit = w + (core.charAt(core.length - 1) === '.' ? '。' : '');
-    }
+
     if (hit === null) return null;
     return lead + hit + trail;
   }
-
   function translateMultiline(d) {
     if (d.indexOf('\n') < 0) return null;
     var parts = d.split('\n');
