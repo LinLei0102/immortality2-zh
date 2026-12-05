@@ -1,5 +1,9 @@
 [
  {
+  "re": "^([\\d.,]+) / ([\\d.,]+) Family Techniques Developed$",
+  "to": "已开发 $1 / $2 门家族功法"
+ },
+ {
   "re": "^A magical pill that increases your (.+?) and (.+)$",
   "to": "一颗能提升$1与$2的灵丹。"
  },
