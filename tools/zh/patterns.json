@@ -1,5 +1,9 @@
 [
  {
+  "re": "^([A-Z][A-Za-z'\\- ]{2,40}) [Oo]f ([A-Z][A-Za-z'\\- ]{1,40})$",
+  "to": "$1之$2"
+ },
+ {
   "re": "^([\\d.,]+) / ([\\d.,]+) Family Techniques Developed$",
   "to": "已开发 $1 / $2 门家族功法"
  },
@@ -10,10 +14,6 @@
  {
   "re": "^A magical pill that increases your (.+)$",
   "to": "一颗能提升$1的灵丹。"
- },
- {
-  "re": "^([A-Z][A-Za-z'\\- ]{2,40}) of ([A-Z][A-Za-z'\\- ]{1,40})$",
-  "to": "$1之$2"
  },
  {
   "re": "^Health Potion \\+ (.+)$",

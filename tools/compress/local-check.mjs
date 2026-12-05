@@ -7,9 +7,10 @@ page.on('pageerror', (e) => errs.push(e.message.slice(0, 120)));
 await page.goto('http://127.0.0.1:4300/immortality2-zh/', { waitUntil: 'networkidle2', timeout: 90000 });
 await new Promise((r) => setTimeout(r, 6000));
 const samples = [
-  "1 / 1 Family Techniques Developed",
-  "Heavenly Steel Katana of Infinite Supremacy",
-  "Simple Brilliant Jade Owl Pill."
+  "Unsatisfactory Metal Goedendag Of Embarassment",
+  "So-so Wooden Surujin Of Confusion",
+  "Poor Wooden Rungu Of Burning Flames",
+  "Unsatisfactory Metal Goedendag"
 ];
 const out = await page.evaluate(async (list) => {
   const host = document.createElement('div');
