@@ -11,6 +11,9 @@
   var SKIP = { SCRIPT: 1, STYLE: 1, CODE: 1, PRE: 1, TEXTAREA: 1, INPUT: 1, SVG: 1, PATH: 1 };
   var ATTRS = ['placeholder', 'title', 'aria-label', 'alt'];
 
+  var NAMES = window.__ZH_NAMES || {};
+  var NAME_RE = /[A-Z][a-z]+(?:['-][A-Za-z][a-z]*)?/g;
+
   var WORD_KEYS = [];
   (function () {
     var keys = Object.keys(DICT);
@@ -52,6 +55,7 @@
       out = out.replace(re, function (m, p1) { return p1 + DICT[k]; });
     }
     out = out.replace(/\s*grade\s*(\d+)/gi, '（$1 级）');
+    out = out.replace(NAME_RE, function (m) { return NAMES[m] || m; });
     return out.replace(/([\u4e00-\u9fff]) +([\u4e00-\u9fff])/g, '$1$2');
   }
 
@@ -116,6 +120,7 @@
 
   // 对核心串做一轮完整匹配：词典 → 前缀+短语 → 3 词以内逐词
   function matchCore(c) {
+    if (Object.prototype.hasOwnProperty.call(NAMES, c)) return NAMES[c];
     var h = tryCore(c);
     if (h === null) h = tryHeadTail(c);
     if (h === null) h = translateByWords(c);
