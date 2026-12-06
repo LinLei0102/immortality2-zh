@@ -53,7 +53,8 @@ npm run zh:upload      # 把 offline/dist/* 传上 GitHub Release（--clobber �
 | 词典条目 | 9389 条（含 `<br>` 分段、压平、首字母/全词大写、标签去冒号等自动别名） |
 | 正则模板 | 476 条（58 条日志骨架 + 61 条敌人品质 + 界面与数值模板） |
 | 覆盖范围 | 全部面板、模态框、tooltip、日志、剧情、成就、商店、战斗、飞升、转世摘要 |
-| 保留原文 | `Discord`、`github`、曲名与人名、Material 图标连字、`REBIRTH`/`RESET` 等输入关键词 |
+| 人名音译 | 追随者 996 个名字（规则音译 + 常见名人工定译，如 `Khadija → 哈蒂佳`、`Abdullah → 阿卜杜拉`） |
+| 保留原文 | `Discord`、`github`、曲名、Material 图标连字、`REBIRTH`/`RESET` 等输入关键词 |
 
 ## 截图
 

@@ -4,7 +4,7 @@
   "to": "$1（$2 / $3 名追随者）"
  },
  {
-  "re": "^([A-Z][A-Za-z'\\- ]{2,30}) of the ([A-Z][A-Za-z'\\- ]{2,40})$",
+  "re": "^(Sect|Court|Temple|Society|Syndicate|Crew|Church|Fellowship|Faction|Movement|Order) of the ([A-Z][A-Za-z'\\- ]{2,40})$",
   "to": "$2 $1"
  },
  {

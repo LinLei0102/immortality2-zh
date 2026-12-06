@@ -176,8 +176,12 @@ const basePatterns = readJson('tools/zh/patterns.json');
 const patterns = qualityPats.concat(logPats.concat(fragPats.concat(basePatterns)));
 
 fs.mkdirSync('immortalityidle.github.io/src/assets/zh', { recursive: true });
+const namesPath = 'tools/zh/names-zh.json';
+const names = fs.existsSync(namesPath) ? JSON.parse(fs.readFileSync(namesPath, 'utf8')) : {};
 fs.writeFileSync('immortalityidle.github.io/src/assets/zh/zh-dict.js',
   'window.__ZH_DICT = ' + JSON.stringify(expanded) + ';\n' +
-  'window.__ZH_PATTERNS = ' + JSON.stringify(patterns.map((p) => [p.re, p.flags || '', p.to])) + ';\n');
+  'window.__ZH_PATTERNS = ' + JSON.stringify(patterns.map((p) => [p.re, p.flags || '', p.to])) + ';\n' +
+  'window.__ZH_NAMES = ' + JSON.stringify(names) + ';\n');
+console.log('names', Object.keys(names).length);
 console.log('dict', Object.keys(expanded).length, '| assigned', assigned, '| br-split', splitAdded, '| flat-br', flatAdded, '| ws-alias', aliasAdded, '| title-alias', titleAlias, '| first-cap', firstCapAlias, '| camel-alias', camelAlias, '| all-title', allTitleAlias, '| esc-alias', escAlias, '| label-alias', labelAlias, '| frag-pats', fragPats.length, '| patterns', patterns.length, '(quality', qualityPats.length, '/ log', logPats.length + ')');
 if (problems.length) { console.log('PROBLEMS', problems.length); console.log(problems.slice(0, 10).join('\n')); }
