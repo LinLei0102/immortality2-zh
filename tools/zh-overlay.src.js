@@ -45,7 +45,8 @@
       var k = WORD_KEYS[i];
       // 键内的空格容忍任意空白（游戏里存在 “Odd  Jobs” 这种双空格写法）
       var pat = escapeRe(k).split(' ').join('\\s+');
-      var re = new RegExp('(^|[^A-Za-z])' + pat + '(?![A-Za-z])', 'gi');
+      var plural = k.indexOf(' ') < 0 && /[A-Za-z]$/.test(k) ? '(s|es)?' : '';
+            var re = new RegExp('(^|[^A-Za-z])' + pat + plural + '(?![A-Za-z])', 'gi');
       if (!re.test(out)) continue;
       re.lastIndex = 0;
       out = out.replace(re, function (m, p1) { return p1 + DICT[k]; });

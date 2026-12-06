@@ -7,10 +7,10 @@ page.on('pageerror', (e) => errs.push(e.message.slice(0, 120)));
 await page.goto('http://127.0.0.1:4300/immortality2-zh/', { waitUntil: 'networkidle2', timeout: 90000 });
 await new Promise((r) => setTimeout(r, 6000));
 const samples = [
-  "Unsatisfactory Metal Goedendag Of Embarassment",
-  "So-so Wooden Surujin Of Confusion",
-  "Poor Wooden Rungu Of Burning Flames",
-  "Unsatisfactory Metal Goedendag"
+  "You didn't have enough money to suppport your follower Khadija so they left your service.",
+  "All of your builders are fully trained.",
+  "Vermillion Mountain Fellowship (3 / 45 followers)",
+  "Your miners and hunters are resting."
 ];
 const out = await page.evaluate(async (list) => {
   const host = document.createElement('div');

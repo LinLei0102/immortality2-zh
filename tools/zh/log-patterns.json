@@ -1,5 +1,9 @@
 [
  {
+  "skel": "You didn't have enough money to suppport your follower {} so they left your service.",
+  "to": "你没有足够的钱供养追随者$1，于是他离开了你的门下。"
+ },
+ {
   "skel": "Your base lifespan of {} is extended by",
   "to": "你的基础寿命为 $1，以下因素使其延长："
  },
