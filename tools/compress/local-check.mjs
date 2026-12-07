@@ -7,11 +7,10 @@ page.on('pageerror', (e) => errs.push(e.message.slice(0, 120)));
 await page.goto('http://127.0.0.1:4300/immortality2-zh/', { waitUntil: 'networkidle2', timeout: 90000 });
 await new Promise((r) => setTimeout(r, 6000));
 const samples = [
-  "Mark of the Beast",
-  "Fellowship of the Vermillion Mountain",
-  "Syndicate of the Azure Lotus",
-  "Khadija",
-  "Your follower Khadija passed away from old age."
+  " (3 / 45 Followers)",
+  "reaches",
+  "settings",
+  "This follower reaches level 5 and can be trained further."
 ];
 const out = await page.evaluate(async (list) => {
   const host = document.createElement('div');
