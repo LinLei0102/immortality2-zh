@@ -7,10 +7,9 @@ page.on('pageerror', (e) => errs.push(e.message.slice(0, 120)));
 await page.goto('http://127.0.0.1:4300/immortality2-zh/', { waitUntil: 'networkidle2', timeout: 90000 });
 await new Promise((r) => setTimeout(r, 6000));
 const samples = [
-  " (3 / 45 Followers)",
-  "reaches",
-  "settings",
-  "This follower reaches level 5 and can be trained further."
+  "Stop Auto-Balancing All Manual Items",
+  "Stop Auto-Balancing All Ore Items",
+  "Power Formation Kit"
 ];
 const out = await page.evaluate(async (list) => {
   const host = document.createElement('div');
