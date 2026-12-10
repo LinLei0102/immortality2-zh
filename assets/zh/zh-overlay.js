@@ -56,6 +56,11 @@
     }
     out = out.replace(/\s*grade\s*(\d+)/gi, '（$1 级）');
     out = out.replace(NAME_RE, function (m) { return NAMES[m] || m; });
+    out = out.replace(/\b[A-Z][a-z]+(?:[A-Z][a-z]+)+\b/g, function (m) {
+      var sp = splitCamel(m);
+      var t = DICT[sp] || LOWER_DICT[sp.toLowerCase()] || NAMES[m];
+      return typeof t === 'string' && t ? t : m;
+    });
     return out.replace(/([\u4e00-\u9fff]) +([\u4e00-\u9fff])/g, '$1$2');
   }
 
@@ -119,11 +124,19 @@
   }
 
   // 对核心串做一轮完整匹配：词典 → 前缀+短语 → 3 词以内逐词
+  function splitCamel(c) {
+    return c.replace(/([a-z])([A-Z])/g, '$1 $2');
+  }
+
   function matchCore(c) {
     if (Object.prototype.hasOwnProperty.call(NAMES, c)) return NAMES[c];
     var h = tryCore(c);
     if (h === null) h = tryHeadTail(c);
     if (h === null) h = translateByWords(c);
+    if (h === null) {
+      var camel = splitCamel(c);
+      if (camel !== c) h = tryCore(camel) || translateByWords(camel);
+    }
     return h;
   }
 
