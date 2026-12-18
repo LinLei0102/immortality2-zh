@@ -38,7 +38,11 @@
   function tidy(s) {
     return s
       .replace(/\s+([,.;:!?。，、！？：；])/g, '$1')
-      .replace(/([\u4e00-\u9fff]) +([\u4e00-\u9fff])/g, '$1$2');
+      .replace(/([\u4e00-\u9fff]) +([\u4e00-\u9fff])/g, '$1$2')
+      .replace(/([\u4e00-\u9fff]) +\(/g, '$1（')
+      .replace(/\) +([\u4e00-\u9fff])/g, '）$1')
+      .replace(/([\u4e00-\u9fff])\(([^()]+)\)/g, '$1（$2）')
+      .replace(/(（[^（）()]*)\)/g, '$1）');
   }
 
   function wordPass(s) {

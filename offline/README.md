@@ -90,7 +90,7 @@ cd android && ./gradlew assembleRelease
 
 | 文件 | 改动 |
 |---|---|
-| `android/app/build.gradle` | `versionCode 20050` / `versionName 2.0.5`、读 `keystore.properties` 的 release 签名 |
+| `android/app/build.gradle` | `versionCode 20090` / `versionName 2.0.9`、读 `keystore.properties` 的 release 签名 |
 | `android/app/src/main/AndroidManifest.xml` | `largeHeap` + `hardwareAccelerated`（110 MB 音乐 + 大量图片） |
 | `res/values/strings.xml` | 应用名 `不朽放置2 汉化` |
 | `res/mipmap-*` | 自适应图标（金环 + 不朽 II），由 `scripts/gen_app_assets.py` 生成 |
@@ -135,8 +135,8 @@ export ANDROID_SDK_ROOT=D:\android-sdk
 
 ```
 offline/dist/
-  ImmortalityIdle2-zh-2.0.5-win64-setup.exe   261 MB
-  ImmortalityIdle2-zh-2.0.5-android.apk       185 MB
+  ImmortalityIdle2-zh-2.0.9-win64-setup.exe   252 MB
+  ImmortalityIdle2-zh-2.0.9-android.apk       185 MB
 ```
 
 两个包都由 `scripts/gen_app_assets.py` 生成的同一套图标/启动图，共用同一份站点产物，

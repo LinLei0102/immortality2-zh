@@ -23,10 +23,20 @@ if [ -z "$GH" ]; then
   else echo '找不到 gh，可用 GH_BIN=/path/to/gh 指定' >&2; exit 1; fi
 fi
 
+REPO=LinLei0102/immortality2-zh
+NOTES="$DIST/release-notes.md"
 echo "==> 目标 Release: $TAG"
 if [ "${1:-}" = "--dry-run" ]; then
-  echo "$GH release upload $TAG ${FILES[*]} --clobber --repo LinLei0102/immortality2-zh"
+  echo "$GH release view $TAG --repo $REPO || $GH release create $TAG --title \"v${VER} 汉化离线版 · Windows exe / Android apk\" --notes-file $NOTES --repo $REPO"
+  echo "$GH release upload $TAG ${FILES[*]} --clobber --repo $REPO"
   exit 0
 fi
-"$GH" release upload "$TAG" "${FILES[@]}" --clobber --repo LinLei0102/immortality2-zh
+[ -f "$NOTES" ] || { echo "缺少发布说明：$NOTES" >&2; exit 1; }
+if ! "$GH" release view "$TAG" --repo "$REPO" >/dev/null 2>&1; then
+  echo '==> 新建 Release'
+  "$GH" release create "$TAG" --title "v${VER} 汉化离线版 · Windows exe / Android apk" --notes-file "$NOTES" --repo "$REPO"
+else
+  "$GH" release edit "$TAG" --notes-file "$NOTES" --repo "$REPO" >/dev/null
+fi
+"$GH" release upload "$TAG" "${FILES[@]}" --clobber --repo "$REPO"
 echo '==> 上传完成'

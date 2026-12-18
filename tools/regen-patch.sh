@@ -1,9 +1,9 @@
 set -e
 rm -rf .upstream-cur && mkdir -p .upstream-cur
-BASE=https://raw.githubusercontent.com/immortalityidle/immortalityidle.github.io/24e5758e
+GH=/c/Users/Administrator/.workbuddy/connectors/github-cli/bin/gh.exe
 while IFS= read -r f; do
   out=".upstream-cur/$(echo "$f" | tr '/' '_')"
-  curl -fsSL --retry 5 --retry-all-errors --max-time 60 "$BASE/$f" -o "$out"
+  "$GH" api "repos/immortalityidle/immortalityidle.github.io/contents/$f?ref=0f2af95f" -H 'Accept: application/vnd.github.raw' > "$out"
 done < tools/patched-files.txt
 : > patch/zh-localization.patch
 while IFS= read -r f; do
@@ -14,3 +14,5 @@ while IFS= read -r f; do
 done < tools/patched-files.txt
 echo '补丁行数:'; wc -l < patch/zh-localization.patch
 echo '涉及文件:'; grep -c '^--- a/' patch/zh-localization.patch
+grep '^--- a/' patch/zh-localization.patch
+grep -c '^+' patch/zh-localization.patch

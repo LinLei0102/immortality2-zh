@@ -1,14 +1,15 @@
 set -e
 cd immortalityidle.github.io
-BASE=https://raw.githubusercontent.com/immortalityidle/immortalityidle.github.io/24e5758e
+GH=/c/Users/Administrator/.workbuddy/connectors/github-cli/bin/gh.exe
 fail=0
 while IFS= read -r f; do
+  [ -z "$f" ] && continue
   mkdir -p "$(dirname "$f")"
-  if curl -fsSL --retry 5 --retry-delay 2 --retry-all-errors --max-time 60 "$BASE/$f" -o "$f.tmp"; then
+  if "$GH" api "repos/immortalityidle/immortalityidle.github.io/contents/$f?ref=0f2af95f" -H 'Accept: application/vnd.github.raw' > "$f.tmp" 2>/dev/null && [ -s "$f.tmp" ]; then
     mv "$f.tmp" "$f"
-    printf '%s  %s\n' "$(wc -c < "$f")" "$f"
+    printf '%8s  %s\n' "$(wc -c < "$f")" "$f"
   else
-    echo "失败 $f"; fail=1
+    echo "失败 $f"; rm -f "$f.tmp"; fail=1
   fi
-done < ../tools/upstream-files.txt
-exit $fail
+done < ../tools/upstream-new-files.txt
+echo EXIT=$fail

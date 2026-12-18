@@ -2,7 +2,7 @@
 
 > **在线试玩：<https://linlei0102.github.io/immortality2-zh/>**（GitHub Pages 托管，打开即玩，无需安装）
 
-面向 **[Immortality Idle 2](https://immortalityidle.github.io/)**（v2.0.5）的简体中文汉化层。
+面向 **[Immortality Idle 2](https://immortalityidle.github.io/)**（v2.0.9）的简体中文汉化层。
 采用**运行时 DOM 覆盖**方案：不修改游戏逻辑，只在页面上叠加一层翻译引擎，可在游戏内 **选项 → 简体中文界面** 随时开关。
 
 > 本仓库只包含汉化层、词典与构建脚本，**不包含游戏本体**。游戏版权归原作者所有。
@@ -31,12 +31,12 @@ npm run zh:upload      # 把 offline/dist/* 传上 GitHub Release（--clobber �
 ---
 ## 离线版下载（Windows / Android）
 
-不想开浏览器、想断网也能玩的话，这里有两个打包好的离线外壳，内容和在线版完全一致（最近同步：2026-12-05 20:30）：
+不想开浏览器、想断网也能玩的话，这里有两个打包好的离线外壳，内容和在线版完全一致（最近同步：2026-12-18）：
 
 | 平台 | 文件 | 体积 | 说明 |
 |---|---|---|---|
-| Windows 10/11 x64 | `ImmortalityIdle2-zh-2.0.5-win64-setup.exe` | 261 MB | Electron 安装包，带桌面快捷方式，可一键卸载 |
-| Android 7.0+ | `ImmortalityIdle2-zh-2.0.5-android.apk` | 185 MB | Capacitor 独立应用，资源全内置，自签可直接安装 |
+| Windows 10/11 x64 | `ImmortalityIdle2-zh-2.0.9-win64-setup.exe` | 252 MB | Electron 安装包，带桌面快捷方式，可一键卸载 |
+| Android 7.0+ | `ImmortalityIdle2-zh-2.0.9-android.apk` | 185 MB | Capacitor 独立应用，资源全内置，自签可直接安装 |
 
 **下载地址**：<https://github.com/LinLei0102/immortality2-zh/releases/latest>
 
@@ -50,8 +50,8 @@ npm run zh:upload      # 把 offline/dist/* 传上 GitHub Release（--clobber �
 
 | 指标 | 数值 |
 |---|---|
-| 词典条目 | 9389 条（含 `<br>` 分段、压平、首字母/全词大写、标签去冒号等自动别名） |
-| 正则模板 | 476 条（58 条日志骨架 + 61 条敌人品质 + 界面与数值模板） |
+| 词典条目 | 9595 条（含 `<br>` 分段、压平、首字母/全词大写、标签去冒号等自动别名） |
+| 正则模板 | 485 条（59 条日志骨架 + 61 条敌人品质 + 片段与界面模板） |
 | 覆盖范围 | 全部面板、模态框、tooltip、日志、剧情、成就、商店、战斗、飞升、转世摘要 |
 | 人名音译 | 追随者 996 个名字（规则音译 + 常见名人工定译，如 `Khadija → 哈蒂佳`、`Abdullah → 阿卜杜拉`） |
 | 保留原文 | `Discord`、`github`、曲名、Material 图标连字、`REBIRTH`/`RESET` 等输入关键词 |

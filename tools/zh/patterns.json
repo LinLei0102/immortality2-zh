@@ -1,5 +1,21 @@
 [
  {
+  "re": "^Costs (.+) taels\\.$",
+  "to": "花费 $1 两。"
+ },
+ {
+  "re": "^New (.+) items:$",
+  "to": "新增$1物品："
+ },
+ {
+  "re": "^Sold (.+) items:$",
+  "to": "售出$1物品："
+ },
+ {
+  "re": "^Used (.+) items:$",
+  "to": "使用$1物品："
+ },
+ {
   "re": "^You are currently supporting ([\\d.,]+) (.+)\\(s\\)\\. You can support up to ([\\d.,]+)\\.$",
   "to": "你当前供养 $1 名$2。最多可支持 $3。"
  },
