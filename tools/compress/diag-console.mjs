@@ -1,0 +1,14 @@
+import puppeteer from 'puppeteer-core';
+const EDGE = 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
+const browser = await puppeteer.launch({ executablePath: EDGE, headless: true, args: ['--no-sandbox','--disable-gpu'], defaultViewport: { width: 1400, height: 900 } });
+const page = await browser.newPage();
+const logs = [];
+page.on('console', (m) => { if (m.type() === 'error' || m.type() === 'warning') logs.push(m.type().toUpperCase() + ': ' + m.text().slice(0, 1200)); });
+page.on('pageerror', (e) => logs.push('PAGEERROR: ' + (e.message || '').slice(0, 1200)));
+await page.goto('https://linlei0102.github.io/immortality2-zh/', { waitUntil: 'networkidle2', timeout: 90000 });
+await new Promise((r) => setTimeout(r, 10000));
+const state = await page.evaluate(() => ({ body: document.body.innerText.slice(0, 300).replace(/\n+/g, ' | '), hasActivity: !!document.querySelector('app-activity-panel') }));
+console.log('STATE', JSON.stringify(state));
+console.log('LOGS', logs.length);
+for (const l of logs.slice(0, 12)) console.log(l);
+await browser.close();
